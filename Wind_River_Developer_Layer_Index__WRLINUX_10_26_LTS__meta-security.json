@@ -774,7 +774,7 @@
             "short_description": "Wind River Linux 10_26 Long Term Support",
             "sort_priority": 4,
             "update_environment": null,
-            "updated": "2026-10-14T00:10:08+0000",
+            "updated": "2026-11-23T23:11:06+0000",
             "updates_enabled": true
         }
     ],
@@ -787,10 +787,10 @@
             "id": 1075067,
             "layer": 1,
             "local_path": "",
-            "updated": "2026-10-10T14:10:56+0000",
-            "vcs_last_commit": "2026-10-10T07:10:34+0000",
-            "vcs_last_fetch": "2026-10-10T14:10:56+0000",
-            "vcs_last_rev": "2acc0d0060bf962d486c867c1d40f2cb0267190b",
+            "updated": "2026-11-24T01:11:53+0000",
+            "vcs_last_commit": "2026-11-14T12:11:36+0000",
+            "vcs_last_fetch": "2026-11-24T01:11:53+0000",
+            "vcs_last_rev": "822906eba18160cfdaef05685c7f4fc48306c854",
             "vcs_subdir": "meta",
             "version": "15",
             "yp_compatible_version": 44226
@@ -802,10 +802,10 @@
             "id": 1075078,
             "layer": 7,
             "local_path": "",
-            "updated": "2026-09-01T14:09:46+0000",
-            "vcs_last_commit": "2026-08-27T15:08:38+0000",
-            "vcs_last_fetch": "2026-09-01T14:09:46+0000",
-            "vcs_last_rev": "3a2e1f9649b2b13a4bef311ee17bb2ad1ac5fc19",
+            "updated": "2026-11-24T01:11:37+0000",
+            "vcs_last_commit": "2026-11-15T14:11:29+0000",
+            "vcs_last_fetch": "2026-11-24T01:11:37+0000",
+            "vcs_last_rev": "54fdef5eaadb7e1a0f34b9f793b41ba8d23fe2f0",
             "vcs_subdir": "meta-oe",
             "version": "1",
             "yp_compatible_version": 44228
@@ -817,10 +817,10 @@
             "id": 1075083,
             "layer": 18,
             "local_path": "",
-            "updated": "2026-08-25T12:08:28+0000",
-            "vcs_last_commit": "2026-08-24T14:08:49+0000",
-            "vcs_last_fetch": "2026-08-25T12:08:28+0000",
-            "vcs_last_rev": "e4ac2a5d09d680b162764772c5a40d8862cd4b28",
+            "updated": "2026-11-24T08:11:57+0000",
+            "vcs_last_commit": "2026-11-18T13:11:30+0000",
+            "vcs_last_fetch": "2026-11-24T08:11:57+0000",
+            "vcs_last_rev": "10cd6ed201dddf455156791f2ac9ece739af83f6",
             "vcs_subdir": "",
             "version": null,
             "yp_compatible_version": 44229
@@ -910,7 +910,7 @@
             "filename": "lib-perl_0.63.bb",
             "filepath": "recipes-perl/perl",
             "homepage": "https://metacpan.org/dist/lib",
-            "id": 2430956,
+            "id": 2550706,
             "inherits": "cpan cpan-base gcc gcc-native perl-version perlnative",
             "layerbranch": 1075083,
             "license": "Artistic-1.0 | GPL-1.0-or-later",
@@ -922,7 +922,7 @@
             "section": "libs",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:59+0000"
+            "updated": "2026-11-24T08:11:33+0000"
         },
         {
             "bbclassextend": "native",
@@ -933,7 +933,7 @@
             "filename": "libwhisker2-perl_2.5.bb",
             "filepath": "recipes-perl/perl",
             "homepage": "",
-            "id": 2430957,
+            "id": 2550707,
             "inherits": "cpan-base gcc gcc-native perl-version",
             "layerbranch": 1075083,
             "license": "Artistic-1.0 | GPL-1.0-or-later",
@@ -945,7 +945,7 @@
             "section": "libs",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:59+0000"
+            "updated": "2026-11-24T08:11:34+0000"
         },
         {
             "bbclassextend": "",
@@ -953,10 +953,10 @@
             "bugtracker": "",
             "configopts": " --disable-static ",
             "description": "",
-            "filename": "lynis_3.1.6.bb",
+            "filename": "lynis_3.1.7.bb",
             "filepath": "recipes-compliance/lynis",
             "homepage": "https://cisofy.com/lynis/",
-            "id": 2430958,
+            "id": 2550708,
             "inherits": "autotools autotools-brokensep gcc gcc-native siteinfo",
             "layerbranch": 1075083,
             "license": "GPL-3.0-only",
@@ -964,11 +964,11 @@
             "pn": "lynis",
             "pr": "r0",
             "provides": "lynis ",
-            "pv": "3.1.6",
+            "pv": "3.1.7",
             "section": "base",
-            "srcrev": "06153321ea50d53a27446084e646d9f43fe46e0e",
+            "srcrev": "2e99f92265760b73fd6b139868eb8d4116624030",
             "summary": "Lynis is a free and open source security and auditing tool.",
-            "updated": "2026-05-28T00:05:00+0000"
+            "updated": "2026-11-24T08:11:34+0000"
         },
         {
             "bbclassextend": "",
@@ -979,7 +979,7 @@
             "filename": "scap-security-guide_0.1.80.bb",
             "filepath": "recipes-compliance/scap-security-guide",
             "homepage": "https://www.open-scap.org/security-policies/scap-security-guide/",
-            "id": 2430959,
+            "id": 2550709,
             "inherits": "cmake gcc gcc-native pkgconfig python3-dir python3native python3targetconfig",
             "layerbranch": 1075083,
             "license": "BSD-3-Clause",
@@ -991,7 +991,7 @@
             "section": "base",
             "srcrev": "a1b32362394c7739a7a94426c61c7cb24449d9a0",
             "summary": "",
-            "updated": "2026-05-28T00:05:00+0000"
+            "updated": "2026-11-24T08:11:34+0000"
         },
         {
             "bbclassextend": "native",
@@ -999,10 +999,10 @@
             "bugtracker": "",
             "configopts": " -DENABLE_PROBES_LINUX=ON -DENABLE_PROBES_UNIX=ON                   -DENABLE_PROBES_SOLARIS=OFF -DENABLE_PROBES_INDEPENDENT=ON                   -DENABLE_OSCAP_UTIL=ON -DENABLE_OSCAP_UTIL_SSH=ON                   -DENABLE_OSCAP_UTIL_DOCKER=OFF -DENABLE_OSCAP_UTIL_CHROOT=OFF                   -DENABLE_OSCAP_UTIL_PODMAN=OFF -DENABLE_OSCAP_UTIL_VM=OFF                   -DENABLE_PROBES_WINDOWS=OFF -DENABLE_VALGRIND=OFF                   -DENABLE_SCE=ON -DENABLE_MITRE=OFF -DENABLE_TESTS=OFF                   -DCMAKE_SKIP_INSTALL_RPATH=ON -DCMAKE_SKIP_RPATH=ON                   -DPREFERRED_PYTHON_PATH=/usr/bin/python3                   -DPYTHON3_PATH=/usr/bin/python3                     -DWITH_CRYPTO=gcrypt   -DENABLE_PERL=ON -DENABLE_PYTHON3=ON -DENABLE_OSCAP_REMEDIATE_SERVICE=OFF -DENABLE_OSCAP_UTIL_AS_RPM=ON  ",
             "description": "",
-            "filename": "openscap_1.4.3.bb",
+            "filename": "openscap_1.4.4.bb",
             "filepath": "recipes-compliance/openscap",
             "homepage": "https://www.open-scap.org/tools/openscap-base/",
-            "id": 2430960,
+            "id": 2550710,
             "inherits": "cmake gcc gcc-native perlnative pkgconfig python3-dir python3native python3targetconfig systemd",
             "layerbranch": 1075083,
             "license": "LGPL-2.1-only",
@@ -1010,11 +1010,11 @@
             "pn": "openscap",
             "pr": "r0",
             "provides": "openscap ",
-            "pv": "1.4.3",
+            "pv": "1.4.4",
             "section": "base",
-            "srcrev": "24986066961363e24fcff83294995b3cfe4058ba",
+            "srcrev": "4ac56ce0e6dfdea7215b5ad202b3db20855d2507",
             "summary": "NIST Certified SCAP 1.2 toolkit",
-            "updated": "2026-05-28T00:05:00+0000"
+            "updated": "2026-11-24T08:11:34+0000"
         },
         {
             "bbclassextend": "",
@@ -1025,7 +1025,7 @@
             "filename": "chkrootkit_0.58b.bb",
             "filepath": "recipes-scanners/rootkits",
             "homepage": "http://www.chkrootkit.org/",
-            "id": 2430961,
+            "id": 2550711,
             "inherits": "autotools autotools-brokensep gcc gcc-native siteinfo",
             "layerbranch": 1075083,
             "license": "BSD-2-Clause",
@@ -1037,7 +1037,7 @@
             "section": "security",
             "srcrev": "",
             "summary": "locally checks for signs of a rootkit",
-            "updated": "2026-05-28T00:05:01+0000"
+            "updated": "2026-11-24T08:11:35+0000"
         },
         {
             "bbclassextend": "",
@@ -1048,7 +1048,7 @@
             "filename": "arpwatch_3.3.bb",
             "filepath": "recipes-scanners/arpwatch",
             "homepage": "http://ee.lbl.gov/",
-            "id": 2430962,
+            "id": 2550712,
             "inherits": "autotools autotools-brokensep gcc gcc-native siteinfo update-rc.d useradd useradd_base",
             "layerbranch": 1075083,
             "license": "BSD-4-Clause",
@@ -1060,18 +1060,18 @@
             "section": "base",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-08-25T12:08:26+0000"
+            "updated": "2026-11-24T08:11:35+0000"
         },
         {
             "bbclassextend": "",
             "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "",
-            "configopts": "-DCMAKE_BUILD_TYPE=Release -DOPTIMIZE=ON -DENABLE_JSON_SHARED=OFF                  -DCLAMAV_GROUP=clamav -DCLAMAV_USER=clamav                  -DENABLE_TESTS=OFF -DBUILD_SHARED_LIBS=ON                  -DDO_NOT_SET_RPATH=ON                  -DCMAKE_INSTALL_PREFIX=/usr                  -DCMAKE_INSTALL_SYSCONFDIR=/etc                  -DCMAKE_INSTALL_FULL_SYSCONFDIR=/etc                  -DSYSCONFDIR=/etc                  -DAPP_CONFIG_DIRECTORY=/etc/clamav                  -DHAVE_SIGNED_RIGHT_SHIFT=1                  -DHAVE_UNAME_SYSCALL=1                  -DHAVE_FD_PASSING=1                  -Dtest_run_result=0                  -Dtest_run_result__TRYRUN_OUTPUT=''                  -DCMAKE_C_FLAGS=' -O2 -g   -ffile-prefix-map=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/clamav/1.4.4/sources/clamav-1.4.4=/usr/src/debug/clamav/1.4.4  -ffile-prefix-map=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/clamav/1.4.4/build=/usr/src/debug/clamav/1.4.4  -ffile-prefix-map=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/clamav/1.4.4/recipe-sysroot=  -ffile-prefix-map=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/clamav/1.4.4/recipe-sysroot-native=  -pipe -Wno-error=format-truncation -Wno-error=unused-function'                  -DRUST_COMPILER_TARGET=i686-oe-linux-gnu                    -DENABLE_CLAMONACC=ON  -DENABLE_FRESHCLAM_DNS_FIX=OFF -DENABLE_MILTER=OFF -DENABLE_SYSTEMD=ON -DSYSTEMD_UNIT_DIR=/usr/lib/systemd/system -DENABLE_UNRAR=OFF",
+            "configopts": "-DCMAKE_BUILD_TYPE=Release -DOPTIMIZE=ON -DENABLE_JSON_SHARED=OFF                  -DCLAMAV_GROUP=clamav -DCLAMAV_USER=clamav                  -DENABLE_TESTS=OFF -DBUILD_SHARED_LIBS=ON                  -DDO_NOT_SET_RPATH=ON                  -DCMAKE_INSTALL_PREFIX=/usr                  -DCMAKE_INSTALL_SYSCONFDIR=/etc                  -DCMAKE_INSTALL_FULL_SYSCONFDIR=/etc                  -DSYSCONFDIR=/etc                  -DAPP_CONFIG_DIRECTORY=/etc/clamav                  -DHAVE_SIGNED_RIGHT_SHIFT=1                  -DHAVE_UNAME_SYSCALL=1                  -DHAVE_FD_PASSING=1                  -Dtest_run_result=0                  -Dtest_run_result__TRYRUN_OUTPUT=''                  -DCMAKE_C_FLAGS=' -O2 -g   -ffile-prefix-map=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/clamav/1.4.6/sources/clamav-1.4.6=/usr/src/debug/clamav/1.4.6  -ffile-prefix-map=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/clamav/1.4.6/build=/usr/src/debug/clamav/1.4.6  -ffile-prefix-map=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/clamav/1.4.6/recipe-sysroot=  -ffile-prefix-map=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/clamav/1.4.6/recipe-sysroot-native=  -pipe -Wno-error=format-truncation -Wno-error=unused-function'                  -DRUST_COMPILER_TARGET=i686-oe-linux-gnu                    -DENABLE_CLAMONACC=ON  -DENABLE_FRESHCLAM_DNS_FIX=OFF -DENABLE_MILTER=OFF -DENABLE_SYSTEMD=ON -DSYSTEMD_UNIT_DIR=/usr/lib/systemd/system -DENABLE_UNRAR=OFF",
             "description": "ClamAV is an open source antivirus engine for detecting trojans, viruses, malware & other malicious threats.",
-            "filename": "clamav_1.4.4.bb",
+            "filename": "clamav_1.4.6.bb",
             "filepath": "recipes-scanners/clamav",
             "homepage": "http://www.clamav.net/index.html",
-            "id": 2430963,
+            "id": 2550713,
             "inherits": "cargo cargo-update-recipe-crates cargo_common cmake gcc gcc-native multilib_header multilib_script pkgconfig python3-dir python3native rust-common rust-target-config siteinfo systemd update-alternatives useradd useradd_base",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only & LGPL-2.1-only & BSD-2-Clause & Zlib & Apache-2.0-with-LLVM-exception",
@@ -1079,11 +1079,11 @@
             "pn": "clamav",
             "pr": "r0",
             "provides": "clamav ",
-            "pv": "1.4.4",
+            "pv": "1.4.6",
             "section": "security",
             "srcrev": "f6d84be3c0048deb15c54d67e140dae062e5b82b",
             "summary": "ClamAV anti-virus utilities and scanner tools",
-            "updated": "2026-05-28T00:05:01+0000"
+            "updated": "2026-11-24T08:11:36+0000"
         },
         {
             "bbclassextend": "native",
@@ -1094,7 +1094,7 @@
             "filename": "buck-security_0.7.bb",
             "filepath": "recipes-scanners/buck-security",
             "homepage": "",
-            "id": 2430964,
+            "id": 2550714,
             "inherits": "gcc gcc-native",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -1106,7 +1106,7 @@
             "section": "security",
             "srcrev": "",
             "summary": "Linux security scanner",
-            "updated": "2026-05-28T00:05:02+0000"
+            "updated": "2026-11-24T08:11:36+0000"
         },
         {
             "bbclassextend": "native",
@@ -1117,7 +1117,7 @@
             "filename": "checksec_2.6.0.bb",
             "filepath": "recipes-scanners/checksec",
             "homepage": "https://github.com/slimm609/checksec.sh",
-            "id": 2430965,
+            "id": 2550715,
             "inherits": "gcc gcc-native",
             "layerbranch": 1075083,
             "license": "BSD-3-Clause",
@@ -1129,7 +1129,7 @@
             "section": "security",
             "srcrev": "2753ebb89fcdc96433ae8a4c4e5a49214a845be2",
             "summary": "Linux system security checks",
-            "updated": "2026-05-28T00:05:02+0000"
+            "updated": "2026-11-24T08:11:36+0000"
         },
         {
             "bbclassextend": "",
@@ -1140,7 +1140,7 @@
             "filename": "smack-test_1.0.bb",
             "filepath": "recipes-mac/smack",
             "homepage": "",
-            "id": 2430966,
+            "id": 2550716,
             "inherits": "features_check gcc gcc-native",
             "layerbranch": 1075083,
             "license": "MIT",
@@ -1152,7 +1152,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Smack test scripts",
-            "updated": "2026-05-28T00:05:02+0000"
+            "updated": "2026-11-24T08:11:36+0000"
         },
         {
             "bbclassextend": "",
@@ -1163,7 +1163,7 @@
             "filename": "udp-smack-test_1.0.bb",
             "filepath": "recipes-mac/smack",
             "homepage": "",
-            "id": 2430967,
+            "id": 2550717,
             "inherits": "gcc gcc-native",
             "layerbranch": 1075083,
             "license": "MIT",
@@ -1175,7 +1175,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Binary used to test smack udp sockets",
-            "updated": "2026-05-28T00:05:03+0000"
+            "updated": "2026-11-24T08:11:36+0000"
         },
         {
             "bbclassextend": "",
@@ -1186,7 +1186,7 @@
             "filename": "tcp-smack-test_1.0.bb",
             "filepath": "recipes-mac/smack",
             "homepage": "",
-            "id": 2430968,
+            "id": 2550718,
             "inherits": "gcc gcc-native",
             "layerbranch": 1075083,
             "license": "MIT",
@@ -1198,7 +1198,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Binary used to test smack tcp sockets",
-            "updated": "2026-05-28T00:05:03+0000"
+            "updated": "2026-11-24T08:11:37+0000"
         },
         {
             "bbclassextend": "",
@@ -1209,7 +1209,7 @@
             "filename": "mmap-smack-test_1.0.bb",
             "filepath": "recipes-mac/smack",
             "homepage": "",
-            "id": 2430969,
+            "id": 2550719,
             "inherits": "gcc gcc-native",
             "layerbranch": 1075083,
             "license": "MIT",
@@ -1221,7 +1221,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Mmap binary used to test smack mmap attribute",
-            "updated": "2026-05-28T00:05:03+0000"
+            "updated": "2026-11-24T08:11:37+0000"
         },
         {
             "bbclassextend": "native",
@@ -1232,7 +1232,7 @@
             "filename": "smack_1.3.1.bb",
             "filepath": "recipes-mac/smack",
             "homepage": "https://github.com/smack-team/smack",
-            "id": 2430970,
+            "id": 2550720,
             "inherits": "autotools features_check gcc gcc-native pkgconfig ptest siteinfo systemd update-rc.d",
             "layerbranch": 1075083,
             "license": "LGPL-2.1-only",
@@ -1244,7 +1244,7 @@
             "section": "Security/Access Control",
             "srcrev": "4a102c7584b39ce693995ffb65e0918a9df98dd8",
             "summary": "",
-            "updated": "2026-05-28T00:05:03+0000"
+            "updated": "2026-11-24T08:11:37+0000"
         },
         {
             "bbclassextend": "",
@@ -1255,7 +1255,7 @@
             "filename": "apparmor_4.0.3.bb",
             "filepath": "recipes-mac/AppArmor",
             "homepage": "http://apparmor.net/",
-            "id": 2430971,
+            "id": 2550721,
             "inherits": "autotools autotools-brokensep bash-completion cpan cpan-base features_check gcc gcc-native perl-version perlnative pkgconfig python3-dir python3native python3targetconfig python_pep517 setuptools3 setuptools3-base siteinfo systemd update-rc.d",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only & GPL-2.0-or-later & BSD-3-Clause & LGPL-2.1-or-later",
@@ -1267,7 +1267,7 @@
             "section": "admin",
             "srcrev": "b4dfdf50f50ed1d64161424d036a2453645f0cfe",
             "summary": "AppArmor another MAC control system",
-            "updated": "2026-05-28T00:05:03+0000"
+            "updated": "2026-11-24T08:11:37+0000"
         },
         {
             "bbclassextend": "",
@@ -1275,10 +1275,10 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "TOMOYO Linux is a Mandatory Access Control (MAC) implementation for Linux that can be used to increase the security of a system, while also being useful purely as a system analysis tool. \\nTo start via command line add: \\nsecurity=tomoyo TOMOYO_trigger=/usr/lib/systemd/systemd \\nTo initialize: \\n/usr/lib/ccs/init_policy",
-            "filename": "ccs-tools_1.8.9.bb",
+            "filename": "ccs-tools_1.8.14.bb",
             "filepath": "recipes-mac/ccs-tools",
             "homepage": "",
-            "id": 2430972,
+            "id": 2550722,
             "inherits": "features_check gcc gcc-native",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -1286,11 +1286,11 @@
             "pn": "ccs-tools",
             "pr": "r0",
             "provides": "ccs-tools ",
-            "pv": "1.8.9",
+            "pv": "1.8.14",
             "section": "security",
             "srcrev": "",
             "summary": "Tomoyo",
-            "updated": "2026-05-28T00:05:03+0000"
+            "updated": "2026-11-24T08:11:37+0000"
         },
         {
             "bbclassextend": "",
@@ -1301,7 +1301,7 @@
             "filename": "firejail_0.9.72.bb",
             "filepath": "recipes-security/Firejail",
             "homepage": "",
-            "id": 2430973,
+            "id": 2550723,
             "inherits": "autotools autotools-brokensep bash-completion features_check gcc gcc-native pkgconfig siteinfo",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -1313,7 +1313,7 @@
             "section": "base",
             "srcrev": "2551bc71f14052344666f3ca2ad67f5b798020b9",
             "summary": "Linux namespaces and seccomp-bpf sandbox",
-            "updated": "2026-08-25T12:08:26+0000"
+            "updated": "2026-11-24T08:11:37+0000"
         },
         {
             "bbclassextend": "",
@@ -1324,7 +1324,7 @@
             "filename": "chipsec_1.13.16.bb",
             "filepath": "recipes-security/chipsec",
             "homepage": "",
-            "id": 2430974,
+            "id": 2550724,
             "inherits": "gcc gcc-native kernel-arch kernel-module-split module module-base pkgconfig python3-dir python3native python3targetconfig python_pep517 setuptools3 setuptools3-base",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -1336,18 +1336,18 @@
             "section": "base",
             "srcrev": "c5e396716caf3749f728e43d0895317b593f5b95",
             "summary": "CHIPSEC: Platform Security Assessment Framework",
-            "updated": "2026-05-28T00:05:04+0000"
+            "updated": "2026-11-24T08:11:37+0000"
         },
         {
             "bbclassextend": "",
             "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "",
-            "configopts": "     --with-libpcap-include=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/aircrack-ng/1.7/recipe-sysroot/usr/include/pcap     ac_cv_prog_ETHTOOL=/usr/bin/ethtool  --disable-static  --with-experimental=yes --with-ext-scripts=no --with-sqlite3=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/aircrack-ng/1.7/recipe-sysroot/usr",
+            "configopts": "     --with-libpcap-include=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/aircrack-ng/1.7/recipe-sysroot/usr/include/pcap     ac_cv_prog_ETHTOOL=/usr/bin/ethtool  --disable-static  --with-experimental=yes --with-ext-scripts=no --with-sqlite3=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/aircrack-ng/1.7/recipe-sysroot/usr",
             "description": "Aircrack-ng is an 802.11 WEP and WPA-PSK keys cracking program that can recover keys once enough data packets have been captured. It implements the standard FMS attack along with some optimizations like KoreK attacks, as well as the PTW attack, thus making the attack much faster compared to other WEP cracking tools.",
             "filename": "aircrack-ng_1.7.bb",
             "filepath": "recipes-security/aircrack-ng",
             "homepage": "",
-            "id": 2430975,
+            "id": 2550725,
             "inherits": "autotools autotools-brokensep gcc gcc-native pkgconfig python3-dir python3native python3targetconfig siteinfo",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -1359,7 +1359,7 @@
             "section": "security",
             "srcrev": "",
             "summary": "Aircrack-ng is a set of tools for auditing wireless networks",
-            "updated": "2026-05-28T00:05:04+0000"
+            "updated": "2026-11-24T08:11:38+0000"
         },
         {
             "bbclassextend": "",
@@ -1370,7 +1370,7 @@
             "filename": "sshguard_2.5.1.bb",
             "filepath": "recipes-security/sshguard",
             "homepage": "https://www.sshguard.net/",
-            "id": 2430976,
+            "id": 2550726,
             "inherits": "autotools autotools-brokensep gcc gcc-native siteinfo",
             "layerbranch": 1075083,
             "license": "BSD-1-Clause",
@@ -1382,7 +1382,7 @@
             "section": "base",
             "srcrev": "",
             "summary": " Intelligently block brute-force attacks by aggregating system logs ",
-            "updated": "2026-05-28T00:05:04+0000"
+            "updated": "2026-11-24T08:11:38+0000"
         },
         {
             "bbclassextend": "",
@@ -1393,7 +1393,7 @@
             "filename": "redhat-security_1.0.bb",
             "filepath": "recipes-security/redhat-security",
             "homepage": "",
-            "id": 2430977,
+            "id": 2550727,
             "inherits": "gcc gcc-native",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -1405,7 +1405,7 @@
             "section": "security",
             "srcrev": "",
             "summary": "redhat security tools",
-            "updated": "2026-05-28T00:05:04+0000"
+            "updated": "2026-11-24T08:11:38+0000"
         },
         {
             "bbclassextend": "",
@@ -1416,7 +1416,7 @@
             "filename": "fscryptctl_1.1.0.bb",
             "filepath": "recipes-security/fscryptctl",
             "homepage": "https://github.com/google/fscryptctl",
-            "id": 2430978,
+            "id": 2550728,
             "inherits": "gcc gcc-native",
             "layerbranch": 1075083,
             "license": "Apache-2.0",
@@ -1428,7 +1428,7 @@
             "section": "base",
             "srcrev": "7c80c73c084ce9ea49a03b814dac7a82fd7b4c23",
             "summary": "low-level tool handling Linux filesystem encryption",
-            "updated": "2026-05-28T00:05:04+0000"
+            "updated": "2026-11-24T08:11:38+0000"
         },
         {
             "bbclassextend": "",
@@ -1436,10 +1436,10 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "",
-            "filename": "krill_0.12.3.bb",
+            "filename": "krill_0.16.0.bb",
             "filepath": "recipes-security/krill",
             "homepage": "https://www.nlnetlabs.nl/projects/rpki/krill/",
-            "id": 2430979,
+            "id": 2550729,
             "inherits": "cargo cargo-update-recipe-crates cargo_common gcc gcc-native pkgconfig python3-dir python3native rust-common rust-target-config systemd useradd useradd_base",
             "layerbranch": 1075083,
             "license": "MPL-2.0",
@@ -1447,11 +1447,11 @@
             "pn": "krill",
             "pr": "r0",
             "provides": "krill ",
-            "pv": "0.12.3",
+            "pv": "0.16.0",
             "section": "base",
-            "srcrev": "e92098419c7ad82939e0483bc76df21eff705b80",
+            "srcrev": "b2a26cd9f44a385d8a62a0199b082f44e5062039",
             "summary": "Resource Public Key Infrastructure (RPKI) daemon",
-            "updated": "2026-05-28T00:05:05+0000"
+            "updated": "2026-11-24T08:11:40+0000"
         },
         {
             "bbclassextend": "",
@@ -1462,7 +1462,7 @@
             "filename": "glome_git.bb",
             "filepath": "recipes-security/glome",
             "homepage": "https://github.com/google/glome",
-            "id": 2430980,
+            "id": 2550730,
             "inherits": "gcc gcc-native meson meson-routines pkgconfig python3-dir python3native qemu siteinfo",
             "layerbranch": 1075083,
             "license": "Apache-2.0",
@@ -1474,18 +1474,18 @@
             "section": "base",
             "srcrev": "48d28f82bd51ae4bccc84fbbee93c375b026596b",
             "summary": "GLOME Login Client",
-            "updated": "2026-05-28T00:05:06+0000"
+            "updated": "2026-11-24T08:11:41+0000"
         },
         {
             "bbclassextend": "",
             "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "",
-            "configopts": " --with-libnet-dir=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/isic/0.07/recipe-sysroot/usr/lib  --disable-static ",
+            "configopts": " --with-libnet-dir=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/isic/0.07/recipe-sysroot/usr/lib  --disable-static ",
             "description": "ISIC is a suite of utilities to exercise the stability of an IP Stack and its component stacks (TCP, UDP, ICMP et. al.)",
             "filename": "isic_0.07.bb",
             "filepath": "recipes-security/isic",
             "homepage": "http://isic.sourceforge.net/",
-            "id": 2430981,
+            "id": 2550731,
             "inherits": "autotools autotools-brokensep gcc gcc-native siteinfo",
             "layerbranch": 1075083,
             "license": "BSD-2-Clause",
@@ -1497,7 +1497,7 @@
             "section": "security",
             "srcrev": "",
             "summary": "ISIC -- IP Stack Integrity Checker",
-            "updated": "2026-05-28T00:05:06+0000"
+            "updated": "2026-11-24T08:11:41+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -1508,7 +1508,7 @@
             "filename": "fscrypt_1.1.0.bb",
             "filepath": "recipes-security/fscrypt",
             "homepage": "https://github.com/google/fscrypt",
-            "id": 2430982,
+            "id": 2550732,
             "inherits": "features_check gcc gcc-native go goarch linuxloader",
             "layerbranch": 1075083,
             "license": "Apache-2.0",
@@ -1520,18 +1520,18 @@
             "section": "base",
             "srcrev": "7c80c73c084ce9ea49a03b814dac7a82fd7b4c23",
             "summary": "fscrypt is a high-level tool for the management of Linux filesystem encryption",
-            "updated": "2026-05-28T00:05:06+0000"
+            "updated": "2026-11-24T08:11:41+0000"
         },
         {
             "bbclassextend": "",
             "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "",
-            "configopts": " --with-libxml2=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/opendnssec/2.1.14/recipe-sysroot/usr --with-ldns=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/opendnssec/2.1.14/recipe-sysroot/usr                  --with-ssl=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/opendnssec/2.1.14/recipe-sysroot/usr   --disable-static   --without-cunit    --without-readline --with-sqlite3=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/opendnssec/2.1.14/recipe-sysroot/usr  --without-libunwind",
+            "configopts": " --with-libxml2=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/opendnssec/2.1.14/recipe-sysroot/usr --with-ldns=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/opendnssec/2.1.14/recipe-sysroot/usr                  --with-ssl=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/opendnssec/2.1.14/recipe-sysroot/usr   --disable-static   --without-cunit    --without-readline --with-sqlite3=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/opendnssec/2.1.14/recipe-sysroot/usr  --without-libunwind",
             "description": "",
             "filename": "opendnssec_2.1.14.bb",
             "filepath": "recipes-security/opendnssec",
             "homepage": "https://www.opendnssec.org",
-            "id": 2430983,
+            "id": 2550733,
             "inherits": "autotools gcc gcc-native github-releases perlnative pkgconfig siteinfo",
             "layerbranch": 1075083,
             "license": "BSD-2-Clause",
@@ -1543,7 +1543,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "OpenDNSSEC is a policy-based zone signer that automates the process of keeping track of DNSSEC keys and the signing of zones",
-            "updated": "2026-05-28T00:05:07+0000"
+            "updated": "2026-11-24T08:11:41+0000"
         },
         {
             "bbclassextend": "",
@@ -1554,7 +1554,7 @@
             "filename": "ncrack_0.7.bb",
             "filepath": "recipes-security/ncrack",
             "homepage": "https://nmap.org/ncrack",
-            "id": 2430985,
+            "id": 2550734,
             "inherits": "autotools autotools-brokensep gcc gcc-native siteinfo",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -1566,7 +1566,7 @@
             "section": "security",
             "srcrev": "7fab46addcb99326cbf60f41dbde22a1e87aebad",
             "summary": "Network authentication cracking tool",
-            "updated": "2026-05-28T00:05:07+0000"
+            "updated": "2026-11-24T08:11:41+0000"
         },
         {
             "bbclassextend": "",
@@ -1577,7 +1577,7 @@
             "filename": "cryptmount_6.2.0.bb",
             "filepath": "recipes-security/cryptmount",
             "homepage": "http://cryptmount.sourceforge.net/",
-            "id": 2430987,
+            "id": 2550735,
             "inherits": "autotools autotools-brokensep gcc gcc-native gettext pkgconfig siteinfo systemd",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -1589,7 +1589,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Linux encrypted filesystem management tool",
-            "updated": "2026-05-28T00:05:07+0000"
+            "updated": "2026-11-24T08:11:41+0000"
         },
         {
             "bbclassextend": "",
@@ -1600,7 +1600,7 @@
             "filename": "google-authenticator-libpam_1.11.bb",
             "filepath": "recipes-security/google-authenticator-libpam",
             "homepage": "https://github.com/google/google-authenticator-libpam",
-            "id": 2430988,
+            "id": 2550736,
             "inherits": "autotools features_check gcc gcc-native siteinfo",
             "layerbranch": 1075083,
             "license": "Apache-2.0",
@@ -1612,7 +1612,7 @@
             "section": "base",
             "srcrev": "016774b0b75ee8f5e80028998d386de762ba1697",
             "summary": "Google Authenticator PAM module",
-            "updated": "2026-08-25T12:08:26+0000"
+            "updated": "2026-11-24T08:11:42+0000"
         },
         {
             "bbclassextend": "",
@@ -1623,7 +1623,7 @@
             "filename": "ding-libs_0.6.1.bb",
             "filepath": "recipes-security/libdhash",
             "homepage": "https://fedorahosted.org/released/ding-libs",
-            "id": 2430989,
+            "id": 2550737,
             "inherits": "autotools gcc gcc-native pkgconfig siteinfo",
             "layerbranch": 1075083,
             "license": "GPL-3.0-or-later",
@@ -1635,7 +1635,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Dynamic hash table implementation",
-            "updated": "2026-05-28T00:05:07+0000"
+            "updated": "2026-11-24T08:11:42+0000"
         },
         {
             "bbclassextend": "",
@@ -1646,7 +1646,7 @@
             "filename": "libgssglue_0.9.bb",
             "filepath": "recipes-security/libgssglue",
             "homepage": "https://gitlab.com/gsasl/libgssglue",
-            "id": 2430990,
+            "id": 2550738,
             "inherits": "autotools autotools-brokensep gcc gcc-native ptest siteinfo",
             "layerbranch": 1075083,
             "license": "BSD-3-Clause | HPND",
@@ -1658,7 +1658,7 @@
             "section": "libs",
             "srcrev": "ada76bdaec665f70505f0b3aefe871b873e7c4b6",
             "summary": "Exports a gssapi interface which calls other gssapi libraries",
-            "updated": "2026-05-28T00:05:08+0000"
+            "updated": "2026-11-24T08:11:42+0000"
         },
         {
             "bbclassextend": "",
@@ -1669,7 +1669,7 @@
             "filename": "ecryptfs-utils_111.bb",
             "filepath": "recipes-security/ecryptfs-utils",
             "homepage": "https://launchpad.net/ecryptfs",
-            "id": 2430991,
+            "id": 2550739,
             "inherits": "autotools gcc gcc-native pkgconfig siteinfo systemd",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -1681,7 +1681,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "The eCryptfs mount helper and support libraries",
-            "updated": "2026-05-28T00:05:08+0000"
+            "updated": "2026-11-24T08:11:42+0000"
         },
         {
             "bbclassextend": "",
@@ -1692,7 +1692,7 @@
             "filename": "checksecurity_2.0.16.bb",
             "filepath": "dynamic-layers/meta-perl/recipes-scanners/checksecurity",
             "homepage": "",
-            "id": 2430992,
+            "id": 2550740,
             "inherits": "gcc gcc-native",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -1704,7 +1704,7 @@
             "section": "security",
             "srcrev": "",
             "summary": "basic system security checks",
-            "updated": "2026-05-28T00:05:08+0000"
+            "updated": "2026-11-24T08:11:42+0000"
         },
         {
             "bbclassextend": "",
@@ -1715,7 +1715,7 @@
             "filename": "bastille_3.2.1.bb",
             "filepath": "dynamic-layers/meta-perl/recipes-security/bastille",
             "homepage": "",
-            "id": 2430993,
+            "id": 2550741,
             "inherits": "gcc gcc-native",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -1727,7 +1727,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Linux hardening tool",
-            "updated": "2026-05-28T00:05:08+0000"
+            "updated": "2026-11-24T08:11:43+0000"
         },
         {
             "bbclassextend": "",
@@ -1738,7 +1738,7 @@
             "filename": "nikto_2.1.6.bb",
             "filepath": "dynamic-layers/meta-perl/recipes-security/nikto",
             "homepage": "https://cirt.net/Nikto2",
-            "id": 2430994,
+            "id": 2550742,
             "inherits": "gcc gcc-native",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -1750,18 +1750,18 @@
             "section": "security",
             "srcrev": "f1bbd1a8756c076c8fd4f4dd0bc34a8ef215ae79",
             "summary": "web server scanner",
-            "updated": "2026-05-28T00:05:08+0000"
+            "updated": "2026-11-24T08:11:43+0000"
         },
         {
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "      --disable-cifs-idmap-plugin     --without-nfsv4-idmapd-plugin     --without-ipa-getkeytab     --without-python2-bindings     --enable-pammoddir=/usr/lib/security     --with-xml-catalog-path=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/sssd/2.10.2/recipe-sysroot-native/etc/xml/catalog     --with-pid-path=/run/sssd     --with-os=fedora     --with-sssd-user=sssd  --disable-static  --with-autofs    --without-kcm  --with-manpages=no  --with-libnl=no  --without-oidc-child  --without-python3-bindings python3dir=/usr/lib/python3.14/site-packages  --with-samba=no  --with-selinux=no  --with-ssh=no --with-sudo --with-initscript=systemd --with-systemdunitdir=/usr/lib/systemd/system --with-systemdconfdir=/etc/systemd/system --enable-nls",
+            "configopts": "      --disable-cifs-idmap-plugin     --without-nfsv4-idmapd-plugin     --without-ipa-getkeytab     --without-python2-bindings     --enable-pammoddir=/usr/lib/security     --with-xml-catalog-path=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/sssd/2.13.1/recipe-sysroot-native/etc/xml/catalog     --with-pid-path=/run/sssd     --with-os=fedora     --with-sssd-user=sssd  --disable-static  --with-autofs    --without-kcm  --with-manpages=no  --with-libnl=no  --without-oidc-child  --without-python3-bindings python3dir=/usr/lib/python3.14/site-packages  --with-samba=no  --with-selinux=no  --with-ssh=no --with-sudo --with-initscript=systemd --with-systemdunitdir=/usr/lib/systemd/system --with-systemdconfdir=/etc/systemd/system --enable-nls",
             "description": "SSSD is a system security services daemon",
-            "filename": "sssd_2.10.2.bb",
+            "filename": "sssd_2.13.1.bb",
             "filepath": "dynamic-layers/networking-layer/recipes-security/sssd",
             "homepage": "https://pagure.io/SSSD/sssd/",
-            "id": 2430995,
+            "id": 2550743,
             "inherits": "autotools features_check gcc gcc-native gettext github-releases pkgconfig python3-dir python3native siteinfo systemd useradd useradd_base",
             "layerbranch": 1075083,
             "license": "GPL-3.0-or-later",
@@ -1769,11 +1769,11 @@
             "pn": "sssd",
             "pr": "r0",
             "provides": "sssd ",
-            "pv": "2.10.2",
+            "pv": "2.13.1",
             "section": "base",
             "srcrev": "",
             "summary": "system security services daemon",
-            "updated": "2026-05-28T00:05:09+0000"
+            "updated": "2026-11-24T08:11:43+0000"
         },
         {
             "bbclassextend": "",
@@ -1784,7 +1784,7 @@
             "filename": "python3-xmldiff_2.7.0.bb",
             "filepath": "dynamic-layers/meta-python/recipes-devtools/python",
             "homepage": "",
-            "id": 2430996,
+            "id": 2550744,
             "inherits": "gcc gcc-native pypi python3-dir python3native python3targetconfig python_pep517 python_setuptools_build_meta setuptools3-base",
             "layerbranch": 1075083,
             "license": "MIT",
@@ -1796,7 +1796,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:09+0000"
+            "updated": "2026-11-24T08:11:43+0000"
         },
         {
             "bbclassextend": "",
@@ -1807,7 +1807,7 @@
             "filename": "python3-segno_1.5.2.bb",
             "filepath": "dynamic-layers/meta-python/recipes-devtools/python",
             "homepage": "",
-            "id": 2430997,
+            "id": 2550745,
             "inherits": "gcc gcc-native pypi python3-dir python3native python3targetconfig python_pep517 python_setuptools_build_meta setuptools3-base",
             "layerbranch": 1075083,
             "license": "BSD-3-Clause",
@@ -1819,7 +1819,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:09+0000"
+            "updated": "2026-11-24T08:11:43+0000"
         },
         {
             "bbclassextend": "",
@@ -1830,7 +1830,7 @@
             "filename": "python3-flask-script_2.0.6.bb",
             "filepath": "dynamic-layers/meta-python/recipes-devtools/python",
             "homepage": "",
-            "id": 2430998,
+            "id": 2550746,
             "inherits": "gcc gcc-native pypi python3-dir python3native python3targetconfig python_pep517 python_setuptools_build_meta setuptools3-base",
             "layerbranch": 1075083,
             "license": "BSD-3-Clause",
@@ -1842,7 +1842,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:09+0000"
+            "updated": "2026-11-24T08:11:43+0000"
         },
         {
             "bbclassextend": "",
@@ -1853,7 +1853,7 @@
             "filename": "python3-yamlpath_3.8.2.bb",
             "filepath": "dynamic-layers/meta-python/recipes-devtools/python",
             "homepage": "",
-            "id": 2430999,
+            "id": 2550747,
             "inherits": "gcc gcc-native pypi python3-dir python3native python3targetconfig python_pep517 python_setuptools_build_meta setuptools3-base",
             "layerbranch": 1075083,
             "license": "ISC",
@@ -1865,7 +1865,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:10+0000"
+            "updated": "2026-11-24T08:11:44+0000"
         },
         {
             "bbclassextend": "",
@@ -1876,7 +1876,7 @@
             "filename": "python3-pyinotify_0.9.6.bb",
             "filepath": "dynamic-layers/meta-python/recipes-devtools/python",
             "homepage": "",
-            "id": 2431000,
+            "id": 2550748,
             "inherits": "gcc gcc-native pypi python3-dir python3native python3targetconfig python_pep517 python_setuptools_build_meta setuptools3-base",
             "layerbranch": 1075083,
             "license": "MIT",
@@ -1888,7 +1888,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:10+0000"
+            "updated": "2026-11-24T08:11:44+0000"
         },
         {
             "bbclassextend": "",
@@ -1899,7 +1899,7 @@
             "filename": "python3-json2html_1.3.0.bb",
             "filepath": "dynamic-layers/meta-python/recipes-devtools/python",
             "homepage": "",
-            "id": 2431001,
+            "id": 2550749,
             "inherits": "gcc gcc-native pypi python3-dir python3native python3targetconfig python_pep517 python_setuptools_build_meta setuptools3-base",
             "layerbranch": 1075083,
             "license": "MIT",
@@ -1911,7 +1911,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:10+0000"
+            "updated": "2026-11-24T08:11:44+0000"
         },
         {
             "bbclassextend": "",
@@ -1922,7 +1922,7 @@
             "filename": "python3-privacyidea_3.9.1.bb",
             "filepath": "dynamic-layers/meta-python/recipes-security/mfa",
             "homepage": "http://www.privacyidea.org/",
-            "id": 2431002,
+            "id": 2550750,
             "inherits": "gcc gcc-native pypi python3-dir python3native python3targetconfig python_pep517 python_setuptools_build_meta setuptools3-base",
             "layerbranch": 1075083,
             "license": "AGPL-3.0-only",
@@ -1934,7 +1934,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "identity, multifactor authentication (OTP), authorization, audit",
-            "updated": "2026-05-28T00:05:10+0000"
+            "updated": "2026-11-24T08:11:44+0000"
         },
         {
             "bbclassextend": "",
@@ -1945,7 +1945,7 @@
             "filename": "python3-oauth2client_4.1.3.bb",
             "filepath": "dynamic-layers/meta-python/recipes-security/python",
             "homepage": "",
-            "id": 2431003,
+            "id": 2550751,
             "inherits": "gcc gcc-native pypi python3-dir python3native python3targetconfig python_pep517 python_setuptools_build_meta setuptools3-base",
             "layerbranch": 1075083,
             "license": "Apache-2.0",
@@ -1957,7 +1957,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "Add version info to file paths.",
-            "updated": "2026-05-28T00:05:10+0000"
+            "updated": "2026-11-24T08:11:44+0000"
         },
         {
             "bbclassextend": "",
@@ -1968,7 +1968,7 @@
             "filename": "python3-fail2ban_git.bb",
             "filepath": "dynamic-layers/meta-python/recipes-security/fail2ban",
             "homepage": "http://www.fail2ban.org",
-            "id": 2431004,
+            "id": 2550752,
             "inherits": "gcc gcc-native ptest python3-dir python3native python3targetconfig setuptools3-base setuptools3_legacy systemd update-rc.d",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -1980,7 +1980,7 @@
             "section": "base",
             "srcrev": "2856092709470250dc299931bc748f112590059f",
             "summary": "Daemon to ban hosts that cause multiple authentication errors.",
-            "updated": "2026-05-28T00:05:10+0000"
+            "updated": "2026-11-24T08:11:45+0000"
         },
         {
             "bbclassextend": "",
@@ -1991,7 +1991,7 @@
             "filename": "lkrg-module_0.9.7.bb",
             "filepath": "recipes-kernel/lkrg",
             "homepage": "https://www.openwall.com/lkrg/",
-            "id": 2431005,
+            "id": 2550753,
             "inherits": "gcc gcc-native kernel-arch kernel-module-split module module-base pkgconfig",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -2003,7 +2003,7 @@
             "section": "security",
             "srcrev": "5dc5cfea1f4dc8febdd5274d99e277c17df06acc",
             "summary": "Linux Kernel Runtime Guard",
-            "updated": "2026-05-28T00:05:11+0000"
+            "updated": "2026-11-24T08:11:45+0000"
         },
         {
             "bbclassextend": "",
@@ -2014,7 +2014,7 @@
             "filename": "packagegroup-core-security.bb",
             "filepath": "recipes-core/packagegroup",
             "homepage": "",
-            "id": 2431006,
+            "id": 2550754,
             "inherits": "gcc gcc-native packagegroup",
             "layerbranch": 1075083,
             "license": "MIT",
@@ -2026,7 +2026,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:11+0000"
+            "updated": "2026-11-24T08:11:45+0000"
         },
         {
             "bbclassextend": "",
@@ -2037,7 +2037,7 @@
             "filename": "security-build-image.bb",
             "filepath": "recipes-core/images",
             "homepage": "",
-            "id": 2431007,
+            "id": 2550755,
             "inherits": "core-image create-spdx-image-3.0 create-spdx-sdk-3.0 gcc gcc-native image image-artifact-names image-postinst-intercepts image_types image_types_wic kernel-arch license_image nopackages overlayfs-etc populate_sdk_base populate_sdk_ext qemuboot rootfs-post",
             "layerbranch": 1075083,
             "license": "MIT",
@@ -2049,7 +2049,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:11+0000"
+            "updated": "2026-11-24T08:11:45+0000"
         },
         {
             "bbclassextend": "",
@@ -2060,7 +2060,7 @@
             "filename": "security-test-image.bb",
             "filepath": "recipes-core/images",
             "homepage": "",
-            "id": 2431008,
+            "id": 2550756,
             "inherits": "core-image create-spdx-image-3.0 create-spdx-sdk-3.0 gcc gcc-native image image-artifact-names image-postinst-intercepts image_types image_types_wic kernel-arch license_image nopackages overlayfs-etc populate_sdk_base populate_sdk_ext qemuboot rootfs-post",
             "layerbranch": 1075083,
             "license": "MIT",
@@ -2072,7 +2072,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:12+0000"
+            "updated": "2026-11-24T08:11:46+0000"
         },
         {
             "bbclassextend": "",
@@ -2083,7 +2083,7 @@
             "filename": "security-server-image.bb",
             "filepath": "recipes-core/images",
             "homepage": "",
-            "id": 2431009,
+            "id": 2550757,
             "inherits": "core-image create-spdx-image-3.0 create-spdx-sdk-3.0 gcc gcc-native image image-artifact-names image-postinst-intercepts image_types image_types_wic kernel-arch license_image nopackages overlayfs-etc populate_sdk_base populate_sdk_ext qemuboot rootfs-post",
             "layerbranch": 1075083,
             "license": "MIT",
@@ -2095,7 +2095,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:12+0000"
+            "updated": "2026-11-24T08:11:46+0000"
         },
         {
             "bbclassextend": "",
@@ -2106,7 +2106,7 @@
             "filename": "dm-verity-image-initramfs.bb",
             "filepath": "recipes-core/images",
             "homepage": "",
-            "id": 2431010,
+            "id": 2550758,
             "inherits": "core-image create-spdx-image-3.0 create-spdx-sdk-3.0 gcc gcc-native image image-artifact-names image-postinst-intercepts image_types image_types_wic kernel-arch license_image nopackages overlayfs-etc populate_sdk_base populate_sdk_ext qemuboot rootfs-post",
             "layerbranch": 1075083,
             "license": "",
@@ -2118,7 +2118,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:12+0000"
+            "updated": "2026-11-24T08:11:46+0000"
         },
         {
             "bbclassextend": "",
@@ -2129,7 +2129,7 @@
             "filename": "security-client-image.bb",
             "filepath": "recipes-core/images",
             "homepage": "",
-            "id": 2431011,
+            "id": 2550759,
             "inherits": "core-image create-spdx-image-3.0 create-spdx-sdk-3.0 gcc gcc-native image image-artifact-names image-postinst-intercepts image_types image_types_wic kernel-arch license_image nopackages overlayfs-etc populate_sdk_base populate_sdk_ext qemuboot rootfs-post",
             "layerbranch": 1075083,
             "license": "MIT",
@@ -2141,18 +2141,18 @@
             "section": "base",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:13+0000"
+            "updated": "2026-11-24T08:11:46+0000"
         },
         {
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": " INSTALL='install -p' --disable-static   --enable-posix-acl  ac_cv_header_auparse_h=no --enable-ipv6     --with-database=postgresql --enable-xml-log PGSQL_INC_DIR=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/samhain-server/4.5.3/recipe-sysroot/usr/include PGSQL_LIB_DIR=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/samhain-server/4.5.3/recipe-sysroot/usr/lib --with-ps-path=/usr/bin/ps  --disable-selinux    ",
+            "configopts": " INSTALL='install -p' --disable-static   --enable-posix-acl  ac_cv_header_auparse_h=no --enable-ipv6     --with-database=postgresql --enable-xml-log PGSQL_INC_DIR=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/samhain-server/4.5.3/recipe-sysroot/usr/include PGSQL_LIB_DIR=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/samhain-server/4.5.3/recipe-sysroot/usr/lib --with-ps-path=/usr/bin/ps  --disable-selinux    ",
             "description": "Provides file integrity checking and log file monitoring/analysis",
             "filename": "samhain-server.bb",
             "filepath": "recipes-ids/samhain",
             "homepage": "http://www.la-samhna.de/samhain/",
-            "id": 2431012,
+            "id": 2550760,
             "inherits": "autotools autotools-brokensep gcc gcc-native pkgconfig siteinfo systemd update-rc.d",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -2164,18 +2164,18 @@
             "section": "base",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:13+0000"
+            "updated": "2026-11-24T08:11:47+0000"
         },
         {
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": " INSTALL='install -p' --disable-static   --enable-posix-acl  ac_cv_header_auparse_h=no --enable-ipv6     --with-database=postgresql --enable-xml-log PGSQL_INC_DIR=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/samhain-standalone/4.5.3/recipe-sysroot/usr/include PGSQL_LIB_DIR=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/samhain-standalone/4.5.3/recipe-sysroot/usr/lib --with-ps-path=/usr/bin/ps  --disable-selinux    ",
+            "configopts": " INSTALL='install -p' --disable-static   --enable-posix-acl  ac_cv_header_auparse_h=no --enable-ipv6     --with-database=postgresql --enable-xml-log PGSQL_INC_DIR=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/samhain-standalone/4.5.3/recipe-sysroot/usr/include PGSQL_LIB_DIR=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/samhain-standalone/4.5.3/recipe-sysroot/usr/lib --with-ps-path=/usr/bin/ps  --disable-selinux    ",
             "description": "Provides file integrity checking and log file monitoring/analysis",
             "filename": "samhain-standalone.bb",
             "filepath": "recipes-ids/samhain",
             "homepage": "http://www.la-samhna.de/samhain/",
-            "id": 2431013,
+            "id": 2550761,
             "inherits": "autotools autotools-brokensep gcc gcc-native pkgconfig ptest siteinfo systemd update-rc.d",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -2187,18 +2187,18 @@
             "section": "base",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:13+0000"
+            "updated": "2026-11-24T08:11:47+0000"
         },
         {
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": " INSTALL='install -p'          --with-logserver=NULL         --with-port=49777          --disable-static   --enable-posix-acl  ac_cv_header_auparse_h=no --enable-ipv6     --with-database=postgresql --enable-xml-log PGSQL_INC_DIR=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/samhain-client/4.5.3/recipe-sysroot/usr/include PGSQL_LIB_DIR=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/samhain-client/4.5.3/recipe-sysroot/usr/lib --with-ps-path=/usr/bin/ps  --disable-selinux    ",
+            "configopts": " INSTALL='install -p'          --with-logserver=NULL         --with-port=49777          --disable-static   --enable-posix-acl  ac_cv_header_auparse_h=no --enable-ipv6     --with-database=postgresql --enable-xml-log PGSQL_INC_DIR=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/samhain-client/4.5.3/recipe-sysroot/usr/include PGSQL_LIB_DIR=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/samhain-client/4.5.3/recipe-sysroot/usr/lib --with-ps-path=/usr/bin/ps  --disable-selinux    ",
             "description": "Provides file integrity checking and log file monitoring/analysis",
             "filename": "samhain-client.bb",
             "filepath": "recipes-ids/samhain",
             "homepage": "http://www.la-samhna.de/samhain/",
-            "id": 2431014,
+            "id": 2550762,
             "inherits": "autotools autotools-brokensep gcc gcc-native pkgconfig siteinfo systemd update-rc.d",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -2210,18 +2210,18 @@
             "section": "base",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:13+0000"
+            "updated": "2026-11-24T08:11:47+0000"
         },
         {
             "bbclassextend": "",
             "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "",
-            "configopts": "  --disable-debug     --disable-gccmarch-native     --disable-suricata-update     --with-libjansson-includes=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/suricata/8.0.4/recipe-sysroot/usr/include --with-libjansson-libraries=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/suricata/8.0.4/recipe-sysroot/usr/lib      --disable-static  --with-libcap_ng-includes=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/suricata/8.0.4/recipe-sysroot/usr/include --with-libcap_ng-libraries=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/suricata/8.0.4/recipe-sysroot/usr/lib  --disable-ja4 --with-libnet-includes=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/suricata/8.0.4/recipe-sysroot/usr/include --with-libnet-libraries=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/suricata/8.0.4/recipe-sysroot/usr/lib    --disable-nfqueue --with-libpcap-includes=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/suricata/8.0.4/recipe-sysroot/usr/include --with-libpcap-libraries=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/suricata/8.0.4/recipe-sysroot/usr/lib --with-libpcre2-includes=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/suricata/8.0.4/recipe-sysroot/usr/include --with-libpcre2-libraries=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/suricata/8.0.4/recipe-sysroot/usr/lib --enable-python --enable-unittests --with-libyaml-includes=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/suricata/8.0.4/recipe-sysroot/usr/include --with-libyaml-libraries=/tmp/tmphxkt7386/tmp/work/core2-32-oe-linux/suricata/8.0.4/recipe-sysroot/usr/lib",
+            "configopts": "  --disable-debug     --disable-gccmarch-native     --disable-suricata-update     --with-libjansson-includes=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/suricata/8.0.6/recipe-sysroot/usr/include --with-libjansson-libraries=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/suricata/8.0.6/recipe-sysroot/usr/lib      --disable-static  --with-libcap_ng-includes=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/suricata/8.0.6/recipe-sysroot/usr/include --with-libcap_ng-libraries=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/suricata/8.0.6/recipe-sysroot/usr/lib  --disable-ja4 --with-libnet-includes=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/suricata/8.0.6/recipe-sysroot/usr/include --with-libnet-libraries=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/suricata/8.0.6/recipe-sysroot/usr/lib    --disable-nfqueue --with-libpcap-includes=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/suricata/8.0.6/recipe-sysroot/usr/include --with-libpcap-libraries=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/suricata/8.0.6/recipe-sysroot/usr/lib --with-libpcre2-includes=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/suricata/8.0.6/recipe-sysroot/usr/include --with-libpcre2-libraries=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/suricata/8.0.6/recipe-sysroot/usr/lib --enable-python --enable-unittests --with-libyaml-includes=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/suricata/8.0.6/recipe-sysroot/usr/include --with-libyaml-libraries=/tmp/tmpjd8ddpru/tmp/work/core2-32-oe-linux/suricata/8.0.6/recipe-sysroot/usr/lib",
             "description": "",
-            "filename": "suricata_8.0.4.bb",
+            "filename": "suricata_8.0.6.bb",
             "filepath": "recipes-ids/suricata",
             "homepage": "http://suricata-ids.org/",
-            "id": 2431016,
+            "id": 2550763,
             "inherits": "autotools cargo cargo-update-recipe-crates cargo_common gcc gcc-native pkgconfig ptest python3-dir python3native rust rust-common rust-target-config siteinfo systemd",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -2229,11 +2229,11 @@
             "pn": "suricata",
             "pr": "r0",
             "provides": "suricata ",
-            "pv": "8.0.4",
+            "pv": "8.0.6",
             "section": "security Monitor/Admin",
             "srcrev": "",
             "summary": "The Suricata Engine is an Open Source Next Generation Intrusion Detection and Prevention Engine",
-            "updated": "2026-05-28T00:05:14+0000"
+            "updated": "2026-11-24T08:11:53+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -2244,7 +2244,7 @@
             "filename": "python3-suricata-update_1.3.6.bb",
             "filepath": "recipes-ids/suricata",
             "homepage": "http://suricata-ids.org/",
-            "id": 2431017,
+            "id": 2550764,
             "inherits": "gcc gcc-native python3-dir python3native python3targetconfig python_pep517 setuptools3 setuptools3-base",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -2256,7 +2256,7 @@
             "section": "security Monitor/Admin",
             "srcrev": "f76a61bdee69961537585a1036c4294da28495a5",
             "summary": "The tool for updating your Suricata rules",
-            "updated": "2026-05-28T00:05:20+0000"
+            "updated": "2026-11-24T08:11:53+0000"
         },
         {
             "bbclassextend": "",
@@ -2264,10 +2264,10 @@
             "bugtracker": "",
             "configopts": " --disable-static ",
             "description": "",
-            "filename": "ossec-hids_3.7.0.bb",
+            "filename": "ossec-hids_4.3.0.bb",
             "filepath": "recipes-ids/ossec",
             "homepage": "",
-            "id": 2431018,
+            "id": 2550765,
             "inherits": "autotools autotools-brokensep gcc gcc-native siteinfo useradd useradd_base",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -2275,11 +2275,11 @@
             "pn": "ossec-hids",
             "pr": "r0",
             "provides": "ossec-hids ",
-            "pv": "3.7.0",
+            "pv": "4.3.0",
             "section": "base",
             "srcrev": "bf797c759994015274f3bc31fe2bed278cce67ee",
             "summary": "A full platform to monitor and control your systems",
-            "updated": "2026-05-28T00:05:21+0000"
+            "updated": "2026-11-24T08:11:53+0000"
         },
         {
             "bbclassextend": "native",
@@ -2287,10 +2287,10 @@
             "bugtracker": "",
             "configopts": " --disable-static   --without-audit --with-capabilities --with-curl --with-e2fsattrs  --without-gcrypt --with-nettle --with-posix-acl  --without-selinux --with-xattr --with-zlib",
             "description": "",
-            "filename": "aide_0.19.3.bb",
+            "filename": "aide_0.19.4.bb",
             "filepath": "recipes-ids/aide",
             "homepage": "https://aide.github.io",
-            "id": 2431019,
+            "id": 2550766,
             "inherits": "aide-base autotools gcc gcc-native pkgconfig siteinfo",
             "layerbranch": 1075083,
             "license": "GPL-2.0-only",
@@ -2298,11 +2298,11 @@
             "pn": "aide",
             "pr": "r0",
             "provides": "aide ",
-            "pv": "0.19.3",
+            "pv": "0.19.4",
             "section": "base",
             "srcrev": "",
             "summary": "Advanced Intrusion Detection Environment",
-            "updated": "2026-08-25T12:08:26+0000"
+            "updated": "2026-11-24T08:11:54+0000"
         },
         {
             "bbclassextend": "",
@@ -2310,10 +2310,10 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "Open-source and participative security solution offering crowdsourced protection against malicious IPs and access to the most advanced real-world CTI.",
-            "filename": "crowdsec_1.7.7.bb",
+            "filename": "crowdsec_1.8.1.bb",
             "filepath": "recipes-ids/crowdsec",
             "homepage": "https://www.crowdsec.net",
-            "id": 2431020,
+            "id": 2550767,
             "inherits": "gcc gcc-native go go-mod go-mod-update-modules goarch linuxloader",
             "layerbranch": 1075083,
             "license": "MIT & CC0-1.0 & Apache-2.0 & BSD-2-Clause & BSD-3-Clause & ISC & MIT & MPL-2.0 & WTFPL",
@@ -2321,57 +2321,11 @@
             "pn": "crowdsec",
             "pr": "r0",
             "provides": "crowdsec ",
-            "pv": "1.7.7",
+            "pv": "1.8.1",
             "section": "base",
-            "srcrev": "027974f20cf422bbe1406cf4297fbff37417bd03",
+            "srcrev": "909b5157986a2b2c2163300fdaef5ed01289f7d2",
             "summary": "CrowdSec is a free, modern & collaborative behavior detection engine, coupled with a global IP reputation network.",
-            "updated": "2026-05-28T00:05:22+0000"
-        },
-        {
-            "bbclassextend": "",
-            "blacklisted": "Not supported by Wind River Linux",
-            "bugtracker": "",
-            "configopts": " --disable-static",
-            "description": "",
-            "filename": "parsec-service_1.5.0.bb",
-            "filepath": "meta-parsec/recipes-parsec/parsec-service",
-            "homepage": "https://github.com/parallaxsecond/parsec",
-            "id": 2527573,
-            "inherits": "cargo cargo-update-recipe-crates cargo_common gcc gcc-native pkgconfig python3-dir python3native rust-common rust-target-config systemd update-rc.d useradd useradd_base",
-            "layerbranch": 1075083,
-            "license": "Apache-2.0",
-            "pe": "",
-            "pn": "parsec-service",
-            "pr": "r0",
-            "provides": "parsec-service ",
-            "pv": "1.5.0",
-            "section": "base",
-            "srcrev": "",
-            "summary": "Platform AbstRaction for SECurity Daemon",
-            "updated": "2026-08-25T12:08:28+0000"
-        },
-        {
-            "bbclassextend": "native nativesdk",
-            "blacklisted": "Not supported by Wind River Linux",
-            "bugtracker": "",
-            "configopts": " --disable-ptool-checks --disable-static ",
-            "description": "PKCS #11 is a Public-Key Cryptography Standard that defines a standard method to access cryptographic services from tokens/ devices such as hardware security modules (HSM), smart cards, etc. In this project we intend to use a TPM2 device as the cryptographic token.",
-            "filename": "tpm2-pkcs11_1.9.2.bb",
-            "filepath": "meta-tpm/recipes-tpm2/tpm2-pkcs11",
-            "homepage": "",
-            "id": 2527574,
-            "inherits": "autotools autotools-brokensep gcc gcc-native pkgconfig python3-dir python3native siteinfo",
-            "layerbranch": 1075083,
-            "license": "BSD-2-Clause",
-            "pe": "",
-            "pn": "tpm2-pkcs11",
-            "pr": "r0",
-            "provides": "tpm2-pkcs11 ",
-            "pv": "1.9.2",
-            "section": "security/tpm",
-            "srcrev": "",
-            "summary": "A PKCS#11 interface for TPM2 hardware",
-            "updated": "2026-08-25T12:08:28+0000"
+            "updated": "2026-11-24T08:11:57+0000"
         }
     ],
     "wrtemplates": []

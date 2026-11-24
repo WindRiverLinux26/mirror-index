@@ -774,7 +774,7 @@
             "short_description": "Wind River Linux 10_26 Long Term Support",
             "sort_priority": 4,
             "update_environment": null,
-            "updated": "2026-10-14T00:10:08+0000",
+            "updated": "2026-11-23T23:11:06+0000",
             "updates_enabled": true
         }
     ],
@@ -802,10 +802,10 @@
             "id": 1075067,
             "layer": 1,
             "local_path": "",
-            "updated": "2026-10-10T14:10:56+0000",
-            "vcs_last_commit": "2026-10-10T07:10:34+0000",
-            "vcs_last_fetch": "2026-10-10T14:10:56+0000",
-            "vcs_last_rev": "2acc0d0060bf962d486c867c1d40f2cb0267190b",
+            "updated": "2026-11-24T01:11:53+0000",
+            "vcs_last_commit": "2026-11-14T12:11:36+0000",
+            "vcs_last_fetch": "2026-11-24T01:11:53+0000",
+            "vcs_last_rev": "822906eba18160cfdaef05685c7f4fc48306c854",
             "vcs_subdir": "meta",
             "version": "15",
             "yp_compatible_version": 44226
@@ -817,10 +817,10 @@
             "id": 1075078,
             "layer": 7,
             "local_path": "",
-            "updated": "2026-09-01T14:09:46+0000",
-            "vcs_last_commit": "2026-08-27T15:08:38+0000",
-            "vcs_last_fetch": "2026-09-01T14:09:46+0000",
-            "vcs_last_rev": "3a2e1f9649b2b13a4bef311ee17bb2ad1ac5fc19",
+            "updated": "2026-11-24T01:11:37+0000",
+            "vcs_last_commit": "2026-11-15T14:11:29+0000",
+            "vcs_last_fetch": "2026-11-24T01:11:37+0000",
+            "vcs_last_rev": "54fdef5eaadb7e1a0f34b9f793b41ba8d23fe2f0",
             "vcs_subdir": "meta-oe",
             "version": "1",
             "yp_compatible_version": 44228
@@ -832,10 +832,10 @@
             "id": 1075080,
             "layer": 12,
             "local_path": "",
-            "updated": "2026-09-01T14:09:10+0000",
-            "vcs_last_commit": "2026-08-27T15:08:38+0000",
-            "vcs_last_fetch": "2026-09-01T14:09:10+0000",
-            "vcs_last_rev": "3a2e1f9649b2b13a4bef311ee17bb2ad1ac5fc19",
+            "updated": "2026-11-24T01:11:10+0000",
+            "vcs_last_commit": "2026-11-14T09:11:58+0000",
+            "vcs_last_fetch": "2026-11-24T01:11:10+0000",
+            "vcs_last_rev": "ff2da65598371c9de7af204b546ab701b15155d0",
             "vcs_subdir": "meta-python",
             "version": "1",
             "yp_compatible_version": 44228
@@ -847,10 +847,10 @@
             "id": 1075107,
             "layer": 11,
             "local_path": "",
-            "updated": "2026-09-01T14:09:58+0000",
-            "vcs_last_commit": "2026-08-27T15:08:38+0000",
-            "vcs_last_fetch": "2026-09-01T14:09:58+0000",
-            "vcs_last_rev": "3a2e1f9649b2b13a4bef311ee17bb2ad1ac5fc19",
+            "updated": "2026-11-24T01:11:14+0000",
+            "vcs_last_commit": "2026-11-14T09:11:58+0000",
+            "vcs_last_fetch": "2026-11-24T01:11:14+0000",
+            "vcs_last_rev": "ff2da65598371c9de7af204b546ab701b15155d0",
             "vcs_subdir": "meta-networking",
             "version": "1",
             "yp_compatible_version": 44228
@@ -862,10 +862,10 @@
             "id": 1075117,
             "layer": 8,
             "local_path": "",
-            "updated": "2026-08-17T15:08:01+0000",
-            "vcs_last_commit": "2026-08-11T07:08:00+0000",
-            "vcs_last_fetch": "2026-08-17T15:08:01+0000",
-            "vcs_last_rev": "3ad895fb6a4bdd3778df337b35aa25e728ccc7b8",
+            "updated": "2026-11-24T01:11:23+0000",
+            "vcs_last_commit": "2026-11-14T09:11:58+0000",
+            "vcs_last_fetch": "2026-11-24T01:11:23+0000",
+            "vcs_last_rev": "ff2da65598371c9de7af204b546ab701b15155d0",
             "vcs_subdir": "meta-filesystems",
             "version": "1",
             "yp_compatible_version": 44228
@@ -877,10 +877,10 @@
             "id": 1075118,
             "layer": 45,
             "local_path": "",
-            "updated": "2026-09-16T16:09:09+0000",
-            "vcs_last_commit": "2026-09-16T14:09:29+0000",
-            "vcs_last_fetch": "2026-09-16T16:09:09+0000",
-            "vcs_last_rev": "159b4559f493b9cbd10dc54d3de207ed6b826752",
+            "updated": "2026-11-24T01:11:44+0000",
+            "vcs_last_commit": "2026-11-14T20:11:08+0000",
+            "vcs_last_fetch": "2026-11-24T01:11:44+0000",
+            "vcs_last_rev": "b51f63de81466f57bd824f1d069f97245872a2c4",
             "vcs_subdir": "",
             "version": "1",
             "yp_compatible_version": 44229
@@ -1230,7 +1230,7 @@
             "section": "devel/go",
             "srcrev": "dda86dbd9cecb8b35b58c73d507d81d67761205f",
             "summary": "",
-            "updated": "2026-05-28T00:05:56+0000"
+            "updated": "2026-11-24T01:11:40+0000"
         },
         {
             "bbclassextend": "",
@@ -2984,7 +2984,7 @@
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": " --cross-file /tmp/tmpn5lzsht2/tmp/work/core2-32-oe-linux/libvirt/v12.2.0+git/meson-libvirt.cross      -Dinit_script=systemd     -Dfirewall_backend_priority=iptables,nftables     -Drunstatedir=/run     -Dtests=enabled        -Dapparmor_profiles=disabled -Daudit=disabled -Ddtrace=disabled -Ddriver_esx=enabled -Dfirewalld=enabled -Dfuse=enabled -Ddriver_hyperv=disabled -Dcapng=disabled -Dlibpcap=enabled -Ddriver_libvirtd=enabled -Ddriver_libxl=disabled -Ddriver_lxc=enabled -Dnetcf=disabled -Dnumactl=disabled  -Dnumad=disabled -Ddriver_openvz=enabled -Dpolkit=disabled -Ddriver_qemu=enabled -Dqemu_user=qemu -Dqemu_group=qemu -Ddriver_remote=enabled -Dsasl=disabled -Dselinux=disabled -Ddriver_test=enabled -Dudev=enabled -Dpciaccess=enabled -Ddriver_vbox=enabled -Ddriver_vmware=enabled -Dwireshark_dissector=disabled",
+            "configopts": " --cross-file /tmp/tmpsj3d0q55/tmp/work/core2-32-oe-linux/libvirt/v12.2.0+git/meson-libvirt.cross      -Dinit_script=systemd     -Dfirewall_backend_priority=iptables,nftables     -Drunstatedir=/run     -Dtests=enabled        -Dapparmor_profiles=disabled -Daudit=disabled -Ddtrace=disabled -Ddriver_esx=enabled -Dfirewalld=enabled -Dfuse=enabled -Ddriver_hyperv=disabled -Dcapng=disabled -Dlibpcap=enabled -Ddriver_libvirtd=enabled -Ddriver_libxl=disabled -Ddriver_lxc=enabled -Dnetcf=disabled -Dnumactl=disabled  -Dnumad=disabled -Ddriver_openvz=enabled -Dpolkit=disabled -Ddriver_qemu=enabled -Dqemu_user=qemu -Dqemu_group=qemu -Ddriver_remote=enabled -Dsasl=disabled -Dselinux=disabled -Ddriver_test=enabled -Dudev=enabled -Dpciaccess=enabled -Ddriver_vbox=enabled -Ddriver_vmware=enabled -Dwireshark_dissector=disabled",
             "description": "A toolkit to interact with the virtualization capabilities of recent versions of Linux.",
             "filename": "libvirt_git.bb",
             "filepath": "recipes-extended/libvirt",
@@ -3001,7 +3001,7 @@
             "section": "console/tools",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-06-07T20:06:39+0000"
+            "updated": "2026-11-24T01:11:40+0000"
         },
         {
             "bbclassextend": "",
@@ -4013,7 +4013,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Linux container runtime",
-            "updated": "2026-09-01T14:09:33+0000"
+            "updated": "2026-11-24T01:11:39+0000"
         },
         {
             "bbclassextend": "native",
@@ -4036,7 +4036,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-09-16T16:09:09+0000"
+            "updated": "2026-11-24T01:11:39+0000"
         },
         {
             "bbclassextend": "",
@@ -4105,7 +4105,7 @@
             "section": "base",
             "srcrev": "5b263b5f5b48004a87caac44e67349a8266d9ef4",
             "summary": "A daemonless container engine",
-            "updated": "2026-09-01T14:09:33+0000"
+            "updated": "2026-11-24T01:11:39+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -4747,9 +4747,9 @@
             "provides": "aardvark-dns ",
             "pv": "1.17.1",
             "section": "base",
-            "srcrev": "d9d17d4fe9d0a43512f6203042543deb3431a1bb",
+            "srcrev": "880f6903d2259ce0049daed0985ae694f2c1b0ac",
             "summary": "A container-focused DNS server",
-            "updated": "2026-06-02T21:06:36+0000"
+            "updated": "2026-11-24T01:11:38+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -4883,11 +4883,11 @@
             "pn": "containerd",
             "pr": "r0",
             "provides": "containerd  virtual/containerd containerd-opencontainers",
-            "pv": "2.2.3+git",
+            "pv": "2.2.10+git",
             "section": "base",
-            "srcrev": "77c84241c7cbdd9b4eca2591793e3d4f4317c590",
+            "srcrev": "991ca6a8ca58b47346a42093210099e090bc6c1f",
             "summary": "containerd is a daemon to control runC",
-            "updated": "2026-09-01T14:09:25+0000"
+            "updated": "2026-11-24T01:11:38+0000"
         },
         {
             "bbclassextend": "",
@@ -5233,6 +5233,52 @@
             "srcrev": "",
             "summary": "Multi-architecture OCI container base image",
             "updated": "2026-05-28T00:05:33+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "https://github.com/eclipse-ankaios/ankaios/issues",
+            "configopts": " --disable-static",
+            "description": "Eclipse Ankaios is a lightweight container/workload orchestrator for embedded Linux systems. This recipe builds Ankaios from source using vendored Rust crates.",
+            "filename": "ankaios_git.bb",
+            "filepath": "recipes-containers/ankaios",
+            "homepage": "https://eclipse-ankaios.github.io/ankaios/latest/",
+            "id": 2550325,
+            "inherits": "cargo cargo-update-recipe-crates cargo_common gcc gcc-native python3-dir python3native rust-common rust-target-config systemd update-rc.d",
+            "layerbranch": 1075118,
+            "license": "Apache-2.0 & BSD-3-Clause & ISC & MIT & MIT-0 & OpenSSL & Unicode-3.0 & Zlib",
+            "pe": "",
+            "pn": "ankaios",
+            "pr": "r0",
+            "provides": "ankaios ",
+            "pv": "1.0.4+git",
+            "section": "virtualization/tools",
+            "srcrev": "1604423b3906fc1d1dd7cb59a6442a18215074e7",
+            "summary": "Eclipse Ankaios: Lightweight container orchestrator for embedded Linux",
+            "updated": "2026-11-24T01:11:43+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "A small reference image that lands the Ankaios server, agent and ank CLI together with the podman runtime and a state.yaml manifest. It boots on qemux86-64 and starts a demo workload so the orchestrator can be exercised end-to-end. See README-ankaios.md for the boot/verify/teardown steps.",
+            "filename": "ankaios-image-minimal.bb",
+            "filepath": "recipes-extended/images",
+            "homepage": "",
+            "id": 2550326,
+            "inherits": "core-image create-spdx-image-3.0 create-spdx-sdk-3.0 features_check gcc gcc-native image image-artifact-names image-postinst-intercepts image_types image_types_wic kernel-arch license_image nopackages overlayfs-etc populate_sdk_base populate_sdk_ext qemub",
+            "layerbranch": 1075118,
+            "license": "Apache-2.0",
+            "pe": "",
+            "pn": "ankaios-image-minimal",
+            "pr": "r0",
+            "provides": "ankaios-image-minimal ",
+            "pv": "1.0",
+            "section": "base",
+            "srcrev": "",
+            "summary": "Minimal image to boot and test Eclipse Ankaios end-to-end in QEMU",
+            "updated": "2026-11-24T01:11:44+0000"
         }
     ],
     "wrtemplates": []

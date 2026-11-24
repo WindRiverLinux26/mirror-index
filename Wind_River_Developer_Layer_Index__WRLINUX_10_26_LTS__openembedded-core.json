@@ -774,7 +774,7 @@
             "short_description": "Wind River Linux 10_26 Long Term Support",
             "sort_priority": 4,
             "update_environment": null,
-            "updated": "2026-10-14T00:10:08+0000",
+            "updated": "2026-11-23T23:11:06+0000",
             "updates_enabled": true
         }
     ],
@@ -795,10 +795,10 @@
             "id": 1075067,
             "layer": 1,
             "local_path": "",
-            "updated": "2026-10-10T14:10:56+0000",
-            "vcs_last_commit": "2026-10-10T07:10:34+0000",
-            "vcs_last_fetch": "2026-10-10T14:10:56+0000",
-            "vcs_last_rev": "2acc0d0060bf962d486c867c1d40f2cb0267190b",
+            "updated": "2026-11-24T01:11:53+0000",
+            "vcs_last_commit": "2026-11-14T12:11:36+0000",
+            "vcs_last_fetch": "2026-11-24T01:11:53+0000",
+            "vcs_last_rev": "822906eba18160cfdaef05685c7f4fc48306c854",
             "vcs_subdir": "meta",
             "version": "15",
             "yp_compatible_version": 44226
@@ -1057,9 +1057,9 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": " The Go programming language is an open source project to make  programmers more productive. Go is expressive, concise, clean, and efficient. Its concurrency mechanisms make it easy to write programs that get the most out of multicore and networked machines, while its novel type system enables flexible and modular program construction. Go compiles quickly to machine code yet has the convenience of garbage collection and the power of run-time reflection. It's a fast, statically typed, compiled language that feels like a dynamically typed, interpreted language.",
-            "filename": "go-cross-canadian_1.26.7.bb",
+            "filename": "go-cross-canadian_1.26.10.bb",
             "filepath": "recipes-devtools/go",
-            "homepage": " http://golang.org/",
+            "homepage": "http://golang.org/",
             "id": 2477209,
             "inherits": "cross-canadian gcc gcc-native goarch",
             "layerbranch": 1075067,
@@ -1068,11 +1068,11 @@
             "pn": "go-cross-canadian-i686",
             "pr": "r0",
             "provides": "go-cross-canadian-i686 ",
-            "pv": "1.26.7",
+            "pv": "1.26.10",
             "section": "base",
             "srcrev": "",
             "summary": "Go programming language compiler",
-            "updated": "2026-09-16T16:09:19+0000"
+            "updated": "2026-11-24T01:11:24+0000"
         },
         {
             "bbclassextend": "",
@@ -1080,9 +1080,9 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "",
-            "filename": "go-binary-native_1.26.7.bb",
+            "filename": "go-binary-native_1.26.10.bb",
             "filepath": "recipes-devtools/go",
-            "homepage": " http://golang.org/",
+            "homepage": "http://golang.org/",
             "id": 2477210,
             "inherits": "gcc gcc-native goarch native nopackages relocatable",
             "layerbranch": 1075067,
@@ -1091,11 +1091,11 @@
             "pn": "go-binary-native",
             "pr": "r0",
             "provides": "go-binary-native go-native",
-            "pv": "1.26.7",
+            "pv": "1.26.10",
             "section": "base",
             "srcrev": "",
             "summary": "Go programming language compiler (upstream binary for bootstrap)",
-            "updated": "2026-09-16T16:09:33+0000"
+            "updated": "2026-11-24T01:11:40+0000"
         },
         {
             "bbclassextend": "nativesdk",
@@ -1103,9 +1103,9 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": " The Go programming language is an open source project to make  programmers more productive. Go is expressive, concise, clean, and efficient. Its concurrency mechanisms make it easy to write programs that get the most out of multicore and networked machines, while its novel type system enables flexible and modular program construction. Go compiles quickly to machine code yet has the convenience of garbage collection and the power of run-time reflection. It's a fast, statically typed, compiled language that feels like a dynamically typed, interpreted language.",
-            "filename": "go-runtime_1.26.7.bb",
+            "filename": "go-runtime_1.26.10.bb",
             "filepath": "recipes-devtools/go",
-            "homepage": " http://golang.org/",
+            "homepage": "http://golang.org/",
             "id": 2477211,
             "inherits": "gcc gcc-native goarch",
             "layerbranch": 1075067,
@@ -1114,11 +1114,11 @@
             "pn": "go-runtime",
             "pr": "r0",
             "provides": "go-runtime virtual/i686-oe-linux-go-runtime",
-            "pv": "1.26.7",
+            "pv": "1.26.10",
             "section": "base",
             "srcrev": "",
             "summary": "Go programming language compiler",
-            "updated": "2026-09-16T16:09:19+0000"
+            "updated": "2026-11-24T01:11:25+0000"
         },
         {
             "bbclassextend": "nativesdk",
@@ -1126,9 +1126,9 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": " The Go programming language is an open source project to make  programmers more productive. Go is expressive, concise, clean, and efficient. Its concurrency mechanisms make it easy to write programs that get the most out of multicore and networked machines, while its novel type system enables flexible and modular program construction. Go compiles quickly to machine code yet has the convenience of garbage collection and the power of run-time reflection. It's a fast, statically typed, compiled language that feels like a dynamically typed, interpreted language.",
-            "filename": "go_1.26.7.bb",
+            "filename": "go_1.26.10.bb",
             "filepath": "recipes-devtools/go",
-            "homepage": " http://golang.org/",
+            "homepage": "http://golang.org/",
             "id": 2477212,
             "inherits": "gcc gcc-native goarch linuxloader multilib_script update-alternatives",
             "layerbranch": 1075067,
@@ -1137,11 +1137,11 @@
             "pn": "go",
             "pr": "r0",
             "provides": "go ",
-            "pv": "1.26.7",
+            "pv": "1.26.10",
             "section": "base",
             "srcrev": "",
             "summary": "Go programming language compiler",
-            "updated": "2026-09-16T16:09:20+0000"
+            "updated": "2026-11-24T01:11:25+0000"
         },
         {
             "bbclassextend": "",
@@ -1149,9 +1149,9 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": " The Go programming language is an open source project to make  programmers more productive. Go is expressive, concise, clean, and efficient. Its concurrency mechanisms make it easy to write programs that get the most out of multicore and networked machines, while its novel type system enables flexible and modular program construction. Go compiles quickly to machine code yet has the convenience of garbage collection and the power of run-time reflection. It's a fast, statically typed, compiled language that feels like a dynamically typed, interpreted language.",
-            "filename": "go-crosssdk_1.26.7.bb",
+            "filename": "go-crosssdk_1.26.10.bb",
             "filepath": "recipes-devtools/go",
-            "homepage": " http://golang.org/",
+            "homepage": "http://golang.org/",
             "id": 2477213,
             "inherits": "cross crosssdk gcc gcc-native goarch nopackages relocatable",
             "layerbranch": 1075067,
@@ -1160,11 +1160,11 @@
             "pn": "go-crosssdk-x86_64-oesdk-linux",
             "pr": "r0",
             "provides": "go-crosssdk-x86_64-oesdk-linux virtual/x86_64-oesdk-linux-go",
-            "pv": "1.26.7",
+            "pv": "1.26.10",
             "section": "base",
             "srcrev": "",
             "summary": "Go programming language compiler",
-            "updated": "2026-09-16T16:09:19+0000"
+            "updated": "2026-11-24T01:11:24+0000"
         },
         {
             "bbclassextend": "",
@@ -1172,9 +1172,9 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": " The Go programming language is an open source project to make  programmers more productive. Go is expressive, concise, clean, and efficient. Its concurrency mechanisms make it easy to write programs that get the most out of multicore and networked machines, while its novel type system enables flexible and modular program construction. Go compiles quickly to machine code yet has the convenience of garbage collection and the power of run-time reflection. It's a fast, statically typed, compiled language that feels like a dynamically typed, interpreted language.",
-            "filename": "go-cross_1.26.7.bb",
+            "filename": "go-cross_1.26.10.bb",
             "filepath": "recipes-devtools/go",
-            "homepage": " http://golang.org/",
+            "homepage": "http://golang.org/",
             "id": 2477214,
             "inherits": "cross gcc gcc-native goarch nopackages relocatable",
             "layerbranch": 1075067,
@@ -1183,11 +1183,11 @@
             "pn": "go-cross-core2-32",
             "pr": "r0",
             "provides": "go-cross-core2-32 virtual/core2-32-go",
-            "pv": "1.26.7",
+            "pv": "1.26.10",
             "section": "base",
             "srcrev": "",
             "summary": "Go programming language compiler",
-            "updated": "2026-09-16T16:09:19+0000"
+            "updated": "2026-11-24T01:11:24+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -1486,7 +1486,7 @@
             "section": "devel",
             "srcrev": "",
             "summary": "General-purpose x86 assembler",
-            "updated": "2026-06-08T20:06:08+0000"
+            "updated": "2026-11-24T01:11:40+0000"
         },
         {
             "bbclassextend": "native",
@@ -1906,7 +1906,7 @@
             "bbclassextend": "nativesdk",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "     --prefix=/usr     --bindir=/usr/bin     --includedir=/usr/include     --libdir=/usr/lib     --mandir=/usr/share/man     --datadir=/usr/share     --docdir=/usr/share/doc/qemu     --sysconfdir=/etc     --libexecdir=/usr/libexec     --localstatedir=/var     --with-suffix=qemu     --disable-strip     --disable-werror     --extra-cflags=' -O2  -fcanon-prefix-map  -ffile-prefix-map=/tmp/tmp8akwevlp/tmp/work/core2-32-oe-linux/qemu/10.2.0/sources/qemu-10.2.0=/usr/src/debug/qemu/10.2.0  -ffile-prefix-map=/tmp/tmp8akwevlp/tmp/work/core2-32-oe-linux/qemu/10.2.0/build=/usr/src/debug/qemu/10.2.0  -ffile-prefix-map=/tmp/tmp8akwevlp/tmp/work/core2-32-oe-linux/qemu/10.2.0/recipe-sysroot=  -ffile-prefix-map=/tmp/tmp8akwevlp/tmp/work/core2-32-oe-linux/qemu/10.2.0/recipe-sysroot-native=  -pipe '     --extra-ldflags='-Wl,-O1 -Wl,--hash-style=gnu -Wl,--as-needed -Wl,-z,relro,-z,now'     --disable-download     --disable-docs     --host-cc='gcc '     --disable-af-xdp      --disable-linux-aio --audio-drv-list=default --disable-attr --disable-bpf --disable-brlapi --disable-bzip2 --disable-capstone --disable-curses --disable-libdaxctl --disable-dbus-display --disable-libdw --enable-opengl --enable-fdt --disable-fuse --disable-fuse-lseek --disable-gcrypt --disable-glusterfs --disable-gnutls --disable-gtk --disable-jack --enable-kvm --disable-cap-ng --disable-curl --disable-libiscsi --disable-libkeyutils --disable-libnfs --disable-libudev --disable-libusb --disable-lzo --disable-nettle --disable-smartcard --disable-numa --enable-pie --disable-pipewire --disable-pixman --disable-libpmem --disable-png --enable-pa --disable-rbd --disable-rdma --enable-sdl --disable-sdl-image --enable-seccomp --disable-selinux --enable-slirp --disable-snappy --disable-sndio --disable-spice --disable-libssh --disable-linux-io-uring --disable-usb-redir --disable-vde --disable-vhost-net --enable-virglrenderer --disable-virtfs --disable-vnc-jpeg --disable-vnc-sasl --disable-vte --disable-xen --disable-xkbcommon      --cross-prefix=i686-oe-linux- --target-list=arm-linux-user,arm-softmmu,i386-linux-user,i386-softmmu,mips-linux-user,mips-softmmu,mipsel-linux-user,mipsel-softmmu,ppc-linux-user,ppc-softmmu,riscv32-linux-user,riscv32-softmmu,sh4-linux-user,sh4-softmmu",
+            "configopts": "     --prefix=/usr     --bindir=/usr/bin     --includedir=/usr/include     --libdir=/usr/lib     --mandir=/usr/share/man     --datadir=/usr/share     --docdir=/usr/share/doc/qemu     --sysconfdir=/etc     --libexecdir=/usr/libexec     --localstatedir=/var     --with-suffix=qemu     --disable-strip     --disable-werror     --extra-cflags=' -O2  -fcanon-prefix-map  -ffile-prefix-map=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/qemu/10.2.0/sources/qemu-10.2.0=/usr/src/debug/qemu/10.2.0  -ffile-prefix-map=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/qemu/10.2.0/build=/usr/src/debug/qemu/10.2.0  -ffile-prefix-map=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/qemu/10.2.0/recipe-sysroot=  -ffile-prefix-map=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/qemu/10.2.0/recipe-sysroot-native=  -pipe '     --extra-ldflags='-Wl,-O1 -Wl,--hash-style=gnu -Wl,--as-needed -Wl,-z,relro,-z,now'     --disable-download     --disable-docs     --host-cc='gcc '     --disable-af-xdp      --disable-linux-aio --audio-drv-list=default --disable-attr --disable-bpf --disable-brlapi --disable-bzip2 --disable-capstone --disable-curses --disable-libdaxctl --disable-dbus-display --disable-libdw --enable-opengl --enable-fdt --disable-fuse --disable-fuse-lseek --disable-gcrypt --disable-glusterfs --disable-gnutls --disable-gtk --disable-jack --enable-kvm --disable-cap-ng --disable-curl --disable-libiscsi --disable-libkeyutils --disable-libnfs --disable-libudev --disable-libusb --disable-lzo --disable-nettle --disable-smartcard --disable-numa --enable-pie --disable-pipewire --disable-pixman --disable-libpmem --disable-png --enable-pa --disable-rbd --disable-rdma --enable-sdl --disable-sdl-image --enable-seccomp --disable-selinux --enable-slirp --disable-snappy --disable-sndio --disable-spice --disable-libssh --disable-linux-io-uring --disable-usb-redir --disable-vde --disable-vhost-net --enable-virglrenderer --disable-virtfs --disable-vnc-jpeg --disable-vnc-sasl --disable-vte --disable-xen --disable-xkbcommon      --cross-prefix=i686-oe-linux- --target-list=arm-linux-user,arm-softmmu,i386-linux-user,i386-softmmu,mips-linux-user,mips-softmmu,mipsel-linux-user,mipsel-softmmu,ppc-linux-user,ppc-softmmu,riscv32-linux-user,riscv32-softmmu,sh4-linux-user,sh4-softmmu",
             "description": "QEMU is a hosted virtual machine monitor: it emulates the machine's processor through dynamic binary translation and provides a set of different hardware and device models for the machine, enabling it to run a variety of guest operating systems",
             "filename": "qemu_10.2.0.bb",
             "filepath": "recipes-devtools/qemu",
@@ -1923,13 +1923,13 @@
             "section": "base",
             "srcrev": "",
             "summary": "Fast open source processor emulator",
-            "updated": "2026-09-16T16:09:49+0000"
+            "updated": "2026-11-24T01:11:41+0000"
         },
         {
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "     --prefix=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr     --bindir=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/bin     --includedir=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/include     --libdir=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/lib     --mandir=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/share/man     --datadir=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/share     --docdir=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/share/doc/qemu     --sysconfdir=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/etc     --libexecdir=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/libexec     --localstatedir=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/var     --with-suffix=qemu     --disable-strip     --disable-werror     --extra-cflags='-isystem/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/include -O2 -pipe'     --extra-ldflags='-L/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/lib                         -L/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/lib                         -Wl,--enable-new-dtags                         -Wl,-rpath-link,/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/lib                         -Wl,-rpath-link,/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/lib                         -Wl,-rpath,/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/lib                         -Wl,-rpath,/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/lib                         -Wl,-O1 -fuse-ld=bfd'     --disable-download     --disable-docs     --host-cc='gcc '     --disable-af-xdp      --disable-linux-aio --audio-drv-list=default --disable-attr --disable-bpf --disable-brlapi --disable-bzip2 --disable-capstone --disable-curses --disable-libdaxctl --disable-dbus-display --disable-libdw --enable-opengl --enable-fdt --disable-fuse --disable-fuse-lseek --disable-gcrypt --disable-glusterfs --disable-gnutls --disable-gtk --disable-jack --enable-kvm --disable-cap-ng --disable-curl --disable-libiscsi --disable-libkeyutils --disable-libnfs --disable-libudev --disable-libusb --disable-lzo --disable-nettle --disable-smartcard --disable-numa --enable-pie --disable-pipewire --enable-pixman --disable-libpmem --enable-png --disable-pa --disable-rbd --disable-rdma --enable-sdl --disable-sdl-image --disable-seccomp --disable-selinux --enable-slirp --disable-snappy --disable-sndio --disable-spice --disable-libssh --disable-linux-io-uring --disable-usb-redir --disable-vde --disable-vhost-net --enable-virglrenderer --disable-virtfs --disable-vnc-jpeg --disable-vnc-sasl --disable-vte --disable-xen --disable-xkbcommon      --target-list=arm-softmmu,aarch64-softmmu,i386-softmmu,loongarch64-softmmu,mips-softmmu,mipsel-softmmu,mips64-softmmu,mips64el-softmmu,ppc-softmmu,ppc64-softmmu,riscv32-softmmu,riscv64-softmmu,sh4-softmmu,x86_64-softmmu",
+            "configopts": "     --prefix=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr     --bindir=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/bin     --includedir=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/include     --libdir=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/lib     --mandir=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/share/man     --datadir=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/share     --docdir=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/share/doc/qemu     --sysconfdir=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/etc     --libexecdir=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/libexec     --localstatedir=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/var     --with-suffix=qemu     --disable-strip     --disable-werror     --extra-cflags='-isystem/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/include -O2 -pipe'     --extra-ldflags='-L/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/lib                         -L/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/lib                         -Wl,--enable-new-dtags                         -Wl,-rpath-link,/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/lib                         -Wl,-rpath-link,/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/lib                         -Wl,-rpath,/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/usr/lib                         -Wl,-rpath,/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-system-native/10.2.0/recipe-sysroot-native/lib                         -Wl,-O1 -fuse-ld=bfd'     --disable-download     --disable-docs     --host-cc='gcc '     --disable-af-xdp      --disable-linux-aio --audio-drv-list=default --disable-attr --disable-bpf --disable-brlapi --disable-bzip2 --disable-capstone --disable-curses --disable-libdaxctl --disable-dbus-display --disable-libdw --enable-opengl --enable-fdt --disable-fuse --disable-fuse-lseek --disable-gcrypt --disable-glusterfs --disable-gnutls --disable-gtk --disable-jack --enable-kvm --disable-cap-ng --disable-curl --disable-libiscsi --disable-libkeyutils --disable-libnfs --disable-libudev --disable-libusb --disable-lzo --disable-nettle --disable-smartcard --disable-numa --enable-pie --disable-pipewire --enable-pixman --disable-libpmem --enable-png --disable-pa --disable-rbd --disable-rdma --enable-sdl --disable-sdl-image --disable-seccomp --disable-selinux --enable-slirp --disable-snappy --disable-sndio --disable-spice --disable-libssh --disable-linux-io-uring --disable-usb-redir --disable-vde --disable-vhost-net --enable-virglrenderer --disable-virtfs --disable-vnc-jpeg --disable-vnc-sasl --disable-vte --disable-xen --disable-xkbcommon      --target-list=arm-softmmu,aarch64-softmmu,i386-softmmu,loongarch64-softmmu,mips-softmmu,mipsel-softmmu,mips64-softmmu,mips64el-softmmu,ppc-softmmu,ppc64-softmmu,riscv32-softmmu,riscv64-softmmu,sh4-softmmu,x86_64-softmmu",
             "description": "QEMU is a hosted virtual machine monitor: it emulates the machine's processor through dynamic binary translation and provides a set of different hardware and device models for the machine, enabling it to run a variety of guest operating systems",
             "filename": "qemu-system-native_10.2.0.bb",
             "filepath": "recipes-devtools/qemu",
@@ -1946,13 +1946,13 @@
             "section": "base",
             "srcrev": "",
             "summary": "Fast open source processor emulator",
-            "updated": "2026-09-16T16:09:49+0000"
+            "updated": "2026-11-24T01:11:42+0000"
         },
         {
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "     --prefix=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr     --bindir=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/bin     --includedir=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/include     --libdir=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/lib     --mandir=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/share/man     --datadir=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/share     --docdir=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/share/doc/qemu     --sysconfdir=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/etc     --libexecdir=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/libexec     --localstatedir=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/var     --with-suffix=qemu     --disable-strip     --disable-werror     --extra-cflags='-isystem/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/include -O2 -pipe'     --extra-ldflags='-L/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/lib                         -L/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/lib                         -Wl,--enable-new-dtags                         -Wl,-rpath-link,/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/lib                         -Wl,-rpath-link,/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/lib                         -Wl,-rpath,/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/lib                         -Wl,-rpath,/tmp/tmp8akwevlp/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/lib                         -Wl,-O1 -fuse-ld=bfd'     --disable-download     --disable-docs     --host-cc='gcc '     --disable-af-xdp      --disable-linux-aio --disable-attr --disable-bpf --disable-brlapi --disable-bzip2 --disable-capstone --disable-curses --disable-libdaxctl --disable-dbus-display --disable-libdw --disable-opengl --disable-fdt --disable-fuse --disable-fuse-lseek --disable-gcrypt --disable-glusterfs --disable-gnutls --disable-gtk --disable-jack --disable-kvm --disable-cap-ng --disable-curl --disable-libiscsi --disable-libkeyutils --disable-libnfs --disable-libudev --disable-libusb --disable-lzo --disable-nettle --disable-smartcard --disable-numa --enable-pie --disable-pipewire --disable-pixman --disable-libpmem --disable-png --disable-pa --disable-rbd --disable-rdma --disable-sdl --disable-sdl-image --disable-seccomp --disable-selinux --disable-slirp --disable-snappy --disable-sndio --disable-spice --disable-libssh --disable-linux-io-uring --disable-usb-redir --disable-vde --disable-vhost-net --disable-virglrenderer --disable-virtfs --disable-vnc-jpeg --disable-vnc-sasl --disable-vte --disable-xen --disable-xkbcommon      --target-list=ppc64le-linux-user,arm-linux-user,aarch64-linux-user,i386-linux-user,loongarch64-linux-user,mips-linux-user,mipsel-linux-user,mips64-linux-user,mips64el-linux-user,ppc-linux-user,ppc64-linux-user,riscv32-linux-user,riscv64-linux-user,sh4-linux-user,x86_64-linux-user --disable-tools --disable-install-blobs --disable-guest-agent",
+            "configopts": "     --prefix=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr     --bindir=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/bin     --includedir=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/include     --libdir=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/lib     --mandir=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/share/man     --datadir=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/share     --docdir=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/share/doc/qemu     --sysconfdir=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/etc     --libexecdir=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/libexec     --localstatedir=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/var     --with-suffix=qemu     --disable-strip     --disable-werror     --extra-cflags='-isystem/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/include -O2 -pipe'     --extra-ldflags='-L/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/lib                         -L/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/lib                         -Wl,--enable-new-dtags                         -Wl,-rpath-link,/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/lib                         -Wl,-rpath-link,/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/lib                         -Wl,-rpath,/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/usr/lib                         -Wl,-rpath,/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/qemu-native/10.2.0/recipe-sysroot-native/lib                         -Wl,-O1 -fuse-ld=bfd'     --disable-download     --disable-docs     --host-cc='gcc '     --disable-af-xdp      --disable-linux-aio --disable-attr --disable-bpf --disable-brlapi --disable-bzip2 --disable-capstone --disable-curses --disable-libdaxctl --disable-dbus-display --disable-libdw --disable-opengl --disable-fdt --disable-fuse --disable-fuse-lseek --disable-gcrypt --disable-glusterfs --disable-gnutls --disable-gtk --disable-jack --disable-kvm --disable-cap-ng --disable-curl --disable-libiscsi --disable-libkeyutils --disable-libnfs --disable-libudev --disable-libusb --disable-lzo --disable-nettle --disable-smartcard --disable-numa --enable-pie --disable-pipewire --disable-pixman --disable-libpmem --disable-png --disable-pa --disable-rbd --disable-rdma --disable-sdl --disable-sdl-image --disable-seccomp --disable-selinux --disable-slirp --disable-snappy --disable-sndio --disable-spice --disable-libssh --disable-linux-io-uring --disable-usb-redir --disable-vde --disable-vhost-net --disable-virglrenderer --disable-virtfs --disable-vnc-jpeg --disable-vnc-sasl --disable-vte --disable-xen --disable-xkbcommon      --target-list=ppc64le-linux-user,arm-linux-user,aarch64-linux-user,i386-linux-user,loongarch64-linux-user,mips-linux-user,mipsel-linux-user,mips64-linux-user,mips64el-linux-user,ppc-linux-user,ppc64-linux-user,riscv32-linux-user,riscv64-linux-user,sh4-linux-user,x86_64-linux-user --disable-tools --disable-install-blobs --disable-guest-agent",
             "description": "QEMU is a hosted virtual machine monitor: it emulates the machine's processor through dynamic binary translation and provides a set of different hardware and device models for the machine, enabling it to run a variety of guest operating systems",
             "filename": "qemu-native_10.2.0.bb",
             "filepath": "recipes-devtools/qemu",
@@ -1969,7 +1969,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Fast open source processor emulator",
-            "updated": "2026-09-16T16:09:50+0000"
+            "updated": "2026-11-24T01:11:42+0000"
         },
         {
             "bbclassextend": "",
@@ -2475,7 +2475,7 @@
             "section": "base",
             "srcrev": "407c905e45ad75fc29bf0f9bb7c5c2fd3475976f",
             "summary": "open-source formatting library for C++",
-            "updated": "2026-08-17T15:08:23+0000"
+            "updated": "2026-11-24T01:11:39+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -3288,7 +3288,7 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "",
-            "filename": "python3-shacl2code_1.0.1.bb",
+            "filename": "python3-shacl2code_1.1.0.bb",
             "filepath": "recipes-devtools/python",
             "homepage": "https://pypi.org/project/shacl2code/",
             "id": 2477306,
@@ -3299,11 +3299,11 @@
             "pn": "python3-shacl2code",
             "pr": "r0",
             "provides": "python3-shacl2code ",
-            "pv": "1.0.1",
+            "pv": "1.1.0",
             "section": "devel/python",
             "srcrev": "",
             "summary": "Convert SHACL model to code bindings",
-            "updated": "2026-08-17T15:08:40+0000"
+            "updated": "2026-11-24T01:11:45+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -3487,7 +3487,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "A simple wrapper around optparse for powerful command line utilities.",
-            "updated": "2026-09-16T16:09:34+0000"
+            "updated": "2026-11-24T01:11:42+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -3740,7 +3740,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "pyelftools is a pure-Python library for parsing and analyzing ELF files and DWARF debugging information",
-            "updated": "2026-08-17T15:08:01+0000"
+            "updated": "2026-11-24T01:11:45+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -3809,7 +3809,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "Python HTTP library with thread-safe connection pooling, file post support, sanity friendly, and more",
-            "updated": "2026-08-17T15:08:02+0000"
+            "updated": "2026-11-24T01:11:46+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -3947,7 +3947,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "The PyPA recommended tool for installing Python packages",
-            "updated": "2026-08-25T14:08:06+0000"
+            "updated": "2026-11-24T01:11:45+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -4108,7 +4108,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "Powerful and Pythonic XML processing library combining libxml2/libxslt with the ElementTree API.",
-            "updated": "2026-08-17T15:08:54+0000"
+            "updated": "2026-11-24T01:11:44+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -4729,7 +4729,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "Templating library for Python",
-            "updated": "2026-08-17T15:08:03+0000"
+            "updated": "2026-11-24T01:11:44+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -4760,7 +4760,7 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "",
-            "filename": "python3-spdx-python-model_0.0.5.bb",
+            "filename": "python3-spdx-python-model_0.0.6.bb",
             "filepath": "recipes-devtools/python",
             "homepage": "https://pypi.org/project/spdx-python-model/",
             "id": 2477370,
@@ -4771,11 +4771,11 @@
             "pn": "python3-spdx-python-model",
             "pr": "r0",
             "provides": "python3-spdx-python-model ",
-            "pv": "0.0.5",
+            "pv": "0.0.6",
             "section": "devel/python",
             "srcrev": "",
             "summary": "Generated Python code for SPDX Spec version 3",
-            "updated": "2026-08-17T15:08:03+0000"
+            "updated": "2026-11-24T01:11:46+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -4944,9 +4944,9 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "This installable Python package contains a CA Bundle that you can reference in your Python code. This is useful for verifying HTTP requests, for example.  This is the same CA Bundle which ships with the Requests codebase, and is derived from Mozilla Firefox's canonical set.",
-            "filename": "python3-certifi_2026.2.25.bb",
+            "filename": "python3-certifi_2026.10.19.bb",
             "filepath": "recipes-devtools/python",
-            "homepage": " http://certifi.io/",
+            "homepage": "http://certifi.io/",
             "id": 2477378,
             "inherits": "gcc gcc-native pypi python3-dir python3native python3targetconfig python_pep517 python_setuptools_build_meta setuptools3-base",
             "layerbranch": 1075067,
@@ -4955,11 +4955,11 @@
             "pn": "python3-certifi",
             "pr": "r0",
             "provides": "python3-certifi ",
-            "pv": "2026.2.25",
+            "pv": "2026.10.19",
             "section": "devel/python",
             "srcrev": "",
             "summary": "Python package for providing Mozilla's CA Bundle.",
-            "updated": "2026-08-25T14:08:05+0000"
+            "updated": "2026-11-24T01:11:42+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -5197,22 +5197,22 @@
             "bugtracker": "",
             "configopts": " --without-ensurepip --enable-shared --with-platlibdir=lib --with-system-expat --disable-static  --with-readline=editline --enable-gil --without-lto --without-static-libpython --with-build-python=nativepython3 PLATFORM_TRIPLET=i686-linux",
             "description": "Python is a programming language that lets you work more quickly and integrate your systems more effectively.",
-            "filename": "python3_3.14.7.bb",
+            "filename": "python3_3.14.10.bb",
             "filepath": "recipes-devtools/python",
             "homepage": "http://www.python.org",
             "id": 2477389,
-            "inherits": "autotools gcc gcc-native multilib_header pkgconfig ptest qemu siteinfo update-alternatives",
+            "inherits": "autotools gcc gcc-native multilib_header pkgconfig ptest qemu siteinfo update-alternatives upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "PSF-2.0",
             "pe": "",
             "pn": "python3",
             "pr": "r0",
             "provides": "python3 ",
-            "pv": "3.14.7",
+            "pv": "3.14.10",
             "section": "devel/python",
             "srcrev": "",
             "summary": "The Python Programming Language",
-            "updated": "2026-09-16T16:09:38+0000"
+            "updated": "2026-11-24T01:11:47+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -5235,7 +5235,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "Provides cryptographic recipes and primitives to python developers",
-            "updated": "2026-09-16T16:09:35+0000"
+            "updated": "2026-11-24T01:11:43+0000"
         },
         {
             "bbclassextend": "native",
@@ -5655,7 +5655,7 @@
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "    --enable-clocale=generic     --with-gnu-ld     --enable-shared     --enable-languages=c,c++     --enable-threads=posix     --disable-multilib     --enable-default-pie     --enable-c99     --enable-long-long     --enable-symvers=gnu     --enable-libstdcxx-pch     --program-prefix=x86_64-oesdk-linux-     --without-local-prefix     --disable-install-libiberty         --disable-libssp     --enable-libitm     --enable-lto     --disable-bootstrap     --with-system-zlib     --with-linker-hash-style=sysv     --enable-linker-build-id     --with-ppl=no     --with-cloog=no     --enable-checking=release     --enable-cheaders=c_global     --without-isl               --with-gxx-include-dir=/not/exist/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-oesdk-linux/usr/include/c++/15.3.0     --with-gxx-libcxx-include-dir=/not/exist/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-oesdk-linux/usr/include/c++/v1     --with-sysroot=/not/exist     --with-build-sysroot=/tmp/tmp3bwlmz7u/tmp/work/x86_64-linux/gcc-crosssdk-x86_64-oesdk-linux/15.3.0/recipe-sysroot                  --enable-poison-system-directories=error     --with-system-zlib  --disable-static  --disable-nls --with-glibc-version=2.28  --enable-initfini-array --enable-__cxa_atexit",
+            "configopts": "    --enable-clocale=generic     --with-gnu-ld     --enable-shared     --enable-languages=c,c++     --enable-threads=posix     --disable-multilib     --enable-default-pie     --enable-c99     --enable-long-long     --enable-symvers=gnu     --enable-libstdcxx-pch     --program-prefix=x86_64-oesdk-linux-     --without-local-prefix     --disable-install-libiberty         --disable-libssp     --enable-libitm     --enable-lto     --disable-bootstrap     --with-system-zlib     --with-linker-hash-style=sysv     --enable-linker-build-id     --with-ppl=no     --with-cloog=no     --enable-checking=release     --enable-cheaders=c_global     --without-isl               --with-gxx-include-dir=/not/exist/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-oesdk-linux/usr/include/c++/15.3.0     --with-gxx-libcxx-include-dir=/not/exist/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-oesdk-linux/usr/include/c++/v1     --with-sysroot=/not/exist     --with-build-sysroot=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/gcc-crosssdk-x86_64-oesdk-linux/15.3.0/recipe-sysroot                  --enable-poison-system-directories=error     --with-system-zlib  --disable-static  --disable-nls --with-glibc-version=2.28  --enable-initfini-array --enable-__cxa_atexit",
             "description": "The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Ada, Go, and D, as well as libraries for these languages (libstdc++,...). GCC was originally written as the compiler for the GNU operating system.",
             "filename": "gcc-crosssdk_15.3.bb",
             "filepath": "recipes-devtools/gcc",
@@ -5672,13 +5672,13 @@
             "section": "devel",
             "srcrev": "",
             "summary": "GNU cc and gcc C compilers",
-            "updated": "2026-08-17T15:08:36+0000"
+            "updated": "2026-11-24T01:11:45+0000"
         },
         {
             "bbclassextend": "nativesdk",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "         --with-gnu-ld     --enable-shared     --enable-languages=c,c++     --enable-threads=posix     --disable-multilib     --enable-default-pie     --enable-c99     --enable-long-long     --enable-symvers=gnu     --enable-libstdcxx-pch     --program-prefix=i686-oe-linux-     --without-local-prefix     --disable-install-libiberty         --disable-libssp     --enable-libitm     --enable-lto     --disable-bootstrap     --with-system-zlib     --with-linker-hash-style=gnu     --enable-linker-build-id     --with-ppl=no     --with-cloog=no     --enable-checking=release     --enable-cheaders=c_global     --without-isl               --with-sysroot=/not/exist     --with-build-sysroot=/tmp/tmp3bwlmz7u/tmp/work/core2-32-oe-linux/libgfortran/15.3.0/recipe-sysroot                --enable-targets=all  --disable-static  --disable-nls --with-glibc-version=2.28  --enable-initfini-array --enable-__cxa_atexit",
+            "configopts": "         --with-gnu-ld     --enable-shared     --enable-languages=c,c++     --enable-threads=posix     --disable-multilib     --enable-default-pie     --enable-c99     --enable-long-long     --enable-symvers=gnu     --enable-libstdcxx-pch     --program-prefix=i686-oe-linux-     --without-local-prefix     --disable-install-libiberty         --disable-libssp     --enable-libitm     --enable-lto     --disable-bootstrap     --with-system-zlib     --with-linker-hash-style=gnu     --enable-linker-build-id     --with-ppl=no     --with-cloog=no     --enable-checking=release     --enable-cheaders=c_global     --without-isl               --with-sysroot=/not/exist     --with-build-sysroot=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/libgfortran/15.3.0/recipe-sysroot                --enable-targets=all  --disable-static  --disable-nls --with-glibc-version=2.28  --enable-initfini-array --enable-__cxa_atexit",
             "description": "The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Ada, Go, and D, as well as libraries for these languages (libstdc++,...). GCC was originally written as the compiler for the GNU operating system.",
             "filename": "libgfortran_15.3.bb",
             "filepath": "recipes-devtools/gcc",
@@ -5695,7 +5695,7 @@
             "section": "devel",
             "srcrev": "",
             "summary": "GNU cc and gcc C compilers",
-            "updated": "2026-08-17T15:08:37+0000"
+            "updated": "2026-11-24T01:11:45+0000"
         },
         {
             "bbclassextend": "nativesdk",
@@ -5718,13 +5718,13 @@
             "section": "devel",
             "srcrev": "",
             "summary": "GNU cc and gcc C compilers",
-            "updated": "2026-08-17T15:08:37+0000"
+            "updated": "2026-11-24T01:11:45+0000"
         },
         {
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "         --with-gnu-ld     --enable-shared     --enable-languages=c,c++     --enable-threads=posix     --enable-multilib     --enable-default-pie     --enable-c99     --enable-long-long     --enable-symvers=gnu     --enable-libstdcxx-pch     --program-prefix=i686-oe-linux-     --without-local-prefix     --disable-install-libiberty         --disable-libssp     --enable-libitm     --enable-lto     --disable-bootstrap     --with-system-zlib     --with-linker-hash-style=gnu     --enable-linker-build-id     --with-ppl=no     --with-cloog=no     --enable-checking=release     --enable-cheaders=c_global     --without-isl               --with-gxx-include-dir=/not/exist/usr/include/c++/15.3.0     --with-gxx-libcxx-include-dir=/not/exist/usr/include/c++/v1     --with-build-time-tools=/tmp/tmp3bwlmz7u/tmp/work/x86_64-nativesdk-oesdk-linux/gcc-cross-canadian-i686/15.3.0/recipe-sysroot-native/usr/i686-oe-linux/bin     --with-sysroot=/not/exist     --with-build-sysroot=/tmp/tmp3bwlmz7u/tmp/work/x86_64-nativesdk-oesdk-linux/gcc-cross-canadian-i686/15.3.0/recipe-sysroot                --enable-targets=all  --with-plugin-ld=ld --enable-poison-system-directories --disable-static  --enable-nls --with-glibc-version=2.28  --enable-initfini-array --enable-__cxa_atexit",
+            "configopts": "         --with-gnu-ld     --enable-shared     --enable-languages=c,c++     --enable-threads=posix     --enable-multilib     --enable-default-pie     --enable-c99     --enable-long-long     --enable-symvers=gnu     --enable-libstdcxx-pch     --program-prefix=i686-oe-linux-     --without-local-prefix     --disable-install-libiberty         --disable-libssp     --enable-libitm     --enable-lto     --disable-bootstrap     --with-system-zlib     --with-linker-hash-style=gnu     --enable-linker-build-id     --with-ppl=no     --with-cloog=no     --enable-checking=release     --enable-cheaders=c_global     --without-isl               --with-gxx-include-dir=/not/exist/usr/include/c++/15.3.0     --with-gxx-libcxx-include-dir=/not/exist/usr/include/c++/v1     --with-build-time-tools=/tmp/tmp2vz0exq7/tmp/work/x86_64-nativesdk-oesdk-linux/gcc-cross-canadian-i686/15.3.0/recipe-sysroot-native/usr/i686-oe-linux/bin     --with-sysroot=/not/exist     --with-build-sysroot=/tmp/tmp2vz0exq7/tmp/work/x86_64-nativesdk-oesdk-linux/gcc-cross-canadian-i686/15.3.0/recipe-sysroot                --enable-targets=all  --with-plugin-ld=ld --enable-poison-system-directories --disable-static  --enable-nls --with-glibc-version=2.28  --enable-initfini-array --enable-__cxa_atexit",
             "description": "The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Ada, Go, and D, as well as libraries for these languages (libstdc++,...). GCC was originally written as the compiler for the GNU operating system.",
             "filename": "gcc-cross-canadian_15.3.bb",
             "filepath": "recipes-devtools/gcc",
@@ -5741,13 +5741,13 @@
             "section": "devel",
             "srcrev": "",
             "summary": "GNU cc and gcc C compilers (cross-canadian for i686 target)",
-            "updated": "2026-08-17T15:08:36+0000"
+            "updated": "2026-11-24T01:11:45+0000"
         },
         {
             "bbclassextend": "nativesdk",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "         --with-gnu-ld     --enable-shared     --enable-languages=c,c++     --enable-threads=posix     --disable-multilib     --enable-default-pie     --enable-c99     --enable-long-long     --enable-symvers=gnu     --enable-libstdcxx-pch     --program-prefix=i686-oe-linux-     --without-local-prefix     --disable-install-libiberty         --disable-libssp     --enable-libitm     --enable-lto     --disable-bootstrap     --with-system-zlib     --with-linker-hash-style=gnu     --enable-linker-build-id     --with-ppl=no     --with-cloog=no     --enable-checking=release     --enable-cheaders=c_global     --without-isl               --with-gxx-include-dir=/usr/include/c++/15.3.0     --with-sysroot=/not/exist     --with-build-sysroot=/tmp/tmp3bwlmz7u/tmp/work/core2-32-oe-linux/gcc-runtime/15.3.0/recipe-sysroot                --enable-targets=all   --disable-nls --with-glibc-version=2.28  --enable-initfini-array --enable-__cxa_atexit --cache-file=/tmp/tmp3bwlmz7u/tmp/work/core2-32-oe-linux/gcc-runtime/15.3.0/gcc-15.3.0/build.i686-oe-linux.i686-oe-linux/config.cache",
+            "configopts": "         --with-gnu-ld     --enable-shared     --enable-languages=c,c++     --enable-threads=posix     --disable-multilib     --enable-default-pie     --enable-c99     --enable-long-long     --enable-symvers=gnu     --enable-libstdcxx-pch     --program-prefix=i686-oe-linux-     --without-local-prefix     --disable-install-libiberty         --disable-libssp     --enable-libitm     --enable-lto     --disable-bootstrap     --with-system-zlib     --with-linker-hash-style=gnu     --enable-linker-build-id     --with-ppl=no     --with-cloog=no     --enable-checking=release     --enable-cheaders=c_global     --without-isl               --with-gxx-include-dir=/usr/include/c++/15.3.0     --with-sysroot=/not/exist     --with-build-sysroot=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/gcc-runtime/15.3.0/recipe-sysroot                --enable-targets=all   --disable-nls --with-glibc-version=2.28  --enable-initfini-array --enable-__cxa_atexit --cache-file=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/gcc-runtime/15.3.0/gcc-15.3.0/build.i686-oe-linux.i686-oe-linux/config.cache",
             "description": "The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Ada, Go, and D, as well as libraries for these languages (libstdc++,...). GCC was originally written as the compiler for the GNU operating system.",
             "filename": "gcc-runtime_15.3.bb",
             "filepath": "recipes-devtools/gcc",
@@ -5764,7 +5764,7 @@
             "section": "devel",
             "srcrev": "",
             "summary": "Runtime libraries from GCC",
-            "updated": "2026-08-17T15:08:36+0000"
+            "updated": "2026-11-24T01:11:45+0000"
         },
         {
             "bbclassextend": "",
@@ -5787,13 +5787,13 @@
             "section": "devel",
             "srcrev": "",
             "summary": "GNU cc and gcc C compilers",
-            "updated": "2026-08-17T15:08:37+0000"
+            "updated": "2026-11-24T01:11:46+0000"
         },
         {
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "    --enable-clocale=generic     --with-gnu-ld     --enable-shared     --enable-languages=c,c++     --enable-threads=posix     --disable-multilib     --enable-default-pie     --enable-c99     --enable-long-long     --enable-symvers=gnu     --enable-libstdcxx-pch     --program-prefix=i686-oe-linux-     --without-local-prefix     --disable-install-libiberty         --disable-libssp     --enable-libitm     --enable-lto     --disable-bootstrap     --with-system-zlib     --with-linker-hash-style=sysv     --enable-linker-build-id     --with-ppl=no     --with-cloog=no     --enable-checking=release     --enable-cheaders=c_global     --without-isl               --with-gxx-include-dir=/not/exist/usr/include/c++/15.3.0     --with-gxx-libcxx-include-dir=/not/exist/usr/include/c++/v1     --with-sysroot=/not/exist     --with-build-sysroot=/tmp/tmp3bwlmz7u/tmp/work/x86_64-linux/gcc-cross-i686/15.3.0/recipe-sysroot                --enable-targets=all  --enable-poison-system-directories=error     --with-system-zlib  --disable-static  --disable-nls --with-glibc-version=2.28  --enable-initfini-array --enable-__cxa_atexit",
+            "configopts": "    --enable-clocale=generic     --with-gnu-ld     --enable-shared     --enable-languages=c,c++     --enable-threads=posix     --disable-multilib     --enable-default-pie     --enable-c99     --enable-long-long     --enable-symvers=gnu     --enable-libstdcxx-pch     --program-prefix=i686-oe-linux-     --without-local-prefix     --disable-install-libiberty         --disable-libssp     --enable-libitm     --enable-lto     --disable-bootstrap     --with-system-zlib     --with-linker-hash-style=sysv     --enable-linker-build-id     --with-ppl=no     --with-cloog=no     --enable-checking=release     --enable-cheaders=c_global     --without-isl               --with-gxx-include-dir=/not/exist/usr/include/c++/15.3.0     --with-gxx-libcxx-include-dir=/not/exist/usr/include/c++/v1     --with-sysroot=/not/exist     --with-build-sysroot=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/gcc-cross-i686/15.3.0/recipe-sysroot                --enable-targets=all  --enable-poison-system-directories=error     --with-system-zlib  --disable-static  --disable-nls --with-glibc-version=2.28  --enable-initfini-array --enable-__cxa_atexit",
             "description": "The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Ada, Go, and D, as well as libraries for these languages (libstdc++,...). GCC was originally written as the compiler for the GNU operating system.",
             "filename": "gcc-cross_15.3.bb",
             "filepath": "recipes-devtools/gcc",
@@ -5810,13 +5810,13 @@
             "section": "devel",
             "srcrev": "",
             "summary": "GNU cc and gcc C compilers",
-            "updated": "2026-08-17T15:08:36+0000"
+            "updated": "2026-11-24T01:11:46+0000"
         },
         {
             "bbclassextend": "nativesdk",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "         --with-gnu-ld     --enable-shared     --enable-languages=c,c++     --enable-threads=posix     --disable-multilib     --enable-default-pie     --enable-c99     --enable-long-long     --enable-symvers=gnu     --enable-libstdcxx-pch     --program-prefix=i686-oe-linux-     --without-local-prefix     --disable-install-libiberty         --disable-libssp     --enable-libitm     --enable-lto     --disable-bootstrap     --with-system-zlib     --with-linker-hash-style=gnu     --enable-linker-build-id     --with-ppl=no     --with-cloog=no     --enable-checking=release     --enable-cheaders=c_global     --without-isl               --with-sysroot=/not/exist     --with-build-sysroot=/tmp/tmp3bwlmz7u/tmp/work/core2-32-oe-linux/gcc-sanitizers/15.3.0/recipe-sysroot                --enable-targets=all  --disable-static  --disable-nls --with-glibc-version=2.28  --enable-initfini-array --enable-__cxa_atexit",
+            "configopts": "         --with-gnu-ld     --enable-shared     --enable-languages=c,c++     --enable-threads=posix     --disable-multilib     --enable-default-pie     --enable-c99     --enable-long-long     --enable-symvers=gnu     --enable-libstdcxx-pch     --program-prefix=i686-oe-linux-     --without-local-prefix     --disable-install-libiberty         --disable-libssp     --enable-libitm     --enable-lto     --disable-bootstrap     --with-system-zlib     --with-linker-hash-style=gnu     --enable-linker-build-id     --with-ppl=no     --with-cloog=no     --enable-checking=release     --enable-cheaders=c_global     --without-isl               --with-sysroot=/not/exist     --with-build-sysroot=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/gcc-sanitizers/15.3.0/recipe-sysroot                --enable-targets=all  --disable-static  --disable-nls --with-glibc-version=2.28  --enable-initfini-array --enable-__cxa_atexit",
             "description": "The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Ada, Go, and D, as well as libraries for these languages (libstdc++,...). GCC was originally written as the compiler for the GNU operating system.",
             "filename": "gcc-sanitizers_15.3.bb",
             "filepath": "recipes-devtools/gcc",
@@ -5833,13 +5833,13 @@
             "section": "devel",
             "srcrev": "",
             "summary": "GNU cc and gcc C compilers",
-            "updated": "2026-08-17T15:08:36+0000"
+            "updated": "2026-11-24T01:11:46+0000"
         },
         {
             "bbclassextend": "nativesdk",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "         --with-gnu-ld     --enable-shared     --enable-languages=c,c++     --enable-threads=posix     --enable-multilib     --enable-default-pie     --enable-c99     --enable-long-long     --enable-symvers=gnu     --enable-libstdcxx-pch     --program-prefix=i686-oe-linux-     --without-local-prefix     --disable-install-libiberty         --disable-libssp     --enable-libitm     --enable-lto     --disable-bootstrap     --with-system-zlib     --with-linker-hash-style=gnu     --enable-linker-build-id     --with-ppl=no     --with-cloog=no     --enable-checking=release     --enable-cheaders=c_global     --without-isl               --with-gxx-libcxx-include-dir=/usr/include/c++/v1     --with-build-sysroot=/tmp/tmp3bwlmz7u/tmp/work/core2-32-oe-linux/gcc/15.3.0/recipe-sysroot                --enable-targets=all  --disable-static  --enable-nls --with-glibc-version=2.28  --enable-initfini-array --enable-__cxa_atexit",
+            "configopts": "         --with-gnu-ld     --enable-shared     --enable-languages=c,c++     --enable-threads=posix     --enable-multilib     --enable-default-pie     --enable-c99     --enable-long-long     --enable-symvers=gnu     --enable-libstdcxx-pch     --program-prefix=i686-oe-linux-     --without-local-prefix     --disable-install-libiberty         --disable-libssp     --enable-libitm     --enable-lto     --disable-bootstrap     --with-system-zlib     --with-linker-hash-style=gnu     --enable-linker-build-id     --with-ppl=no     --with-cloog=no     --enable-checking=release     --enable-cheaders=c_global     --without-isl               --with-gxx-libcxx-include-dir=/usr/include/c++/v1     --with-build-sysroot=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/gcc/15.3.0/recipe-sysroot                --enable-targets=all  --disable-static  --enable-nls --with-glibc-version=2.28  --enable-initfini-array --enable-__cxa_atexit",
             "description": "The GNU Compiler Collection includes front ends for C, C++, Objective-C, Fortran, Ada, Go, and D, as well as libraries for these languages (libstdc++,...). GCC was originally written as the compiler for the GNU operating system.",
             "filename": "gcc_15.3.bb",
             "filepath": "recipes-devtools/gcc",
@@ -5856,7 +5856,7 @@
             "section": "devel",
             "srcrev": "",
             "summary": "GNU cc and gcc C compilers",
-            "updated": "2026-08-17T15:08:37+0000"
+            "updated": "2026-11-24T01:11:47+0000"
         },
         {
             "bbclassextend": "nativesdk",
@@ -5879,7 +5879,7 @@
             "section": "devel",
             "srcrev": "",
             "summary": "GNU cc and gcc C compilers",
-            "updated": "2026-08-17T15:08:37+0000"
+            "updated": "2026-11-24T01:11:47+0000"
         },
         {
             "bbclassextend": "",
@@ -6046,7 +6046,7 @@
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "http://public.kitware.com/Bug/my_view_page.php",
-            "configopts": " -DCMAKE_USE_SYSTEM_LIBRARIES=1     -DCMAKE_LIBRARY_PATH=/tmp/tmp3bwlmz7u/tmp/work/x86_64-linux/cmake-native/4.3.1/recipe-sysroot-native/usr/lib     -DBUILD_CursesDialog=1     -DCMAKE_USE_SYSTEM_LIBRARY_JSONCPP=0     -DCMAKE_USE_SYSTEM_LIBRARY_CPPDAP=0     -DCMAKE_USE_SYSTEM_LIBRARY_LIBARCHIVE=0     -DCMAKE_USE_SYSTEM_LIBRARY_LIBUV=0     -DCMAKE_USE_SYSTEM_LIBRARY_LIBRHASH=0     -DCMAKE_USE_SYSTEM_LIBRARY_EXPAT=0     -DCMAKE_USE_SYSTEM_LIBRARY_CURL=0     -DCMAKE_DISABLE_FIND_PACKAGE_Libidn2=ON     -DENABLE_ACL=0 -DHAVE_ACL_LIBACL_H=0     -DHAVE_SYS_ACL_H=0  -DHAVE_EXT2FS_EXT2_FS_H=0 -DHAVE_WORKING_EXT2_IOC_GETFLAGS=0",
+            "configopts": " -DCMAKE_USE_SYSTEM_LIBRARIES=1     -DCMAKE_LIBRARY_PATH=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/cmake-native/4.3.1/recipe-sysroot-native/usr/lib     -DBUILD_CursesDialog=1     -DCMAKE_USE_SYSTEM_LIBRARY_JSONCPP=0     -DCMAKE_USE_SYSTEM_LIBRARY_CPPDAP=0     -DCMAKE_USE_SYSTEM_LIBRARY_LIBARCHIVE=0     -DCMAKE_USE_SYSTEM_LIBRARY_LIBUV=0     -DCMAKE_USE_SYSTEM_LIBRARY_LIBRHASH=0     -DCMAKE_USE_SYSTEM_LIBRARY_EXPAT=0     -DCMAKE_USE_SYSTEM_LIBRARY_CURL=0     -DCMAKE_DISABLE_FIND_PACKAGE_Libidn2=ON     -DENABLE_ACL=0 -DHAVE_ACL_LIBACL_H=0     -DHAVE_SYS_ACL_H=0     -DCMAKE_USE_SYSTEM_LIBRARY_NGHTTP2=0  -DHAVE_EXT2FS_EXT2_FS_H=0 -DHAVE_WORKING_EXT2_IOC_GETFLAGS=0",
             "description": "CMake is used to control the software compilation process using simple platform and compiler independent configuration files. CMake generates native makefiles and workspaces that can be used in the compiler environment of your choice.",
             "filename": "cmake-native_4.3.1.bb",
             "filepath": "recipes-devtools/cmake",
@@ -6063,7 +6063,7 @@
             "section": "console/utils",
             "srcrev": "",
             "summary": "Cross-platform, open-source make system",
-            "updated": "2026-08-17T15:08:57+0000"
+            "updated": "2026-11-24T01:11:39+0000"
         },
         {
             "bbclassextend": "nativesdk",
@@ -6483,13 +6483,13 @@
             "bbclassextend": "native nativesdk",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "--with-perl=/tmp/tmp3bwlmz7u/tmp/work/core2-32-oe-linux/git/2.53.0/recipe-sysroot-native/usr/bin/perl-native/perl \t\t--without-tcltk \t\t--without-iconv  ac_cv_snprintf_returns_bogus=no                  ac_cv_fread_reads_directories=${ac_cv_fread_reads_directories=yes}                   --disable-static  --with-curl --with-expat",
+            "configopts": "--with-perl=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/git/2.53.0/recipe-sysroot-native/usr/bin/perl-native/perl \t\t--without-tcltk \t\t--without-iconv  ac_cv_snprintf_returns_bogus=no                  ac_cv_fread_reads_directories=${ac_cv_fread_reads_directories=yes}                   --disable-static  --with-curl --with-expat",
             "description": "Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.",
             "filename": "git_2.53.0.bb",
             "filepath": "recipes-devtools/git",
             "homepage": "http://git-scm.com",
             "id": 2477445,
-            "inherits": "autotools autotools-brokensep bash-completion gcc gcc-native manpages perlnative siteinfo",
+            "inherits": "autotools autotools-brokensep bash-completion gcc gcc-native manpages perlnative siteinfo upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "GPL-2.0-only & GPL-2.0-or-later & BSD-3-Clause & MIT & BSL-1.0 & LGPL-2.1-or-later",
             "pe": "",
@@ -6500,7 +6500,7 @@
             "section": "console/utils",
             "srcrev": "",
             "summary": "Distributed version control system",
-            "updated": "2026-08-17T15:08:58+0000"
+            "updated": "2026-11-24T01:11:40+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -6742,7 +6742,7 @@
             "filepath": "recipes-devtools/perl",
             "homepage": "http://www.perl.org/",
             "id": 2477456,
-            "inherits": "gcc gcc-native ptest update-alternatives upstream-version-is-even",
+            "inherits": "gcc gcc-native ptest update-alternatives upstream-stable-release-point upstream-version-is-even",
             "layerbranch": 1075067,
             "license": "Artistic-1.0 | GPL-1.0-or-later",
             "pe": "",
@@ -6753,7 +6753,7 @@
             "section": "devel",
             "srcrev": "",
             "summary": "Perl scripting language",
-            "updated": "2026-09-16T16:09:33+0000"
+            "updated": "2026-11-24T01:11:41+0000"
         },
         {
             "bbclassextend": "native",
@@ -7087,7 +7087,7 @@
             "filepath": "recipes-devtools/binutils",
             "homepage": "http://www.gnu.org/software/binutils/",
             "id": 2477471,
-            "inherits": "autotools gcc gcc-native gettext multilib_header nopackages pkgconfig siteinfo texinfo update-alternatives",
+            "inherits": "autotools gcc gcc-native gettext multilib_header nopackages pkgconfig siteinfo texinfo update-alternatives upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "GPL-3.0-only",
             "pe": "",
@@ -7098,19 +7098,19 @@
             "section": "devel",
             "srcrev": "a9c090db342ac76f10bc47258ef8e58f7eaca748",
             "summary": "GNU binary utilities",
-            "updated": "2026-09-16T16:09:47+0000"
+            "updated": "2026-11-24T01:11:47+0000"
         },
         {
             "bbclassextend": "native nativesdk",
             "blacklisted": "",
             "bugtracker": "http://sourceware.org/bugzilla/",
-            "configopts": "--program-prefix=i686-oe-linux-                 --disable-werror                 --enable-deterministic-archives                 --enable-plugins                 --enable-new-dtags                 --disable-gdb                 --disable-gdbserver                 --disable-libdecnumber                 --disable-readline                 --disable-sim                 --disable-gold                                  --enable-64-bit-bfd --with-sysroot=/                 --with-libtool-sysroot=/tmp/tmp8akwevlp/tmp/work/core2-32-oe-linux/binutils/2.46.1/recipe-sysroot                 --enable-install-libbfd                 --enable-install-libiberty                 --enable-shared                 --with-system-zlib                  --disable-static  --with-debuginfod --enable-nls",
+            "configopts": "--program-prefix=i686-oe-linux-                 --disable-werror                 --enable-deterministic-archives                 --enable-plugins                 --enable-new-dtags                 --disable-gdb                 --disable-gdbserver                 --disable-libdecnumber                 --disable-readline                 --disable-sim                 --disable-gold                                  --enable-64-bit-bfd --with-sysroot=/                 --with-libtool-sysroot=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/binutils/2.46.1/recipe-sysroot                 --enable-install-libbfd                 --enable-install-libiberty                 --enable-shared                 --with-system-zlib                  --disable-static  --with-debuginfod --enable-nls",
             "description": "The GNU Binutils are a collection of binary tools. The main ones are ld (GNU Linker), and as (GNU Assembler). This package also includes addition tools such as addr2line (Converts addresses into filenames and line numbers), ar (utility for creating, modifying and extracting archives), nm (list symbols in object files), objcopy (copy and translate object files), objdump (Display object information), and other tools and related libraries.",
             "filename": "binutils_2.46.bb",
             "filepath": "recipes-devtools/binutils",
             "homepage": "http://www.gnu.org/software/binutils/",
             "id": 2477472,
-            "inherits": "autotools gcc gcc-native gettext multilib_header pkgconfig siteinfo texinfo update-alternatives",
+            "inherits": "autotools gcc gcc-native gettext multilib_header pkgconfig siteinfo texinfo update-alternatives upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "GPL-3.0-only",
             "pe": "",
@@ -7121,7 +7121,7 @@
             "section": "devel",
             "srcrev": "a9c090db342ac76f10bc47258ef8e58f7eaca748",
             "summary": "GNU binary utilities",
-            "updated": "2026-09-16T16:09:47+0000"
+            "updated": "2026-11-24T01:11:48+0000"
         },
         {
             "bbclassextend": "",
@@ -7133,7 +7133,7 @@
             "filepath": "recipes-devtools/binutils",
             "homepage": "http://www.gnu.org/software/binutils/",
             "id": 2477473,
-            "inherits": "autotools cross-canadian gcc gcc-native gettext multilib_header pkgconfig siteinfo texinfo update-alternatives",
+            "inherits": "autotools cross-canadian gcc gcc-native gettext multilib_header pkgconfig siteinfo texinfo update-alternatives upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "GPL-3.0-only",
             "pe": "",
@@ -7144,19 +7144,19 @@
             "section": "devel",
             "srcrev": "a9c090db342ac76f10bc47258ef8e58f7eaca748",
             "summary": "GNU binary utilities (cross-canadian for i686 target)",
-            "updated": "2026-09-16T16:09:47+0000"
+            "updated": "2026-11-24T01:11:48+0000"
         },
         {
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "http://sourceware.org/bugzilla/",
-            "configopts": "--program-prefix=x86_64-oesdk-linux-                 --disable-werror                 --enable-deterministic-archives                 --enable-plugins                 --enable-new-dtags                 --disable-gdb                 --disable-gdbserver                 --disable-libdecnumber                 --disable-readline                 --disable-sim                 --disable-gold                  --enable-targets=x86_64-pe,x86_64-pep                   --with-sysroot=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/binutils-crosssdk-x86_64-oesdk-linux/2.46.1/recipe-sysroot                 --disable-install-libbfd                 --disable-gprofng                 --enable-poison-system-directories                 --with-lib-path==/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-oesdk-linux/lib:=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-oesdk-linux/usr/lib                  --disable-static  --disable-nls",
+            "configopts": "--program-prefix=x86_64-oesdk-linux-                 --disable-werror                 --enable-deterministic-archives                 --enable-plugins                 --enable-new-dtags                 --disable-gdb                 --disable-gdbserver                 --disable-libdecnumber                 --disable-readline                 --disable-sim                 --disable-gold                  --enable-targets=x86_64-pe,x86_64-pep                   --with-sysroot=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/binutils-crosssdk-x86_64-oesdk-linux/2.46.1/recipe-sysroot                 --disable-install-libbfd                 --disable-gprofng                 --enable-poison-system-directories                 --with-lib-path==/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-oesdk-linux/lib:=/usr/local/oe-sdk-hardcoded-buildpath/sysroots/x86_64-oesdk-linux/usr/lib                  --disable-static  --disable-nls",
             "description": "The GNU Binutils are a collection of binary tools. The main ones are ld (GNU Linker), and as (GNU Assembler). This package also includes addition tools such as addr2line (Converts addresses into filenames and line numbers), ar (utility for creating, modifying and extracting archives), nm (list symbols in object files), objcopy (copy and translate object files), objdump (Display object information), and other tools and related libraries.",
             "filename": "binutils-crosssdk_2.46.bb",
             "filepath": "recipes-devtools/binutils",
             "homepage": "http://www.gnu.org/software/binutils/",
             "id": 2477474,
-            "inherits": "autotools cross crosssdk gcc gcc-native gettext multilib_header nopackages pkgconfig relocatable siteinfo texinfo update-alternatives",
+            "inherits": "autotools cross crosssdk gcc gcc-native gettext multilib_header nopackages pkgconfig relocatable siteinfo texinfo update-alternatives upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "GPL-3.0-only",
             "pe": "",
@@ -7167,19 +7167,19 @@
             "section": "devel",
             "srcrev": "a9c090db342ac76f10bc47258ef8e58f7eaca748",
             "summary": "GNU binary utilities",
-            "updated": "2026-09-16T16:09:47+0000"
+            "updated": "2026-11-24T01:11:48+0000"
         },
         {
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "http://sourceware.org/bugzilla/",
-            "configopts": "--program-prefix=i686-oe-linux-                 --disable-werror                 --enable-deterministic-archives                 --enable-plugins                 --enable-new-dtags                 --disable-gdb                 --disable-gdbserver                 --disable-libdecnumber                 --disable-readline                 --disable-sim                 --disable-gold                                  --enable-64-bit-bfd --with-sysroot=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/binutils-cross-i686/2.46.1/recipe-sysroot                 --disable-install-libbfd                 --disable-gprofng                 --enable-poison-system-directories                 --with-lib-path==/usr/lib:=/usr/lib                  --disable-static  --disable-nls",
+            "configopts": "--program-prefix=i686-oe-linux-                 --disable-werror                 --enable-deterministic-archives                 --enable-plugins                 --enable-new-dtags                 --disable-gdb                 --disable-gdbserver                 --disable-libdecnumber                 --disable-readline                 --disable-sim                 --disable-gold                                  --enable-64-bit-bfd --with-sysroot=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/binutils-cross-i686/2.46.1/recipe-sysroot                 --disable-install-libbfd                 --disable-gprofng                 --enable-poison-system-directories                 --with-lib-path==/usr/lib:=/usr/lib                  --disable-static  --disable-nls",
             "description": "The GNU Binutils are a collection of binary tools. The main ones are ld (GNU Linker), and as (GNU Assembler). This package also includes addition tools such as addr2line (Converts addresses into filenames and line numbers), ar (utility for creating, modifying and extracting archives), nm (list symbols in object files), objcopy (copy and translate object files), objdump (Display object information), and other tools and related libraries.",
             "filename": "binutils-cross_2.46.bb",
             "filepath": "recipes-devtools/binutils",
             "homepage": "http://www.gnu.org/software/binutils/",
             "id": 2477475,
-            "inherits": "autotools cross gcc gcc-native gettext multilib_header nopackages pkgconfig relocatable siteinfo texinfo update-alternatives",
+            "inherits": "autotools cross gcc gcc-native gettext multilib_header nopackages pkgconfig relocatable siteinfo texinfo update-alternatives upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "GPL-3.0-only",
             "pe": "",
@@ -7190,7 +7190,7 @@
             "section": "devel",
             "srcrev": "a9c090db342ac76f10bc47258ef8e58f7eaca748",
             "summary": "GNU binary utilities",
-            "updated": "2026-09-16T16:09:48+0000"
+            "updated": "2026-11-24T01:11:49+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -7313,7 +7313,7 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "",
-            "filename": "sbom-cve-check-update-cvelist-native_2026-05-07.bb",
+            "filename": "sbom-cve-check-update-cvelist-native_2026-09-12.bb",
             "filepath": "recipes-devtools/sbom-cve-check",
             "homepage": "https://github.com/CVEProject/cvelistV5",
             "id": 2477481,
@@ -7324,11 +7324,11 @@
             "pn": "sbom-cve-check-update-cvelist-native",
             "pr": "r0",
             "provides": "sbom-cve-check-update-cvelist-native ",
-            "pv": "2026-05-07",
+            "pv": "2026-09-12",
             "section": "base",
-            "srcrev": "dd0e93c75034d0167498174c886a56729edc44de",
+            "srcrev": "9b9889cfd98306bf29b91df076c5118aae80b63f",
             "summary": "Updates the CVE List database",
-            "updated": "2026-08-17T15:08:04+0000"
+            "updated": "2026-11-24T01:11:48+0000"
         },
         {
             "bbclassextend": "",
@@ -7336,7 +7336,7 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "",
-            "filename": "sbom-cve-check-update-nvd-native_2026.05.07-000006.bb",
+            "filename": "sbom-cve-check-update-nvd-native_2026.09.12-000023.bb",
             "filepath": "recipes-devtools/sbom-cve-check",
             "homepage": "https://github.com/fkie-cad/nvd-json-data-feeds",
             "id": 2477482,
@@ -7347,11 +7347,11 @@
             "pn": "sbom-cve-check-update-nvd-native",
             "pr": "r0",
             "provides": "sbom-cve-check-update-nvd-native ",
-            "pv": "2026.05.07-000006",
+            "pv": "2026.09.12-000023",
             "section": "base",
-            "srcrev": "72d8841c8ad9083ebf6723063f275444ea0d76f9",
+            "srcrev": "82336c26ab85706ae56efaa36ef5851ab92dd32c",
             "summary": "Updates the NVD CVE database",
-            "updated": "2026-08-17T15:08:04+0000"
+            "updated": "2026-11-24T01:11:48+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -7359,7 +7359,7 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "",
-            "filename": "python3-sbom-cve-check_1.3.1.bb",
+            "filename": "python3-sbom-cve-check_1.3.5.bb",
             "filepath": "recipes-devtools/sbom-cve-check",
             "homepage": "https://github.com/bootlin/sbom-cve-check",
             "id": 2477483,
@@ -7370,11 +7370,11 @@
             "pn": "python3-sbom-cve-check",
             "pr": "r0",
             "provides": "python3-sbom-cve-check ",
-            "pv": "1.3.1",
+            "pv": "1.3.5",
             "section": "devel/python",
             "srcrev": "",
             "summary": "Lightweight SBOM CVE analysis tool",
-            "updated": "2026-08-17T15:08:04+0000"
+            "updated": "2026-11-24T01:11:48+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -7949,7 +7949,7 @@
             "section": "bootloaders",
             "srcrev": "127a42c7257a6ffbbd1575ed1cbaa8f5408a44b3",
             "summary": "Universal Boot Loader for embedded devices",
-            "updated": "2026-10-10T14:10:56+0000"
+            "updated": "2026-11-24T01:11:32+0000"
         },
         {
             "bbclassextend": "native",
@@ -7995,7 +7995,7 @@
             "section": "bootloaders",
             "srcrev": "127a42c7257a6ffbbd1575ed1cbaa8f5408a44b3",
             "summary": "U-Boot bootloader tools",
-            "updated": "2026-06-02T07:06:39+0000"
+            "updated": "2026-11-24T01:11:32+0000"
         },
         {
             "bbclassextend": "",
@@ -8110,7 +8110,7 @@
             "section": "bootloaders",
             "srcrev": "",
             "summary": "GRUB2 is the next-generation GRand Unified Bootloader",
-            "updated": "2026-06-02T07:06:39+0000"
+            "updated": "2026-11-24T01:11:50+0000"
         },
         {
             "bbclassextend": "",
@@ -8156,7 +8156,7 @@
             "section": "bootloaders",
             "srcrev": "",
             "summary": "GRUB2 is the next-generation GRand Unified Bootloader",
-            "updated": "2026-06-02T07:06:40+0000"
+            "updated": "2026-11-24T01:11:50+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -8175,11 +8175,11 @@
             "pn": "barebox-tools",
             "pr": "r0",
             "provides": "barebox-tools ",
-            "pv": "2026.04.0",
+            "pv": "2026.04.2",
             "section": "bootloaders",
             "srcrev": "",
             "summary": "barebox bootloader tools",
-            "updated": "2026-06-02T07:06:40+0000"
+            "updated": "2026-11-24T01:11:51+0000"
         },
         {
             "bbclassextend": "",
@@ -8191,18 +8191,18 @@
             "filepath": "recipes-bsp/barebox",
             "homepage": "https://barebox.org/",
             "id": 2477519,
-            "inherits": "barebox cml1 deploy gcc gcc-native kernel-arch pkgconfig",
+            "inherits": "barebox cml1 deploy gcc gcc-native kernel-arch pkgconfig upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "",
             "pe": "",
             "pn": "barebox",
             "pr": "r0",
             "provides": "barebox  virtual/bootloader",
-            "pv": "2026.04.0",
+            "pv": "2026.04.2",
             "section": "bootloaders",
             "srcrev": "",
             "summary": "barebox is a bootloader designed for embedded systems. It runs on a variety of architectures including x86, ARM, MIPS, PowerPC and others.",
-            "updated": "2026-06-02T07:06:40+0000"
+            "updated": "2026-11-24T01:11:32+0000"
         },
         {
             "bbclassextend": "",
@@ -8432,7 +8432,7 @@
             "section": "libs/multimedia",
             "srcrev": "",
             "summary": "ALSA sound library",
-            "updated": "2026-09-16T16:09:40+0000"
+            "updated": "2026-11-24T01:11:57+0000"
         },
         {
             "bbclassextend": "",
@@ -8685,7 +8685,7 @@
             "section": "multimedia",
             "srcrev": "",
             "summary": "'Bad' GStreamer plugins and helper libraries ",
-            "updated": "2026-09-16T16:09:41+0000"
+            "updated": "2026-11-24T01:11:58+0000"
         },
         {
             "bbclassextend": "",
@@ -8869,7 +8869,7 @@
             "section": "libs/multimedia",
             "srcrev": "",
             "summary": "Sound server for Linux and Unix-like operating systems",
-            "updated": "2026-06-02T07:06:46+0000"
+            "updated": "2026-11-24T01:11:52+0000"
         },
         {
             "bbclassextend": "",
@@ -8898,7 +8898,7 @@
             "bbclassextend": "",
             "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "",
-            "configopts": "     --disable-stripping     --enable-pic     --enable-shared     --enable-pthreads              --cross-prefix=i686-oe-linux-         --ld='i686-oe-linux-gcc  -m32 -march=core2 -mtune=core2 -msse3 -mfpmath=sse -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/tmp/tmp8akwevlp/tmp/work/core2-32-oe-linux/ffmpeg/8.0.3/recipe-sysroot'     --cc='i686-oe-linux-gcc  -m32 -march=core2 -mtune=core2 -msse3 -mfpmath=sse -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/tmp/tmp8akwevlp/tmp/work/core2-32-oe-linux/ffmpeg/8.0.3/recipe-sysroot'     --cxx='i686-oe-linux-g++  -m32 -march=core2 -mtune=core2 -msse3 -mfpmath=sse -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/tmp/tmp8akwevlp/tmp/work/core2-32-oe-linux/ffmpeg/8.0.3/recipe-sysroot'     --arch=i686     --target-os='linux'     --enable-cross-compile     --extra-cflags=' -O2 -g -fcanon-prefix-map  -ffile-prefix-map=/tmp/tmp8akwevlp/tmp/work/core2-32-oe-linux/ffmpeg/8.0.3/sources/ffmpeg-8.0.3=/usr/src/debug/ffmpeg/8.0.3  -ffile-prefix-map=/tmp/tmp8akwevlp/tmp/work/core2-32-oe-linux/ffmpeg/8.0.3/build=/usr/src/debug/ffmpeg/8.0.3  -ffile-prefix-map=/tmp/tmp8akwevlp/tmp/work/core2-32-oe-linux/ffmpeg/8.0.3/recipe-sysroot=  -ffile-prefix-map=/tmp/tmp8akwevlp/tmp/work/core2-32-oe-linux/ffmpeg/8.0.3/recipe-sysroot-native=  -pipe  -m32 -march=core2 -mtune=core2 -msse3 -mfpmath=sse -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/tmp/tmp8akwevlp/tmp/work/core2-32-oe-linux/ffmpeg/8.0.3/recipe-sysroot'     --extra-ldflags='-Wl,-O1 -Wl,--hash-style=gnu -Wl,--as-needed -Wl,-z,relro,-z,now'     --sysroot='/tmp/tmp8akwevlp/tmp/work/core2-32-oe-linux/ffmpeg/8.0.3/recipe-sysroot'     ${EXTRA_FFCONF}     --libdir=/usr/lib     --shlibdir=/usr/lib     --datadir=/usr/share/ffmpeg     --disable-mipsdsp --disable-mipsdspr2     --cpu=generic     --pkg-config=pkg-config      --disable-static  --enable-alsa --disable-altivec --enable-avcodec --enable-avdevice --enable-avfilter --enable-avformat --enable-bzlib --disable-libfdk-aac --disable-gpl --disable-libgsm --disable-indev=jack --disable-libopus --disable-libvorbis --enable-lzma --disable-libmfx --disable-libmp3lame --disable-openssl --disable-sdl2 --disable-libspeex --disable-libsrt --enable-swresample --enable-swscale --enable-libtheora --disable-libv4l2 --disable-vaapi --disable-vdpau --disable-libvpx --disable-libx264 --disable-libx265 --enable-libxcb --enable-outdev=xv --enable-zlib --disable-asm",
+            "configopts": "     --disable-stripping     --enable-pic     --enable-shared     --enable-pthreads              --cross-prefix=i686-oe-linux-         --ld='i686-oe-linux-gcc  -m32 -march=core2 -mtune=core2 -msse3 -mfpmath=sse -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/ffmpeg/8.0.3/recipe-sysroot'     --cc='i686-oe-linux-gcc  -m32 -march=core2 -mtune=core2 -msse3 -mfpmath=sse -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/ffmpeg/8.0.3/recipe-sysroot'     --cxx='i686-oe-linux-g++  -m32 -march=core2 -mtune=core2 -msse3 -mfpmath=sse -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/ffmpeg/8.0.3/recipe-sysroot'     --arch=i686     --target-os='linux'     --enable-cross-compile     --extra-cflags=' -O2 -g -fcanon-prefix-map  -ffile-prefix-map=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/ffmpeg/8.0.3/sources/ffmpeg-8.0.3=/usr/src/debug/ffmpeg/8.0.3  -ffile-prefix-map=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/ffmpeg/8.0.3/build=/usr/src/debug/ffmpeg/8.0.3  -ffile-prefix-map=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/ffmpeg/8.0.3/recipe-sysroot=  -ffile-prefix-map=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/ffmpeg/8.0.3/recipe-sysroot-native=  -pipe  -m32 -march=core2 -mtune=core2 -msse3 -mfpmath=sse -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/ffmpeg/8.0.3/recipe-sysroot'     --extra-ldflags='-Wl,-O1 -Wl,--hash-style=gnu -Wl,--as-needed -Wl,-z,relro,-z,now'     --sysroot='/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/ffmpeg/8.0.3/recipe-sysroot'     ${EXTRA_FFCONF}     --libdir=/usr/lib     --shlibdir=/usr/lib     --datadir=/usr/share/ffmpeg     --disable-mipsdsp --disable-mipsdspr2     --cpu=generic     --pkg-config=pkg-config      --disable-static  --enable-alsa --disable-altivec --enable-avcodec --enable-avdevice --enable-avfilter --enable-avformat --enable-bzlib --disable-libfdk-aac --disable-gpl --disable-libgsm --disable-indev=jack --disable-libopus --disable-libvorbis --enable-lzma --disable-libmfx --disable-libmp3lame --disable-openssl --disable-sdl2 --disable-libspeex --disable-libsrt --enable-swresample --enable-swscale --enable-libtheora --disable-libv4l2 --disable-vaapi --disable-vdpau --disable-libvpx --disable-libx264 --disable-libx265 --enable-libxcb --enable-outdev=xv --enable-zlib --disable-asm",
             "description": "FFmpeg is the leading multimedia framework, able to decode, encode, transcode,                mux, demux, stream, filter and play pretty much anything that humans and machines                have created. It supports the most obscure ancient formats up to the cutting edge.",
             "filename": "ffmpeg_8.0.3.bb",
             "filepath": "recipes-multimedia/ffmpeg",
@@ -8915,7 +8915,7 @@
             "section": "libs",
             "srcrev": "",
             "summary": "A complete, cross-platform solution to record, convert and stream audio and video.",
-            "updated": "2026-09-16T16:09:40+0000"
+            "updated": "2026-11-24T01:11:58+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -8923,7 +8923,7 @@
             "bugtracker": "",
             "configopts": " --enable-arm-neon=off --disable-static ",
             "description": "An open source project to develop and maintain the reference library for use in applications that read, create, and manipulate PNG (Portable Network Graphics) raster image files. ",
-            "filename": "libpng_1.6.56.bb",
+            "filename": "libpng_1.6.59.bb",
             "filepath": "recipes-multimedia/libpng",
             "homepage": "http://www.libpng.org/",
             "id": 2477551,
@@ -8934,11 +8934,11 @@
             "pn": "libpng",
             "pr": "r0",
             "provides": "libpng ",
-            "pv": "1.6.56",
+            "pv": "1.6.59",
             "section": "libs",
             "srcrev": "",
             "summary": "PNG image format decoding library",
-            "updated": "2026-08-25T14:08:08+0000"
+            "updated": "2026-11-24T01:11:59+0000"
         },
         {
             "bbclassextend": "",
@@ -9858,7 +9858,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Image with Sato, a mobile environment and visual style for mobile devices.",
-            "updated": "2026-08-17T15:08:38+0000"
+            "updated": "2026-11-24T01:11:37+0000"
         },
         {
             "bbclassextend": "",
@@ -9881,7 +9881,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Image with Sato, a mobile environment and visual style for mobile devices.",
-            "updated": "2026-08-17T15:08:38+0000"
+            "updated": "2026-11-24T01:11:37+0000"
         },
         {
             "bbclassextend": "",
@@ -9904,7 +9904,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Image with Sato, a mobile environment and visual style for mobile devices.",
-            "updated": "2026-08-17T15:08:38+0000"
+            "updated": "2026-11-24T01:11:38+0000"
         },
         {
             "bbclassextend": "",
@@ -10234,22 +10234,22 @@
             "bugtracker": "https://bugs.g10code.com/gnupg/index",
             "configopts": "--disable-asm --disable-static  --with-capabilities",
             "description": "A cryptography library developed as a separated module of GnuPG. It can also be used independently of GnuPG, but depends on its error-reporting library Libgpg-error.",
-            "filename": "libgcrypt_1.12.1.bb",
+            "filename": "libgcrypt_1.12.4.bb",
             "filepath": "recipes-support/libgcrypt",
             "homepage": "http://directory.fsf.org/project/libgcrypt/",
             "id": 2477608,
-            "inherits": "autotools binconfig-disabled gcc gcc-native pkgconfig ptest siteinfo texinfo",
+            "inherits": "autotools binconfig-disabled gcc gcc-native pkgconfig ptest siteinfo texinfo upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "GPL-2.0-or-later & LGPL-2.1-or-later & BSD-3-Clause",
             "pe": "",
             "pn": "libgcrypt",
             "pr": "r0",
             "provides": "libgcrypt ",
-            "pv": "1.12.1",
+            "pv": "1.12.4",
             "section": "libs",
             "srcrev": "",
             "summary": "General purpose cryptographic library based on the code from GnuPG",
-            "updated": "2026-08-17T15:08:25+0000"
+            "updated": "2026-11-24T01:11:03+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -10257,7 +10257,7 @@
             "bugtracker": "",
             "configopts": "-Dgtk_doc=false   -Dman=false -Dnls=true",
             "description": " Provides a standard configuration setup for installing PKCS#11 modules in such a way that they're discoverable. Also solves problems with coordinating the use of PKCS#11 by different components or libraries living in the same process.",
-            "filename": "p11-kit_0.26.4.bb",
+            "filename": "p11-kit_0.26.5.bb",
             "filepath": "recipes-support/p11-kit",
             "homepage": "https://p11-glue.github.io/p11-glue/p11-kit.html",
             "id": 2477609,
@@ -10268,11 +10268,11 @@
             "pn": "p11-kit",
             "pr": "r0",
             "provides": "p11-kit ",
-            "pv": "0.26.4",
+            "pv": "0.26.5",
             "section": "base",
-            "srcrev": "a14788849d1ef44422d679534a13821eab5bb5f4",
+            "srcrev": "120050e353e8f43d7c40bbcc047f667f903f4de5",
             "summary": "Provides a way to load and enumerate PKCS#11 modules",
-            "updated": "2026-09-16T16:09:45+0000"
+            "updated": "2026-11-24T01:11:04+0000"
         },
         {
             "bbclassextend": "",
@@ -10790,7 +10790,7 @@
             "filepath": "recipes-support/sqlite",
             "homepage": "http://www.sqlite.org",
             "id": 2477632,
-            "inherits": "gcc gcc-native pkgconfig siteinfo",
+            "inherits": "gcc gcc-native pkgconfig siteinfo upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "blessing",
             "pe": "3",
@@ -10801,7 +10801,7 @@
             "section": "libs",
             "srcrev": "",
             "summary": "Embeddable SQL database engine",
-            "updated": "2026-08-17T15:08:27+0000"
+            "updated": "2026-11-24T01:11:39+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -10847,7 +10847,7 @@
             "section": "console/utils",
             "srcrev": "6addd6c101117706bc9b3609d3a418e26e92618f",
             "summary": "Vi IMproved - enhanced vi editor  (with tiny features)",
-            "updated": "2026-09-16T16:09:50+0000"
+            "updated": "2026-11-24T01:11:39+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -10870,7 +10870,7 @@
             "section": "console/utils",
             "srcrev": "6addd6c101117706bc9b3609d3a418e26e92618f",
             "summary": "Vi IMproved - enhanced vi editor",
-            "updated": "2026-09-16T16:09:51+0000"
+            "updated": "2026-11-24T01:11:40+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -10878,7 +10878,7 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "This package includes PEM files of CA certificates to allow SSL-based applications to check for the authenticity of SSL connections. This derived from Debian's CA Certificates.",
-            "filename": "ca-certificates_20260601.bb",
+            "filename": "ca-certificates_20260816.bb",
             "filepath": "recipes-support/ca-certificates",
             "homepage": "http://packages.debian.org/sid/ca-certificates",
             "id": 2477636,
@@ -10889,17 +10889,17 @@
             "pn": "ca-certificates",
             "pr": "r0",
             "provides": "ca-certificates ",
-            "pv": "20260601",
+            "pv": "20260816",
             "section": "misc",
             "srcrev": "",
             "summary": "Common CA certificates",
-            "updated": "2026-08-17T15:08:22+0000"
+            "updated": "2026-11-24T01:11:01+0000"
         },
         {
             "bbclassextend": "native nativesdk",
             "blacklisted": "",
             "bugtracker": "https://github.com/curl/curl/issues",
-            "configopts": "     --disable-libcurl-option     --without-libpsl     --enable-optimize     --with-ca-bundle=/etc/ssl/certs/ca-certificates.crt          WATT_ROOT=/tmp/tmp8akwevlp/tmp/work/core2-32-oe-linux/curl/8.19.0/recipe-sysroot/usr  --disable-static  --disable-ares --enable-aws --enable-basic-auth --enable-bearer-auth --without-brotli --disable-manual --disable-debug --disable-dict --enable-digest-auth --without-gnutls --disable-gopher --disable-imap --enable-ipfs --enable-ipv6 --disable-kerberos-auth --without-gssapi --disable-ldap --disable-ldaps --without-libgsasl --with-libidn2 --without-libssh2 --without-mbedtls --disable-mqtt --enable-negotiate-auth --without-nghttp2 --with-openssl --disable-pop3 --enable-proxy --without-librtmp --disable-rtsp --without-schannel --disable-smb --disable-smtp --disable-telnet --disable-tftp --enable-threaded-resolver --enable-verbose --disable-websockets --with-zlib --without-zstd",
+            "configopts": "     --disable-libcurl-option     --without-libpsl     --enable-optimize     --with-ca-bundle=/etc/ssl/certs/ca-certificates.crt          WATT_ROOT=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/curl/8.19.0/recipe-sysroot/usr  --disable-static  --disable-ares --enable-aws --enable-basic-auth --enable-bearer-auth --without-brotli --disable-manual --disable-debug --disable-dict --enable-digest-auth --without-gnutls --disable-gopher --disable-imap --enable-ipfs --enable-ipv6 --disable-kerberos-auth --without-gssapi --disable-ldap --disable-ldaps --without-libgsasl --with-libidn2 --without-libssh2 --without-mbedtls --disable-mqtt --enable-negotiate-auth --without-nghttp2 --with-openssl --disable-pop3 --enable-proxy --without-librtmp --disable-rtsp --without-schannel --disable-smb --disable-smtp --disable-telnet --disable-tftp --enable-threaded-resolver --enable-verbose --disable-websockets --with-zlib --without-zstd",
             "description": "It uses URL syntax to transfer data to and from servers. curl is a widely used because of its ability to be flexible and complete complex tasks. For example, you can use curl for things like user authentication, HTTP post, SSL connections, proxy support, FTP uploads, and more!",
             "filename": "curl_8.19.0.bb",
             "filepath": "recipes-support/curl",
@@ -10916,7 +10916,7 @@
             "section": "console/network",
             "srcrev": "",
             "summary": "Command line tool and library for client-side URL transfers",
-            "updated": "2026-09-16T16:09:43+0000"
+            "updated": "2026-11-24T01:11:02+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -11175,7 +11175,7 @@
             "bbclassextend": "native nativesdk",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "--disable-ldap \t\t--disable-ccid-driver \t\t--with-zlib=/tmp/tmp3bwlmz7u/tmp/work/core2-32-oe-linux/gnupg/2.5.17/recipe-sysroot/usr/lib/.. \t\t--with-bzip2=/tmp/tmp3bwlmz7u/tmp/work/core2-32-oe-linux/gnupg/2.5.17/recipe-sysroot/usr/lib/.. \t\t--with-readline=/tmp/tmp3bwlmz7u/tmp/work/core2-32-oe-linux/gnupg/2.5.17/recipe-sysroot/usr/lib/.. \t\t--with-mailprog=/usr/sbin/sendmail \t\t--disable-tests \t\t--disable-doc                 --disable-static  --enable-gnutls  --disable-sqlite --enable-nls",
+            "configopts": "--disable-ldap \t\t--disable-ccid-driver \t\t--with-zlib=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/gnupg/2.5.17/recipe-sysroot/usr/lib/.. \t\t--with-bzip2=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/gnupg/2.5.17/recipe-sysroot/usr/lib/.. \t\t--with-readline=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/gnupg/2.5.17/recipe-sysroot/usr/lib/.. \t\t--with-mailprog=/usr/sbin/sendmail \t\t--disable-tests \t\t--disable-doc                 --disable-static  --enable-gnutls  --disable-sqlite --enable-nls",
             "description": "A complete and free implementation of the OpenPGP standard as defined by RFC4880 (also known as PGP). GnuPG allows you to encrypt and sign your data and communications; it features a versatile key management system, along with access modules for all kinds of public key directories.",
             "filename": "gnupg_2.5.17.bb",
             "filepath": "recipes-support/gnupg",
@@ -11192,7 +11192,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "GNU Privacy Guard - encryption and signing tools (2.x)",
-            "updated": "2026-08-17T15:08:23+0000"
+            "updated": "2026-11-24T01:11:02+0000"
         },
         {
             "bbclassextend": "",
@@ -11422,7 +11422,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Assistive Technology Service Provider Interface (dbus core)",
-            "updated": "2026-08-17T15:08:44+0000"
+            "updated": "2026-11-24T01:11:00+0000"
         },
         {
             "bbclassextend": "",
@@ -11675,7 +11675,7 @@
             "section": "libs",
             "srcrev": "",
             "summary": "Library for parsing command line options",
-            "updated": "2026-08-17T15:08:46+0000"
+            "updated": "2026-11-24T01:11:05+0000"
         },
         {
             "bbclassextend": "",
@@ -11721,7 +11721,7 @@
             "section": "libs",
             "srcrev": "",
             "summary": "Free peer-reviewed portable C++ source libraries",
-            "updated": "2026-06-02T07:06:23+0000"
+            "updated": "2026-11-24T01:11:01+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -11928,7 +11928,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "GNU Transport Layer Security Library",
-            "updated": "2026-09-16T16:09:44+0000"
+            "updated": "2026-11-24T01:11:03+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -12141,9 +12141,9 @@
             "bbclassextend": "native nativesdk",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "--with-apr=/tmp/tmp3bwlmz7u/tmp/work/core2-32-oe-linux/apr-util/1.6.3/recipe-sysroot/usr/bin/crossscripts/apr-1-config \t\t--without-odbc \t\t--without-pgsql \t\t--without-sqlite2 \t\t--with-expat=/tmp/tmp3bwlmz7u/tmp/work/core2-32-oe-linux/apr-util/1.6.3/recipe-sysroot/usr --disable-static  --with-openssl=/tmp/tmp3bwlmz7u/tmp/work/core2-32-oe-linux/apr-util/1.6.3/recipe-sysroot/usr --with-crypto --with-dbm=gdbm --with-gdbm=/tmp/tmp3bwlmz7u/tmp/work/core2-32-oe-linux/apr-util/1.6.3/recipe-sysroot/usr --without-ldap --without-sqlite3",
+            "configopts": "--with-apr=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/apr-util/1.6.5/recipe-sysroot/usr/bin/crossscripts/apr-1-config \t\t--without-odbc \t\t--without-pgsql \t\t--without-sqlite2 \t\t--with-expat=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/apr-util/1.6.5/recipe-sysroot/usr --disable-static  --with-openssl=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/apr-util/1.6.5/recipe-sysroot/usr --with-crypto --with-dbm=gdbm --with-gdbm=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/apr-util/1.6.5/recipe-sysroot/usr --without-ldap --without-sqlite3",
             "description": "",
-            "filename": "apr-util_1.6.3.bb",
+            "filename": "apr-util_1.6.5.bb",
             "filepath": "recipes-support/apr",
             "homepage": "http://apr.apache.org/",
             "id": 2477691,
@@ -12154,11 +12154,11 @@
             "pn": "apr-util",
             "pr": "r0",
             "provides": "apr-util ",
-            "pv": "1.6.3",
+            "pv": "1.6.5",
             "section": "libs",
             "srcrev": "",
             "summary": "Apache Portable Runtime (APR) companion library",
-            "updated": "2026-08-17T15:08:21+0000"
+            "updated": "2026-11-24T01:11:59+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -12354,18 +12354,18 @@
             "filepath": "recipes-support/libpcre",
             "homepage": "http://www.pcre.org",
             "id": 2477700,
-            "inherits": "autotools binconfig-disabled gcc gcc-native github-releases ptest siteinfo",
+            "inherits": "autotools binconfig-disabled gcc gcc-native ptest siteinfo",
             "layerbranch": 1075067,
             "license": "BSD-3-Clause & BSD-2-Clause & MIT",
             "pe": "",
             "pn": "libpcre2",
             "pr": "r0",
             "provides": "libpcre2  pcre2",
-            "pv": "10.47",
+            "pv": "10.47+git",
             "section": "devel",
-            "srcrev": "",
+            "srcrev": "c084f99ae0af664e86819fd1839a13c56dc0918c",
             "summary": "Perl Compatible Regular Expressions version 2",
-            "updated": "2026-08-17T15:08:50+0000"
+            "updated": "2026-11-24T01:11:04+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -12756,7 +12756,7 @@
             "section": "base",
             "srcrev": "1b18bfafc6a2f7b9fa2c6be77a95afed8b7be448",
             "summary": "Asynchronous I/O library",
-            "updated": "2026-06-02T07:06:36+0000"
+            "updated": "2026-11-24T01:11:49+0000"
         },
         {
             "bbclassextend": "",
@@ -12917,7 +12917,7 @@
             "section": "console/utils",
             "srcrev": "",
             "summary": "GNU awk text processing utility",
-            "updated": "2026-08-17T15:08:07+0000"
+            "updated": "2026-11-24T01:11:48+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -12986,7 +12986,7 @@
             "section": "console/network",
             "srcrev": "",
             "summary": "Console URL download utility supporting HTTP, FTP, etc",
-            "updated": "2026-09-16T16:09:39+0000"
+            "updated": "2026-11-24T01:11:51+0000"
         },
         {
             "bbclassextend": "",
@@ -13101,7 +13101,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "GNU Troff software",
-            "updated": "2026-08-17T15:08:08+0000"
+            "updated": "2026-11-24T01:11:49+0000"
         },
         {
             "bbclassextend": "",
@@ -13124,7 +13124,7 @@
             "section": "base",
             "srcrev": "4dafddf4c3f4646caa517f039a2307e92657ec93",
             "summary": "System and process monitoring utilities",
-            "updated": "2026-08-17T15:08:54+0000"
+            "updated": "2026-11-24T01:11:51+0000"
         },
         {
             "bbclassextend": " native nativesdk",
@@ -13258,11 +13258,11 @@
             "pn": "tzcode-native",
             "pr": "r0",
             "provides": "tzcode-native ",
-            "pv": "2026c",
+            "pv": "2026e",
             "section": "base",
             "srcrev": "",
             "summary": "tzcode, timezone zoneinfo utils -- zic, zdump, tzselect",
-            "updated": "2026-08-17T15:08:55+0000"
+            "updated": "2026-11-24T01:11:40+0000"
         },
         {
             "bbclassextend": "",
@@ -13281,11 +13281,11 @@
             "pn": "tzdata",
             "pr": "r0",
             "provides": "tzdata ",
-            "pv": "2026c",
+            "pv": "2026e",
             "section": "base",
             "srcrev": "",
             "summary": "Timezone data",
-            "updated": "2026-08-17T15:08:55+0000"
+            "updated": "2026-11-24T01:11:40+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -13446,7 +13446,7 @@
             "section": "devel",
             "srcrev": "1e377699be108ec82bb798ec9c223d45d84a733c",
             "summary": "Library for solving packages and reading repositories",
-            "updated": "2026-08-17T15:08:09+0000"
+            "updated": "2026-11-24T01:11:50+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -13538,7 +13538,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "A console-only image with more full-featured Linux system functionality installed.",
-            "updated": "2026-08-17T15:08:56+0000"
+            "updated": "2026-11-24T01:11:40+0000"
         },
         {
             "bbclassextend": "",
@@ -13561,7 +13561,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Small image capable of booting a device with custom install scripts, adding a second rootfs, used for testing.",
-            "updated": "2026-08-17T15:08:56+0000"
+            "updated": "2026-11-24T01:11:41+0000"
         },
         {
             "bbclassextend": "",
@@ -13584,7 +13584,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "A small image just capable of allowing a device to boot.",
-            "updated": "2026-08-17T15:08:56+0000"
+            "updated": "2026-11-24T01:11:41+0000"
         },
         {
             "bbclassextend": "",
@@ -13607,7 +13607,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "A test controller image to be deployed on a target useful for testing other images using the OEQA runtime tests",
-            "updated": "2026-08-17T15:08:56+0000"
+            "updated": "2026-11-24T01:11:41+0000"
         },
         {
             "bbclassextend": "nativesdk",
@@ -14512,22 +14512,22 @@
             "bugtracker": "",
             "configopts": " --disable-static  --enable-sandbox=no --enable-nls",
             "description": "XZ Utils is free general-purpose data compression software with a high compression ratio. XZ Utils were written for POSIX-like systems, but also work on some not-so-POSIX systems. XZ Utils are the successor to LZMA Utils.",
-            "filename": "xz_5.8.3.bb",
+            "filename": "xz_5.8.4.bb",
             "filepath": "recipes-extended/xz",
             "homepage": "https://tukaani.org/xz/",
             "id": 2477794,
-            "inherits": "autotools gcc gcc-native gettext ptest siteinfo update-alternatives",
+            "inherits": "autotools gcc gcc-native gettext ptest siteinfo update-alternatives upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "GPL-2.0-or-later & GPL-3.0-with-autoconf-exception & LGPL-2.1-or-later & 0BSD",
             "pe": "",
             "pn": "xz",
             "pr": "r0",
             "provides": "xz ",
-            "pv": "5.8.3",
+            "pv": "5.8.4",
             "section": "base",
             "srcrev": "",
             "summary": "Utilities for managing LZMA compressed files",
-            "updated": "2026-08-17T15:08:02+0000"
+            "updated": "2026-11-24T01:11:51+0000"
         },
         {
             "bbclassextend": "",
@@ -14665,7 +14665,7 @@
             "section": "devel",
             "srcrev": "",
             "summary": "Support for reading various archive formats",
-            "updated": "2026-08-17T15:08:09+0000"
+            "updated": "2026-11-24T01:11:50+0000"
         },
         {
             "bbclassextend": "nativesdk",
@@ -14811,7 +14811,7 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "",
-            "filename": "wireless-regdb_2026.05.30.bb",
+            "filename": "wireless-regdb_2026.09.03.bb",
             "filepath": "recipes-kernel/wireless-regdb",
             "homepage": "https://wireless.wiki.kernel.org/en/developers/regulatory/crda",
             "id": 2477807,
@@ -14822,11 +14822,11 @@
             "pn": "wireless-regdb",
             "pr": "r0",
             "provides": "wireless-regdb ",
-            "pv": "2026.05.30",
+            "pv": "2026.09.03",
             "section": "net",
             "srcrev": "",
             "summary": "Wireless Central Regulatory Domain Database",
-            "updated": "2026-08-17T15:08:17+0000"
+            "updated": "2026-11-24T01:11:57+0000"
         },
         {
             "bbclassextend": "",
@@ -15018,22 +15018,22 @@
             "bugtracker": "https://bugs.lttng.org/projects/lttng-ust",
             "configopts": "--disable-numa --disable-static   --disable-examples  --disable-man-pages  --disable-python-agent",
             "description": "The LTTng UST 2.x package contains the userspace tracer library to trace userspace codes.",
-            "filename": "lttng-ust_2.14.0.bb",
+            "filename": "lttng-ust_2.14.3.bb",
             "filepath": "recipes-kernel/lttng",
             "homepage": "http://lttng.org/ust",
             "id": 2477816,
-            "inherits": "autotools gcc gcc-native lib_package manpages pkgconfig python3-dir python3native siteinfo",
+            "inherits": "autotools gcc gcc-native lib_package manpages pkgconfig python3-dir python3native siteinfo upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "LGPL-2.1-or-later & MIT & GPL-2.0-only",
             "pe": "2",
             "pn": "lttng-ust",
             "pr": "r0",
             "provides": "lttng-ust ",
-            "pv": "2.14.0",
+            "pv": "2.14.3",
             "section": "base",
             "srcrev": "",
             "summary": "Linux Trace Toolkit Userspace Tracer 2.x",
-            "updated": "2026-06-02T07:06:03+0000"
+            "updated": "2026-11-24T01:11:57+0000"
         },
         {
             "bbclassextend": "nativesdk",
@@ -15045,7 +15045,7 @@
             "filepath": "recipes-kernel/lttng",
             "homepage": "http://babeltrace.org/",
             "id": 2477817,
-            "inherits": "autotools gcc gcc-native pkgconfig ptest python3-dir python3native python3targetconfig setuptools3-base siteinfo",
+            "inherits": "autotools gcc gcc-native pkgconfig ptest python3-dir python3native python3targetconfig setuptools3-base siteinfo upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "MIT & GPL-2.0-only & LGPL-2.1-only & BSD-2-Clause & BSD-4-Clause & GPL-3.0-or-later & CC-BY-SA-4.0 & PSF-2.0",
             "pe": "",
@@ -15056,7 +15056,7 @@
             "section": "base",
             "srcrev": "d0e946a71faf5f0c2d7f1fb5b92a369983e9cf10",
             "summary": "Babeltrace2 - Trace Format Babel Tower",
-            "updated": "2026-08-17T15:08:03+0000"
+            "updated": "2026-11-24T01:11:55+0000"
         },
         {
             "bbclassextend": "devupstream:target",
@@ -15064,22 +15064,22 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "The lttng-modules 2.0 package contains the kernel tracer modules",
-            "filename": "lttng-modules_2.14.4.bb",
+            "filename": "lttng-modules_2.14.7.bb",
             "filepath": "recipes-kernel/lttng",
             "homepage": "https://lttng.org/",
             "id": 2477818,
-            "inherits": "gcc gcc-native kernel-arch kernel-module-split module module-base pkgconfig",
+            "inherits": "gcc gcc-native kernel-arch kernel-module-split module module-base pkgconfig upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "LGPL-2.1-only & GPL-2.0-only & MIT",
             "pe": "",
             "pn": "lttng-modules",
             "pr": "r0",
             "provides": "lttng-modules ",
-            "pv": "2.14.4",
+            "pv": "2.14.7",
             "section": "devel",
             "srcrev": "",
             "summary": "Linux Trace Toolkit KERNEL MODULE",
-            "updated": "2026-06-02T07:06:03+0000"
+            "updated": "2026-11-24T01:11:56+0000"
         },
         {
             "bbclassextend": "",
@@ -15087,22 +15087,22 @@
             "bugtracker": "",
             "configopts": " --disable-libtool-linkdep-fixup --disable-static  --with-kmod --with-lttng-ust  --disable-man-pages",
             "description": "The Linux trace toolkit is a suite of tools designed to extract program execution details from the Linux operating system and interpret them.",
-            "filename": "lttng-tools_2.14.1.bb",
+            "filename": "lttng-tools_2.14.3.bb",
             "filepath": "recipes-kernel/lttng",
             "homepage": "https://github.com/lttng/lttng-tools",
             "id": 2477819,
-            "inherits": "autotools gcc gcc-native manpages pkgconfig ptest python3-dir siteinfo systemd useradd useradd_base",
+            "inherits": "autotools gcc gcc-native manpages pkgconfig ptest python3-dir siteinfo systemd upstream-stable-release-point useradd useradd_base",
             "layerbranch": 1075067,
             "license": "GPL-2.0-only & LGPL-2.1-only",
             "pe": "",
             "pn": "lttng-tools",
             "pr": "r0",
             "provides": "lttng-tools ",
-            "pv": "2.14.1",
+            "pv": "2.14.3",
             "section": "devel",
             "srcrev": "",
             "summary": "Linux Trace Toolkit Control",
-            "updated": "2026-08-17T15:08:03+0000"
+            "updated": "2026-11-24T01:11:56+0000"
         },
         {
             "bbclassextend": "devupstream:target",
@@ -15114,7 +15114,7 @@
             "filepath": "recipes-kernel/lttng",
             "homepage": "https://lttng.org/",
             "id": 2477820,
-            "inherits": "gcc gcc-native kernel-arch kernel-module-split module module-base pkgconfig",
+            "inherits": "gcc gcc-native kernel-arch kernel-module-split module module-base pkgconfig upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "LGPL-2.1-only & GPL-2.0-only & MIT",
             "pe": "",
@@ -15125,7 +15125,7 @@
             "section": "devel",
             "srcrev": "fbba0d790598b76ae39d1c1944ea0c0d04ecb5ee",
             "summary": "Linux Trace Toolkit KERNEL MODULE",
-            "updated": "2026-06-02T07:06:04+0000"
+            "updated": "2026-11-24T01:11:56+0000"
         },
         {
             "bbclassextend": "",
@@ -15144,11 +15144,11 @@
             "pn": "linux-yocto-rt",
             "pr": "r0",
             "provides": "linux-yocto-rt  virtual/kernel",
-            "pv": "6.18.39+git",
+            "pv": "6.18.59+git",
             "section": "kernel",
             "srcrev": "",
             "summary": "Linux kernel",
-            "updated": "2026-08-17T15:08:16+0000"
+            "updated": "2026-11-24T01:11:54+0000"
         },
         {
             "bbclassextend": "devupstream:target",
@@ -15167,15 +15167,15 @@
             "pn": "linux-yocto",
             "pr": "r0",
             "provides": "linux-yocto  virtual/kernel",
-            "pv": "6.18.39+git",
+            "pv": "6.18.59+git",
             "section": "kernel",
             "srcrev": "",
             "summary": "Linux kernel",
-            "updated": "2026-08-17T15:08:17+0000"
+            "updated": "2026-11-24T01:11:55+0000"
         },
         {
             "bbclassextend": "",
-            "blacklisted": "Not supported by Wind River Linux",
+            "blacklisted": "",
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "",
@@ -15190,11 +15190,11 @@
             "pn": "linux-yocto-tiny",
             "pr": "r0",
             "provides": "linux-yocto-tiny  virtual/kernel",
-            "pv": "6.18.39+git",
+            "pv": "6.18.59+git",
             "section": "kernel",
             "srcrev": "",
             "summary": "Linux kernel",
-            "updated": "2026-08-17T15:08:16+0000"
+            "updated": "2026-11-24T01:11:55+0000"
         },
         {
             "bbclassextend": "",
@@ -15332,7 +15332,7 @@
             "section": "kernel",
             "srcrev": "",
             "summary": "The Linux kernel as a FIT image (optionally with initramfs)",
-            "updated": "2026-08-25T14:08:08+0000"
+            "updated": "2026-11-24T01:11:43+0000"
         },
         {
             "bbclassextend": "",
@@ -15562,7 +15562,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "A small image just capable of allowing a device to boot.",
-            "updated": "2026-08-17T15:08:06+0000"
+            "updated": "2026-11-24T01:11:43+0000"
         },
         {
             "bbclassextend": "",
@@ -15585,7 +15585,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "A small image just capable of allowing a device to boot.",
-            "updated": "2026-08-17T15:08:06+0000"
+            "updated": "2026-11-24T01:11:43+0000"
         },
         {
             "bbclassextend": "",
@@ -15677,7 +15677,7 @@
             "section": "base",
             "srcrev": "a0a27e528f643dfeb785350a1213bfff09681950",
             "summary": "OpenGL driver testing framework",
-            "updated": "2026-08-17T15:08:06+0000"
+            "updated": "2026-11-24T01:11:53+0000"
         },
         {
             "bbclassextend": "",
@@ -15815,7 +15815,7 @@
             "section": "x11",
             "srcrev": "",
             "summary": "A free implementation of the OpenGL API",
-            "updated": "2026-08-17T15:08:07+0000"
+            "updated": "2026-11-24T01:11:53+0000"
         },
         {
             "bbclassextend": "",
@@ -16597,7 +16597,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "A thin layer of graphic data types",
-            "updated": "2026-06-02T07:06:23+0000"
+            "updated": "2026-11-24T01:11:52+0000"
         },
         {
             "bbclassextend": "",
@@ -17057,7 +17057,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "A very basic X11 image with a terminal",
-            "updated": "2026-08-17T15:08:15+0000"
+            "updated": "2026-11-24T01:11:43+0000"
         },
         {
             "bbclassextend": "",
@@ -17080,7 +17080,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "A very basic Wayland image with a terminal",
-            "updated": "2026-08-17T15:08:16+0000"
+            "updated": "2026-11-24T01:11:43+0000"
         },
         {
             "bbclassextend": "",
@@ -17103,7 +17103,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "A very basic Wayland image with a terminal",
-            "updated": "2026-08-17T15:08:16+0000"
+            "updated": "2026-11-24T01:11:44+0000"
         },
         {
             "bbclassextend": "native",
@@ -17218,7 +17218,7 @@
             "section": "x11/base",
             "srcrev": "",
             "summary": "The X.Org X server",
-            "updated": "2026-09-16T16:09:39+0000"
+            "updated": "2026-11-24T01:11:44+0000"
         },
         {
             "bbclassextend": "",
@@ -17931,7 +17931,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Weston, a Wayland compositor",
-            "updated": "2026-08-17T15:08:22+0000"
+            "updated": "2026-11-24T01:11:53+0000"
         },
         {
             "bbclassextend": "",
@@ -18621,7 +18621,7 @@
             "section": "x11/libs",
             "srcrev": "",
             "summary": "XFont: X Font rasterisation library",
-            "updated": "2026-08-17T15:08:31+0000"
+            "updated": "2026-11-24T01:11:54+0000"
         },
         {
             "bbclassextend": "",
@@ -19081,7 +19081,7 @@
             "section": "x11/libs",
             "srcrev": "",
             "summary": "XFont2: X Font rasterisation library",
-            "updated": "2026-09-16T16:09:39+0000"
+            "updated": "2026-11-24T01:11:54+0000"
         },
         {
             "bbclassextend": "",
@@ -19570,7 +19570,7 @@
             "bbclassextend": "nativesdk",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "--enable-kernel=5.15                 --disable-profile                 --disable-debug --without-gd                 --enable-clocale=gnu                 --with-headers=/tmp/tmp8akwevlp/tmp/work/core2-32-oe-linux/glibc-testsuite/2.43+git/recipe-sysroot/usr/include                 --without-selinux                 --enable-bind-now                 --enable-stack-protector=strong                 --disable-crypt                 --with-default-link                 --disable-werror                 --enable-fortify-source                                    --disable-static  --enable-memory-tagging --enable-nscd",
+            "configopts": "--enable-kernel=5.15                 --disable-profile                 --disable-debug --without-gd                 --enable-clocale=gnu                 --with-headers=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/glibc-testsuite/2.43+git/recipe-sysroot/usr/include                 --without-selinux                 --enable-bind-now                 --enable-stack-protector=strong                 --disable-crypt                 --with-default-link                 --disable-werror                 --enable-fortify-source                                    --disable-static  --enable-memory-tagging --enable-nscd",
             "description": "The GNU C Library is used as the system C library in most systems with the Linux kernel.",
             "filename": "glibc-testsuite_2.43.bb",
             "filepath": "recipes-core/glibc",
@@ -19587,13 +19587,13 @@
             "section": "libs",
             "srcrev": "",
             "summary": "GLIBC (GNU C Library)",
-            "updated": "2026-09-16T16:09:48+0000"
+            "updated": "2026-11-24T01:11:49+0000"
         },
         {
             "bbclassextend": "nativesdk",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "--enable-kernel=5.15                 --disable-profile                 --disable-debug --without-gd                 --enable-clocale=gnu                 --with-headers=/tmp/tmp8akwevlp/tmp/work/core2-32-oe-linux/glibc/2.43+git/recipe-sysroot/usr/include                 --without-selinux                 --enable-bind-now                 --enable-stack-protector=strong                 --disable-crypt                 --with-default-link                 --disable-werror                 --enable-fortify-source                                    --disable-static  --enable-memory-tagging --enable-nscd",
+            "configopts": "--enable-kernel=5.15                 --disable-profile                 --disable-debug --without-gd                 --enable-clocale=gnu                 --with-headers=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/glibc/2.43+git/recipe-sysroot/usr/include                 --without-selinux                 --enable-bind-now                 --enable-stack-protector=strong                 --disable-crypt                 --with-default-link                 --disable-werror                 --enable-fortify-source                                    --disable-static  --enable-memory-tagging --enable-nscd",
             "description": "The GNU C Library is used as the system C library in most systems with the Linux kernel.",
             "filename": "glibc_2.43.bb",
             "filepath": "recipes-core/glibc",
@@ -19610,13 +19610,13 @@
             "section": "libs",
             "srcrev": "",
             "summary": "GLIBC (GNU C Library)",
-            "updated": "2026-09-16T16:09:28+0000"
+            "updated": "2026-11-24T01:11:36+0000"
         },
         {
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "--with-glibc=/tmp/tmp8akwevlp/tmp/work/x86_64-linux/cross-localedef-native/2.43+git/sources/cross-localedef-2.43+git --disable-static ",
+            "configopts": "--with-glibc=/tmp/tmp2vz0exq7/tmp/work/x86_64-linux/cross-localedef-native/2.43+git/sources/cross-localedef-2.43+git --disable-static ",
             "description": "",
             "filename": "cross-localedef-native_2.43.bb",
             "filepath": "recipes-core/glibc",
@@ -19633,7 +19633,7 @@
             "section": "libs",
             "srcrev": "",
             "summary": "Cross locale generation tool for glibc",
-            "updated": "2026-09-16T16:09:49+0000"
+            "updated": "2026-11-24T01:11:49+0000"
         },
         {
             "bbclassextend": "",
@@ -19687,22 +19687,22 @@
             "bugtracker": "http://bugzilla.gnome.org",
             "configopts": "-Ddocumentation=false -Ddtrace=disabled -Dsystemtap=disabled -Dsysprof=disabled   -Dintrospection=enabled -Dlibelf=disabled -Dlibmount=enabled  -Dman-pages=disabled -Dselinux=disabled -Dtests=true -Dinstalled_tests=true --cross-file=/home/oelayer/layerindex/git___lxgit_wrs_com_oe-core/meta/recipes-core/glib-2.0/files/meson.cross.d/common-linux --cross-file=/home/oelayer/layerindex/git___lxgit_wrs_com_oe-core/meta/recipes-core/glib-2.0/files/meson.cross.d/common-glibc --cross-file=/home/oelayer/layerindex/git___lxgit_wrs_com_oe-core/meta/recipes-core/glib-2.0/files/meson.cross.d/common",
             "description": "GLib is a general-purpose utility library, which provides many useful data types, macros, type conversions, string utilities, file utilities, a main loop abstraction, and so on.",
-            "filename": "glib-2.0_2.88.2.bb",
+            "filename": "glib-2.0_2.88.4.bb",
             "filepath": "recipes-core/glib-2.0",
             "homepage": "https://developer.gnome.org/glib/",
             "id": 2478019,
-            "inherits": "bash-completion gcc gcc-native gettext gi-docgen gio-module-cache gnomebase gobject-introspection-data manpages meson meson-routines pkgconfig ptest ptest-gnome python3-dir python3native qemu siteinfo upstream-version-is-even",
+            "inherits": "bash-completion gcc gcc-native gettext gi-docgen gio-module-cache gnomebase gobject-introspection-data manpages meson meson-routines pkgconfig ptest ptest-gnome python3-dir python3native qemu siteinfo upstream-stable-release-point upstream-version-is-even",
             "layerbranch": 1075067,
             "license": "LGPL-2.1-or-later & BSD-3-Clause & GCR-docs",
             "pe": "1",
             "pn": "glib-2.0",
             "pr": "r0",
             "provides": "glib-2.0 ",
-            "pv": "2.88.2",
+            "pv": "2.88.4",
             "section": "libs",
             "srcrev": "",
             "summary": "A general-purpose utility library",
-            "updated": "2026-08-17T15:08:34+0000"
+            "updated": "2026-11-24T01:11:22+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -19710,22 +19710,22 @@
             "bugtracker": "http://bugzilla.gnome.org",
             "configopts": "-Ddocumentation=false -Ddtrace=disabled -Dsystemtap=disabled -Dsysprof=disabled   -Dintrospection=disabled -Dlibelf=disabled -Dlibmount=disabled  -Dman-pages=disabled -Dselinux=disabled -Dtests=false -Dinstalled_tests=false --cross-file=/home/oelayer/layerindex/git___lxgit_wrs_com_oe-core/meta/recipes-core/glib-2.0/files/meson.cross.d/common-linux --cross-file=/home/oelayer/layerindex/git___lxgit_wrs_com_oe-core/meta/recipes-core/glib-2.0/files/meson.cross.d/common-glibc --cross-file=/home/oelayer/layerindex/git___lxgit_wrs_com_oe-core/meta/recipes-core/glib-2.0/files/meson.cross.d/common",
             "description": "GLib is a general-purpose utility library, which provides many useful data types, macros, type conversions, string utilities, file utilities, a main loop abstraction, and so on.",
-            "filename": "glib-2.0-initial_2.88.2.bb",
+            "filename": "glib-2.0-initial_2.88.4.bb",
             "filepath": "recipes-core/glib-2.0",
             "homepage": "https://developer.gnome.org/glib/",
             "id": 2478020,
-            "inherits": "bash-completion gcc gcc-native gettext gi-docgen gio-module-cache gnomebase gobject-introspection-data manpages meson meson-routines nopackages pkgconfig ptest ptest-gnome python3-dir python3native qemu siteinfo upstream-version-is-even",
+            "inherits": "bash-completion gcc gcc-native gettext gi-docgen gio-module-cache gnomebase gobject-introspection-data manpages meson meson-routines nopackages pkgconfig ptest ptest-gnome python3-dir python3native qemu siteinfo upstream-stable-release-point upstream-vers",
             "layerbranch": 1075067,
             "license": "LGPL-2.1-or-later & BSD-3-Clause & GCR-docs",
             "pe": "1",
             "pn": "glib-2.0-initial",
             "pr": "r0",
             "provides": "glib-2.0-initial ",
-            "pv": "2.88.2",
+            "pv": "2.88.4",
             "section": "libs",
             "srcrev": "",
             "summary": "A general-purpose utility library",
-            "updated": "2026-08-17T15:08:34+0000"
+            "updated": "2026-11-24T01:11:21+0000"
         },
         {
             "bbclassextend": "",
@@ -19760,7 +19760,7 @@
             "filepath": "recipes-core/systemd",
             "homepage": "http://www.freedesktop.org/wiki/Software/systemd",
             "id": 2478022,
-            "inherits": "gcc gcc-native meson meson-routines native nopackages pkgconfig python3-dir python3native qemu relocatable siteinfo",
+            "inherits": "gcc gcc-native meson meson-routines native nopackages pkgconfig python3-dir python3native qemu relocatable siteinfo upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "GPL-2.0-only & LGPL-2.1-or-later",
             "pe": "",
@@ -19771,7 +19771,7 @@
             "section": "base",
             "srcrev": "b3d8fc43e9cb531d958c17ef2cd93b374bc14e8a",
             "summary": "A System and service manager",
-            "updated": "2026-08-17T15:08:57+0000"
+            "updated": "2026-11-24T01:11:49+0000"
         },
         {
             "bbclassextend": "",
@@ -19806,7 +19806,7 @@
             "filepath": "recipes-core/systemd",
             "homepage": "http://www.freedesktop.org/wiki/Software/systemd",
             "id": 2478024,
-            "inherits": "gcc gcc-native native nopackages relocatable",
+            "inherits": "gcc gcc-native native nopackages relocatable upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "GPL-2.0-only & LGPL-2.1-or-later",
             "pe": "",
@@ -19817,7 +19817,7 @@
             "section": "base",
             "srcrev": "b3d8fc43e9cb531d958c17ef2cd93b374bc14e8a",
             "summary": "A System and service manager",
-            "updated": "2026-08-17T15:08:41+0000"
+            "updated": "2026-11-24T01:11:50+0000"
         },
         {
             "bbclassextend": "",
@@ -19829,7 +19829,7 @@
             "filepath": "recipes-core/systemd",
             "homepage": "http://www.freedesktop.org/wiki/Software/systemd",
             "id": 2478025,
-            "inherits": "deploy gcc gcc-native gettext meson meson-routines pkgconfig python3-dir python3native qemu siteinfo",
+            "inherits": "deploy gcc gcc-native gettext meson meson-routines pkgconfig python3-dir python3native qemu siteinfo upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "GPL-2.0-only & LGPL-2.1-or-later",
             "pe": "",
@@ -19840,7 +19840,7 @@
             "section": "base",
             "srcrev": "b3d8fc43e9cb531d958c17ef2cd93b374bc14e8a",
             "summary": "A System and service manager",
-            "updated": "2026-06-02T07:06:56+0000"
+            "updated": "2026-11-24T01:11:50+0000"
         },
         {
             "bbclassextend": "",
@@ -19875,7 +19875,7 @@
             "filepath": "recipes-core/systemd",
             "homepage": "http://www.freedesktop.org/wiki/Software/systemd",
             "id": 2478027,
-            "inherits": "bash-completion features_check gcc gcc-native gettext manpages meson meson-routines mime perlnative pkgconfig python3-dir python3native qemu siteinfo systemd update-alternatives update-rc.d useradd useradd_base",
+            "inherits": "bash-completion features_check gcc gcc-native gettext manpages meson meson-routines mime perlnative pkgconfig python3-dir python3native qemu siteinfo systemd update-alternatives update-rc.d upstream-stable-release-point useradd useradd_base",
             "layerbranch": 1075067,
             "license": "GPL-2.0-only & LGPL-2.1-or-later",
             "pe": "1",
@@ -19886,7 +19886,7 @@
             "section": "base/shell",
             "srcrev": "b3d8fc43e9cb531d958c17ef2cd93b374bc14e8a",
             "summary": "A System and service manager",
-            "updated": "2026-08-17T15:08:41+0000"
+            "updated": "2026-11-24T01:11:38+0000"
         },
         {
             "bbclassextend": "",
@@ -19940,22 +19940,22 @@
             "bugtracker": "http://bugzilla.gnome.org/buglist.cgi?product=libxml2",
             "configopts": "--without-debug --without-legacy --with-catalog --with-c14n --disable-static ",
             "description": "The XML Parser Library allows for manipulation of XML files.  Libxml2 exports Push and Pull type parser interfaces for both XML and HTML.  It can do DTD validation at parse time, on a parsed document instance or with an arbitrary DTD.  Libxml2 includes complete XPath, XPointer and Xinclude implementations.  It also has a SAX like interface, which is designed to be compatible with Expat.",
-            "filename": "libxml2_2.15.3.bb",
+            "filename": "libxml2_2.15.4.bb",
             "filepath": "recipes-core/libxml",
             "homepage": "https://gitlab.gnome.org/GNOME/libxml2",
             "id": 2478030,
-            "inherits": "autotools binconfig-disabled gcc gcc-native gnomebase pkgconfig ptest siteinfo",
+            "inherits": "autotools binconfig-disabled gcc gcc-native gnomebase pkgconfig ptest siteinfo upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "MIT",
             "pe": "",
             "pn": "libxml2",
             "pr": "r0",
             "provides": "libxml2 ",
-            "pv": "2.15.3",
+            "pv": "2.15.4",
             "section": "libs",
             "srcrev": "",
             "summary": "XML C Parser Library and Toolkit",
-            "updated": "2026-09-16T16:09:32+0000"
+            "updated": "2026-11-24T01:11:37+0000"
         },
         {
             "bbclassextend": "",
@@ -20116,7 +20116,7 @@
             "section": "console/network",
             "srcrev": "",
             "summary": "A lightweight SSH and SCP implementation",
-            "updated": "2026-08-17T15:08:54+0000"
+            "updated": "2026-11-24T01:11:36+0000"
         },
         {
             "bbclassextend": "",
@@ -20185,7 +20185,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Integrated Development Environment support",
-            "updated": "2026-06-02T07:06:58+0000"
+            "updated": "2026-11-24T01:11:51+0000"
         },
         {
             "bbclassextend": "",
@@ -20231,7 +20231,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Package of environment files for SDK",
-            "updated": "2026-06-02T07:06:59+0000"
+            "updated": "2026-11-24T01:11:51+0000"
         },
         {
             "bbclassextend": "",
@@ -20254,7 +20254,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Package of environment files for SDK",
-            "updated": "2026-06-02T07:06:59+0000"
+            "updated": "2026-11-24T01:11:52+0000"
         },
         {
             "bbclassextend": "",
@@ -21243,7 +21243,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Tiny image capable of booting a device.",
-            "updated": "2026-08-17T15:08:28+0000"
+            "updated": "2026-11-24T01:11:05+0000"
         },
         {
             "bbclassextend": "",
@@ -21266,7 +21266,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Basic initramfs to boot a fully-featured rootfs",
-            "updated": "2026-08-17T15:08:28+0000"
+            "updated": "2026-11-24T01:11:05+0000"
         },
         {
             "bbclassextend": "",
@@ -21289,7 +21289,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Small image capable of booting a device.",
-            "updated": "2026-08-17T15:08:28+0000"
+            "updated": "2026-11-24T01:11:06+0000"
         },
         {
             "bbclassextend": "",
@@ -21335,7 +21335,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "A small image just capable of allowing a device to boot.",
-            "updated": "2026-08-17T15:08:28+0000"
+            "updated": "2026-11-24T01:11:06+0000"
         },
         {
             "bbclassextend": "",
@@ -21358,7 +21358,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "A small image just capable of allowing a device to boot.",
-            "updated": "2026-08-17T15:08:29+0000"
+            "updated": "2026-11-24T01:11:06+0000"
         },
         {
             "bbclassextend": "",
@@ -21381,7 +21381,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "A console-only image that fully supports the target device hardware.",
-            "updated": "2026-08-17T15:08:29+0000"
+            "updated": "2026-11-24T01:11:06+0000"
         },
         {
             "bbclassextend": "",
@@ -21404,7 +21404,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "A small image just capable of allowing a device to boot.",
-            "updated": "2026-08-17T15:08:29+0000"
+            "updated": "2026-11-24T01:11:07+0000"
         },
         {
             "bbclassextend": "mcextend:apr mcextend:bzip2 mcextend:coreutils mcextend:curl mcextend:dbus mcextend:dosfstools mcext",
@@ -21427,7 +21427,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "A small image just capable of allowing a device to boot.",
-            "updated": "2026-08-17T15:08:05+0000"
+            "updated": "2026-11-24T01:11:37+0000"
         },
         {
             "bbclassextend": "",
@@ -21450,7 +21450,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "An image containing the build system itself",
-            "updated": "2026-09-16T16:09:32+0000"
+            "updated": "2026-11-24T01:11:37+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -21619,7 +21619,7 @@
             "bugtracker": "",
             "configopts": " ",
             "description": "Expat is an XML parser library written in C. It is a stream-oriented parser in which an application registers handlers for things the parser might find in the XML document (like start tags)",
-            "filename": "expat_2.7.5.bb",
+            "filename": "expat_2.8.3.bb",
             "filepath": "recipes-core/expat",
             "homepage": "https://github.com/libexpat/libexpat",
             "id": 2478103,
@@ -21630,11 +21630,11 @@
             "pn": "expat",
             "pr": "r0",
             "provides": "expat ",
-            "pv": "2.7.5",
+            "pv": "2.8.3",
             "section": "libs",
             "srcrev": "",
             "summary": "A stream-oriented XML parser library",
-            "updated": "2026-09-16T16:09:27+0000"
+            "updated": "2026-11-24T01:11:53+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -21642,22 +21642,22 @@
             "bugtracker": "",
             "configopts": "-Ddocs=false ",
             "description": "Util-linux includes a suite of basic system administration utilities commonly found on most Linux systems.  Some of the more important utilities include disk partitioning, kernel message management, filesystem creation, and system login.",
-            "filename": "util-linux_2.41.5.bb",
+            "filename": "util-linux_2.41.6.bb",
             "filepath": "recipes-core/util-linux",
             "homepage": "https://en.wikipedia.org/wiki/Util-linux",
             "id": 2478104,
-            "inherits": "autotools bash-completion gcc gcc-native gettext gtk-doc manpages pkgconfig ptest python3-dir python3native qemu siteinfo systemd update-alternatives",
+            "inherits": "autotools bash-completion gcc gcc-native gettext gtk-doc manpages pkgconfig ptest python3-dir python3native qemu siteinfo systemd update-alternatives upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "GPL-1.0-or-later & GPL-2.0-only & GPL-2.0-or-later & LGPL-2.1-or-later & BSD-2-Clause & BSD-3-Clause & BSD-4-Clause-UC & MIT & EUPL-1.2",
             "pe": "",
             "pn": "util-linux",
             "pr": "r0",
             "provides": "util-linux ",
-            "pv": "2.41.5",
+            "pv": "2.41.6",
             "section": "base",
             "srcrev": "",
             "summary": "A suite of basic system administration utilities",
-            "updated": "2026-09-16T16:09:46+0000"
+            "updated": "2026-11-24T01:11:23+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -21665,22 +21665,22 @@
             "bugtracker": "",
             "configopts": " --disable-all-programs --enable-libuuid --disable-static  --enable-nls",
             "description": "Util-linux includes a suite of basic system administration utilities commonly found on most Linux systems.  Some of the more important utilities include disk partitioning, kernel message management, filesystem creation, and system login.",
-            "filename": "util-linux-libuuid_2.41.5.bb",
+            "filename": "util-linux-libuuid_2.41.6.bb",
             "filepath": "recipes-core/util-linux",
             "homepage": "https://en.wikipedia.org/wiki/Util-linux",
             "id": 2478105,
-            "inherits": "autotools gcc gcc-native gettext pkgconfig siteinfo",
+            "inherits": "autotools gcc gcc-native gettext pkgconfig siteinfo upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "BSD-3-Clause",
             "pe": "",
             "pn": "util-linux-libuuid",
             "pr": "r0",
             "provides": "util-linux-libuuid ",
-            "pv": "2.41.5",
+            "pv": "2.41.6",
             "section": "base",
             "srcrev": "",
             "summary": "A suite of basic system administration utilities",
-            "updated": "2026-09-16T16:09:46+0000"
+            "updated": "2026-11-24T01:11:23+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -21795,7 +21795,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Keytable files and keyboard utilities",
-            "updated": "2026-06-02T07:06:38+0000"
+            "updated": "2026-11-24T01:11:37+0000"
         },
         {
             "bbclassextend": "",
@@ -21864,7 +21864,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "boot image with UEFI shell and tools",
-            "updated": "2026-08-17T15:08:08+0000"
+            "updated": "2026-11-24T01:11:38+0000"
         },
         {
             "bbclassextend": "native",
@@ -21887,7 +21887,7 @@
             "section": "base",
             "srcrev": "46548b1adac82211d8d11da12dd914f41e7aa775",
             "summary": "OVMF - UEFI firmware for Qemu and KVM",
-            "updated": "2026-08-17T15:08:57+0000"
+            "updated": "2026-11-24T01:11:38+0000"
         },
         {
             "bbclassextend": "",
@@ -22215,13 +22215,13 @@
             "bbclassextend": "native nativesdk",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "-Dxml_docs=disabled                  -Ddoxygen_docs=disabled                  -Dsystem_socket=/run/dbus/system_bus_socket                  -Dchecks=true                  -Druntime_dir=/run                  -Dtest_socket_dir=/tmp                  -Dsession_socket_dir=/tmp                   -Dlibaudit=disabled -Dmessage_bus=true -Dselinux=disabled -Dsystemd=enabled -Dsystemd_system_unitdir=/usr/lib/systemd/system -Dmodular_tests=enabled -Dinstalled_tests=true -Dtraditional_activation=true -Duser_session=true -Dsystemd_user_unitdir=/usr/lib/systemd/user -Dverbose_mode=false -Dx11_autolaunch=enabled --cross-file=/tmp/tmp3bwlmz7u/tmp/work/core2-32-oe-linux/dbus/1.16.2/dbus.cross",
+            "configopts": "-Dxml_docs=disabled                  -Ddoxygen_docs=disabled                  -Dsystem_socket=/run/dbus/system_bus_socket                  -Dchecks=true                  -Druntime_dir=/run                  -Dtest_socket_dir=/tmp                  -Dsession_socket_dir=/tmp                   -Dlibaudit=disabled -Dmessage_bus=true -Dselinux=disabled -Dsystemd=enabled -Dsystemd_system_unitdir=/usr/lib/systemd/system -Dmodular_tests=enabled -Dinstalled_tests=true -Dtraditional_activation=true -Duser_session=true -Dsystemd_user_unitdir=/usr/lib/systemd/user -Dverbose_mode=false -Dx11_autolaunch=enabled --cross-file=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/dbus/1.16.2/dbus.cross",
             "description": "D-Bus is a message bus system, a simple way for applications to talk to one another. In addition to interprocess communication, D-Bus helps coordinate process lifecycle; it makes it simple and reliable to code a \\\"single instance\\\" application or daemon, and to launch applications and daemons on demand when their services are needed.",
             "filename": "dbus_1.16.2.bb",
             "filepath": "recipes-core/dbus",
             "homepage": "https://dbus.freedesktop.org",
             "id": 2478129,
-            "inherits": "gcc gcc-native gettext meson meson-routines pkgconfig ptest ptest-gnome python3-dir python3native qemu siteinfo systemd update-rc.d upstream-version-is-even useradd useradd_base",
+            "inherits": "gcc gcc-native gettext meson meson-routines pkgconfig ptest ptest-gnome python3-dir python3native qemu siteinfo systemd update-rc.d upstream-stable-release-point upstream-version-is-even useradd useradd_base",
             "layerbranch": 1075067,
             "license": "AFL-2.1 | GPL-2.0-or-later",
             "pe": "",
@@ -22232,7 +22232,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "D-Bus message bus",
-            "updated": "2026-08-17T15:08:09+0000"
+            "updated": "2026-11-24T01:11:35+0000"
         },
         {
             "bbclassextend": "",
@@ -22255,7 +22255,7 @@
             "section": "libs",
             "srcrev": "",
             "summary": "Linux Bluetooth Stack Userland V5",
-            "updated": "2026-08-17T15:08:09+0000"
+            "updated": "2026-11-24T01:11:38+0000"
         },
         {
             "bbclassextend": "",
@@ -22301,7 +22301,7 @@
             "section": "console/network",
             "srcrev": "",
             "summary": "A suite of security-related network utilities based on the SSH protocol including the ssh client and sshd server",
-            "updated": "2026-09-16T16:09:27+0000"
+            "updated": "2026-11-24T01:11:34+0000"
         },
         {
             "bbclassextend": "",
@@ -22324,7 +22324,7 @@
             "section": "network",
             "srcrev": "",
             "summary": "Client for Wi-Fi Protected Access (WPA)",
-            "updated": "2026-06-02T07:06:42+0000"
+            "updated": "2026-11-24T01:11:35+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -22376,9 +22376,9 @@
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": " --disable-auto-validation                  --with-gssapi=no --with-lmdb=no --with-zlib                  --sysconfdir=/etc/bind                  --with-openssl=/tmp/tmpp2q89gdn/tmp/work/core2-32-oe-linux/bind/9.20.26/recipe-sysroot/usr                 --disable-static  --disable-doh --without-libxml2 --with-readline=readline",
+            "configopts": " --disable-auto-validation                  --with-gssapi=no --with-lmdb=no --with-zlib                  --sysconfdir=/etc/bind                  --with-openssl=/tmp/tmp2vz0exq7/tmp/work/core2-32-oe-linux/bind/9.20.30/recipe-sysroot/usr                 --disable-static  --disable-doh --without-libxml2 --with-readline=readline",
             "description": "BIND 9 provides a full-featured Domain Name Server system",
-            "filename": "bind_9.20.26.bb",
+            "filename": "bind_9.20.30.bb",
             "filepath": "recipes-connectivity/bind",
             "homepage": "https://www.isc.org/bind/",
             "id": 2478136,
@@ -22389,11 +22389,11 @@
             "pn": "bind",
             "pr": "r0",
             "provides": "bind ",
-            "pv": "9.20.26",
+            "pv": "9.20.30",
             "section": "console/network",
             "srcrev": "",
             "summary": "ISC Internet Domain Name Server",
-            "updated": "2026-08-25T14:08:03+0000"
+            "updated": "2026-11-24T01:11:33+0000"
         },
         {
             "bbclassextend": "",
@@ -22424,22 +22424,22 @@
             "bugtracker": "http://www.openssl.org/news/vulnerabilities.html",
             "configopts": "",
             "description": "Secure Socket Layer (SSL) binary and related cryptographic tools.",
-            "filename": "openssl_3.5.7.bb",
+            "filename": "openssl_3.5.9.bb",
             "filepath": "recipes-connectivity/openssl",
             "homepage": "http://www.openssl.org/",
             "id": 2478138,
-            "inherits": "gcc gcc-native lib_package manpages multilib_header multilib_script perlnative ptest siteinfo update-alternatives",
+            "inherits": "gcc gcc-native lib_package manpages multilib_header multilib_script perlnative ptest siteinfo update-alternatives upstream-stable-release-point",
             "layerbranch": 1075067,
             "license": "Apache-2.0",
             "pe": "",
             "pn": "openssl",
             "pr": "r0",
             "provides": "openssl ",
-            "pv": "3.5.7",
+            "pv": "3.5.9",
             "section": "libs/network",
             "srcrev": "",
             "summary": "Secure Socket Layer",
-            "updated": "2026-08-17T15:08:53+0000"
+            "updated": "2026-11-24T01:11:34+0000"
         },
         {
             "bbclassextend": "",
@@ -22514,7 +22514,7 @@
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "--with-statduser=rpcuser                 --enable-mountconfig                 --enable-libmount-mount                 --enable-uuid                 --with-statdpath=/var/lib/nfs/statd                 --with-pluginpath=/usr/lib/libnfsidmap                 --with-rpcgen=/tmp/tmpj3r7orqx/tmp/hosttools/rpcgen                 --disable-static  --disable-blkmapd --disable-gss --disable-svcgss --enable-ipv6 --disable-nfsdctl --disable-nfsv4 --disable-nfsdcltrack --with-systemd=/usr/lib/systemd/system",
+            "configopts": "--with-statduser=rpcuser                 --enable-mountconfig                 --enable-libmount-mount                 --enable-uuid                 --with-statdpath=/var/lib/nfs/statd                 --with-pluginpath=/usr/lib/libnfsidmap                 --with-rpcgen=/tmp/tmp2vz0exq7/tmp/hosttools/rpcgen                 --disable-static  --disable-blkmapd --disable-gss --disable-svcgss --enable-ipv6 --disable-nfsdctl --disable-nfsv4 --disable-nfsdcltrack --with-systemd=/usr/lib/systemd/system",
             "description": "The nfs-utils package provides a daemon for the kernel NFS server and related tools.",
             "filename": "nfs-utils_2.8.7.bb",
             "filepath": "recipes-connectivity/nfs-utils",
@@ -22531,7 +22531,7 @@
             "section": "console/network",
             "srcrev": "",
             "summary": "userspace utilities for kernel nfs",
-            "updated": "2026-06-02T07:06:44+0000"
+            "updated": "2026-11-24T01:11:33+0000"
         },
         {
             "bbclassextend": "",
@@ -22623,7 +22623,7 @@
             "section": "libs/network",
             "srcrev": "",
             "summary": "Interface for user-level network packet capture",
-            "updated": "2026-08-17T15:08:51+0000"
+            "updated": "2026-11-24T01:11:33+0000"
         },
         {
             "bbclassextend": "",
@@ -22646,7 +22646,7 @@
             "section": "console/network",
             "srcrev": "",
             "summary": "Point-to-Point Protocol (PPP) support",
-            "updated": "2026-08-17T15:08:53+0000"
+            "updated": "2026-11-24T01:11:34+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -22654,7 +22654,7 @@
             "bugtracker": "",
             "configopts": " ",
             "description": "A general purpose TCP-IP emulator used by virtual machine hypervisors to provide virtual networking services.",
-            "filename": "libslirp_4.9.1.bb",
+            "filename": "libslirp_4.9.3.bb",
             "filepath": "recipes-connectivity/slirp",
             "homepage": "https://gitlab.freedesktop.org/slirp/libslirp",
             "id": 2478148,
@@ -22665,11 +22665,11 @@
             "pn": "libslirp",
             "pr": "r0",
             "provides": "libslirp ",
-            "pv": "4.9.1",
+            "pv": "4.9.3",
             "section": "base",
-            "srcrev": "9c744e1e52aa0d9646ed91d789d588696292c21e",
+            "srcrev": "dd76415fce457e319d665eb8210d05c5731360ba",
             "summary": "A general purpose TCP-IP emulator",
-            "updated": "2026-06-02T07:06:46+0000"
+            "updated": "2026-11-24T01:11:35+0000"
         },
         {
             "bbclassextend": "",
@@ -22838,7 +22838,7 @@
             "bugtracker": "",
             "configopts": "--enable-ipv4                 --dbdir=/var/lib/dhcpcd                 --sbindir=/usr/sbin                 --runstatedir=/run                 --enable-privsep                 --privsepuser=dhcpcd                 --with-hooks                 --with-eghooks                 --disable-static    --enable-ipv6   --with-udev  ",
             "description": "dhcpcd runs on your machine and silently configures your                computer to work on the attached networks without trouble                and mostly without configuration.",
-            "filename": "dhcpcd_10.3.1.bb",
+            "filename": "dhcpcd_10.3.2.bb",
             "filepath": "recipes-connectivity/dhcpcd",
             "homepage": "http://roy.marples.name/projects/dhcpcd/",
             "id": 2478156,
@@ -22849,11 +22849,11 @@
             "pn": "dhcpcd",
             "pr": "r0",
             "provides": "dhcpcd ",
-            "pv": "10.3.1",
+            "pv": "10.3.2",
             "section": "console/network",
-            "srcrev": "42ff6d2548209af3185473e6cb6f9d235c48bbf4",
+            "srcrev": "243ad84ac67a87d631ff7eb83b2eed2727acebb5",
             "summary": "dhcpcd - a DHCP client",
-            "updated": "2026-08-17T15:08:50+0000"
+            "updated": "2026-11-24T01:11:33+0000"
         }
     ],
     "wrtemplates": []

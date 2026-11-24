@@ -774,7 +774,7 @@
             "short_description": "Wind River Linux 10_26 Long Term Support",
             "sort_priority": 4,
             "update_environment": null,
-            "updated": "2026-10-14T00:10:08+0000",
+            "updated": "2026-11-23T23:11:06+0000",
             "updates_enabled": true
         }
     ],
@@ -787,10 +787,10 @@
             "id": 1075067,
             "layer": 1,
             "local_path": "",
-            "updated": "2026-10-10T14:10:56+0000",
-            "vcs_last_commit": "2026-10-10T07:10:34+0000",
-            "vcs_last_fetch": "2026-10-10T14:10:56+0000",
-            "vcs_last_rev": "2acc0d0060bf962d486c867c1d40f2cb0267190b",
+            "updated": "2026-11-24T01:11:53+0000",
+            "vcs_last_commit": "2026-11-14T12:11:36+0000",
+            "vcs_last_fetch": "2026-11-24T01:11:53+0000",
+            "vcs_last_rev": "822906eba18160cfdaef05685c7f4fc48306c854",
             "vcs_subdir": "meta",
             "version": "15",
             "yp_compatible_version": 44226
@@ -802,10 +802,10 @@
             "id": 1075078,
             "layer": 7,
             "local_path": "",
-            "updated": "2026-09-01T14:09:46+0000",
-            "vcs_last_commit": "2026-08-27T15:08:38+0000",
-            "vcs_last_fetch": "2026-09-01T14:09:46+0000",
-            "vcs_last_rev": "3a2e1f9649b2b13a4bef311ee17bb2ad1ac5fc19",
+            "updated": "2026-11-24T01:11:37+0000",
+            "vcs_last_commit": "2026-11-15T14:11:29+0000",
+            "vcs_last_fetch": "2026-11-24T01:11:37+0000",
+            "vcs_last_rev": "54fdef5eaadb7e1a0f34b9f793b41ba8d23fe2f0",
             "vcs_subdir": "meta-oe",
             "version": "1",
             "yp_compatible_version": 44228
@@ -817,10 +817,10 @@
             "id": 1075080,
             "layer": 12,
             "local_path": "",
-            "updated": "2026-09-01T14:09:10+0000",
-            "vcs_last_commit": "2026-08-27T15:08:38+0000",
-            "vcs_last_fetch": "2026-09-01T14:09:10+0000",
-            "vcs_last_rev": "3a2e1f9649b2b13a4bef311ee17bb2ad1ac5fc19",
+            "updated": "2026-11-24T01:11:10+0000",
+            "vcs_last_commit": "2026-11-14T09:11:58+0000",
+            "vcs_last_fetch": "2026-11-24T01:11:10+0000",
+            "vcs_last_rev": "ff2da65598371c9de7af204b546ab701b15155d0",
             "vcs_subdir": "meta-python",
             "version": "1",
             "yp_compatible_version": 44228
@@ -922,7 +922,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "Provides a wrapper in Python to LDAP",
-            "updated": "2026-05-28T00:05:03+0000"
+            "updated": "2026-11-24T01:11:10+0000"
         },
         {
             "bbclassextend": "",
@@ -1459,7 +1459,7 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "",
-            "filename": "python3-sdbus_0.14.2.bb",
+            "filename": "python3-sdbus_0.14.3.bb",
             "filepath": "recipes-devtools/python",
             "homepage": "https://python-sdbus.readthedocs.io/en/latest/",
             "id": 2430103,
@@ -1470,11 +1470,11 @@
             "pn": "python3-sdbus",
             "pr": "r0",
             "provides": "python3-sdbus ",
-            "pv": "0.14.2",
+            "pv": "0.14.3",
             "section": "devel/python",
             "srcrev": "",
             "summary": "Modern Python library for the systemd D-Bus",
-            "updated": "2026-05-28T00:05:09+0000"
+            "updated": "2026-11-24T01:11:07+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -1543,7 +1543,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:09+0000"
+            "updated": "2026-11-24T01:11:03+0000"
         },
         {
             "bbclassextend": "",
@@ -2026,7 +2026,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "Simplified object serialization in python",
-            "updated": "2026-05-28T00:05:14+0000"
+            "updated": "2026-11-24T01:11:05+0000"
         },
         {
             "bbclassextend": "",
@@ -2440,7 +2440,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "Tornado is an open source version of the scalable, non-blocking web server and tools that power FriendFeed.",
-            "updated": "2026-08-17T15:08:50+0000"
+            "updated": "2026-11-24T01:11:07+0000"
         },
         {
             "bbclassextend": "",
@@ -2726,7 +2726,7 @@
             "description": "A Flask extension for sending email",
             "filename": "python3-flask-mail_0.10.0.bb",
             "filepath": "recipes-devtools/python",
-            "homepage": " https://github.com/rduplain/flask-email",
+            "homepage": "https://github.com/rduplain/flask-email",
             "id": 2430158,
             "inherits": "gcc gcc-native pypi python3-dir python3native python3targetconfig python_pep517 python_setuptools_build_meta setuptools3-base",
             "layerbranch": 1075080,
@@ -2739,7 +2739,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "Flask extension for sending email",
-            "updated": "2026-05-28T00:05:22+0000"
+            "updated": "2026-11-24T01:11:04+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -2772,7 +2772,7 @@
             "description": "colorzero is a color manipulation library for Python (yes, another one) which aims to be reasonably simple to use and \"pythonic\" in nature.",
             "filename": "python3-colorzero_2.0.bb",
             "filepath": "recipes-devtools/python",
-            "homepage": " https://github.com/waveform80/colorzero ",
+            "homepage": "https://github.com/waveform80/colorzero ",
             "id": 2430160,
             "inherits": "gcc gcc-native pypi python3-dir python3native python3targetconfig python_pep517 setuptools3 setuptools3-base",
             "layerbranch": 1075080,
@@ -2785,7 +2785,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "colorzero is a color manipulation library for Python",
-            "updated": "2026-05-28T00:05:23+0000"
+            "updated": "2026-11-24T01:11:03+0000"
         },
         {
             "bbclassextend": "",
@@ -2808,7 +2808,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "Python driver for MongoDB <http://www.mongodb.org>",
-            "updated": "2026-05-28T00:05:23+0000"
+            "updated": "2026-11-24T01:11:07+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -2992,7 +2992,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "Pure Python Multicast DNS Service Discovery Library (Bonjour/Avahi compatible)",
-            "updated": "2026-05-28T00:05:24+0000"
+            "updated": "2026-11-24T01:11:09+0000"
         },
         {
             "bbclassextend": "",
@@ -3636,7 +3636,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "A pure-Python, bring-your-own-I/O implementation of HTTP/1.1",
-            "updated": "2026-08-17T15:08:48+0000"
+            "updated": "2026-11-24T01:11:05+0000"
         },
         {
             "bbclassextend": "",
@@ -4106,7 +4106,7 @@
             "description": "Customizable User Account Management for Flask; Register Confirm email, Login, Change username, Change password, Forgot Password and more.",
             "filename": "python3-flask-user_0.6.19.bb",
             "filepath": "recipes-devtools/python",
-            "homepage": " https://github.com/lingthio/Flask-User",
+            "homepage": "https://github.com/lingthio/Flask-User",
             "id": 2430218,
             "inherits": "gcc gcc-native pypi python3-dir python3native python3targetconfig python_pep517 setuptools3 setuptools3-base",
             "layerbranch": 1075080,
@@ -4119,7 +4119,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "Customizable user account management for Flask",
-            "updated": "2026-05-28T00:05:36+0000"
+            "updated": "2026-11-24T01:11:04+0000"
         },
         {
             "bbclassextend": "",
@@ -4625,7 +4625,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "Library with cross-python path, ini-parsing, io, code, log facilities",
-            "updated": "2026-05-28T00:05:41+0000"
+            "updated": "2026-11-24T01:11:06+0000"
         },
         {
             "bbclassextend": "",
@@ -5072,7 +5072,7 @@
             "description": "Flask-Login provides user session management for Flask. It handles the common tasks of logging in, logging out, and remembering your users\u2019 sessions over extended periods of time.",
             "filename": "python3-flask-login_0.6.3.bb",
             "filepath": "recipes-devtools/python",
-            "homepage": " https://github.com/maxcountryman/flask-login",
+            "homepage": "https://github.com/maxcountryman/flask-login",
             "id": 2430260,
             "inherits": "gcc gcc-native pypi python3-dir python3native python3targetconfig python_pep517 setuptools3 setuptools3-base",
             "layerbranch": 1075080,
@@ -5085,7 +5085,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "User session management for Flask",
-            "updated": "2026-05-28T00:05:45+0000"
+            "updated": "2026-11-24T01:11:03+0000"
         },
         {
             "bbclassextend": "",
@@ -5438,7 +5438,7 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "Werkzeug started as simple collection of various utilities for WSGI applications and has become one of the most advanced WSGI utility modules. It includes a powerful debugger, full featured request and response objects, HTTP utilities to handle entity tags, cache control headers, HTTP dates, cookie handling, file uploads, a powerful URL routing system and a bunch of community contributed addon modules.",
-            "filename": "python3-werkzeug_3.1.8.bb",
+            "filename": "python3-werkzeug_3.1.9.bb",
             "filepath": "recipes-devtools/python",
             "homepage": "https://werkzeug.palletsprojects.com",
             "id": 2430276,
@@ -5449,11 +5449,11 @@
             "pn": "python3-werkzeug",
             "pr": "r0",
             "provides": "python3-werkzeug ",
-            "pv": "3.1.8",
+            "pv": "3.1.9",
             "section": "devel/python",
             "srcrev": "",
             "summary": "The comprehensive WSGI web application library",
-            "updated": "2026-05-28T00:05:49+0000"
+            "updated": "2026-11-24T01:11:09+0000"
         },
         {
             "bbclassextend": "",
@@ -7017,7 +7017,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "A tool for creating isolated virtual python environments.",
-            "updated": "2026-05-28T00:05:04+0000"
+            "updated": "2026-11-24T01:11:09+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -7178,7 +7178,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "A WSGI server for Python",
-            "updated": "2026-05-28T00:05:06+0000"
+            "updated": "2026-11-24T01:11:09+0000"
         },
         {
             "bbclassextend": "",
@@ -7362,7 +7362,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "Ultra fast JSON encoder and decoder for Python",
-            "updated": "2026-09-01T14:09:09+0000"
+            "updated": "2026-11-24T01:11:08+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -7615,7 +7615,7 @@
             "section": "base",
             "srcrev": "3c41c095064200a02672d89cc5ff629eaf4b0d4f",
             "summary": "",
-            "updated": "2026-05-28T00:05:11+0000"
+            "updated": "2026-11-24T01:11:06+0000"
         },
         {
             "bbclassextend": "",
@@ -7822,7 +7822,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:13+0000"
+            "updated": "2026-11-24T01:11:04+0000"
         },
         {
             "bbclassextend": "",
@@ -8420,7 +8420,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "JSON Web Token implementation in Python",
-            "updated": "2026-09-01T14:09:09+0000"
+            "updated": "2026-11-24T01:11:06+0000"
         },
         {
             "bbclassextend": "",
@@ -9041,7 +9041,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "A microframework based on Werkzeug, Jinja2 and good intentions",
-            "updated": "2026-05-28T00:05:27+0000"
+            "updated": "2026-11-24T01:11:04+0000"
         },
         {
             "bbclassextend": "native",
@@ -9156,7 +9156,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-08-17T15:08:48+0000"
+            "updated": "2026-11-24T01:11:05+0000"
         },
         {
             "bbclassextend": "",
@@ -9363,7 +9363,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:31+0000"
+            "updated": "2026-11-24T01:11:07+0000"
         },
         {
             "bbclassextend": "",
@@ -10536,7 +10536,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "Async http client/server framework",
-            "updated": "2026-09-01T14:09:08+0000"
+            "updated": "2026-11-24T01:11:02+0000"
         },
         {
             "bbclassextend": "",
@@ -11257,7 +11257,7 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "",
-            "filename": "python3-django_5.2.16.bb",
+            "filename": "python3-django_5.2.19.bb",
             "filepath": "recipes-devtools/python",
             "homepage": "https://www.djangoproject.com/",
             "id": 2430529,
@@ -11268,11 +11268,11 @@
             "pn": "python3-django",
             "pr": "r0",
             "provides": "python3-django ",
-            "pv": "5.2.16",
+            "pv": "5.2.19",
             "section": "devel/python",
             "srcrev": "",
             "summary": "A high-level Python Web framework",
-            "updated": "2026-08-17T15:08:46+0000"
+            "updated": "2026-11-24T01:11:10+0000"
         },
         {
             "bbclassextend": "",
@@ -11341,7 +11341,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:54+0000"
+            "updated": "2026-11-24T01:11:03+0000"
         },
         {
             "bbclassextend": "native",
@@ -12169,7 +12169,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "WSGI HTTP Server for UNIX",
-            "updated": "2026-05-28T00:05:01+0000"
+            "updated": "2026-11-24T01:11:05+0000"
         },
         {
             "bbclassextend": "",
@@ -13572,7 +13572,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "Twitter for Python",
-            "updated": "2026-05-28T00:05:15+0000"
+            "updated": "2026-11-24T01:11:08+0000"
         },
         {
             "bbclassextend": "",
@@ -13664,7 +13664,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-09-01T14:09:09+0000"
+            "updated": "2026-11-24T01:11:08+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -14339,7 +14339,7 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "",
-            "filename": "python3-brotli_1.2.0.bb",
+            "filename": "python3-brotli_1.2.1.bb",
             "filepath": "recipes-devtools/python",
             "homepage": "https://pypi.org/project/Brotli/",
             "id": 2430663,
@@ -14350,11 +14350,11 @@
             "pn": "python3-brotli",
             "pr": "r0",
             "provides": "python3-brotli ",
-            "pv": "1.2.0",
+            "pv": "1.2.1",
             "section": "devel/python",
             "srcrev": "",
             "summary": "Brotli compression format",
-            "updated": "2026-05-28T00:05:24+0000"
+            "updated": "2026-11-24T01:11:02+0000"
         },
         {
             "bbclassextend": "",
@@ -14661,7 +14661,7 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "",
-            "filename": "python3-tzdata_2026.3.bb",
+            "filename": "python3-tzdata_2026.5.bb",
             "filepath": "recipes-devtools/python",
             "homepage": "https://github.com/python/tzdata",
             "id": 2430677,
@@ -14672,11 +14672,11 @@
             "pn": "python3-tzdata",
             "pr": "r0",
             "provides": "python3-tzdata ",
-            "pv": "2026.3",
+            "pv": "2026.5",
             "section": "devel/python",
             "srcrev": "",
             "summary": "Provider of IANA time zone data",
-            "updated": "2026-08-17T15:08:51+0000"
+            "updated": "2026-11-24T01:11:08+0000"
         },
         {
             "bbclassextend": "",
@@ -14709,7 +14709,7 @@
             "description": "Minimal but very flexible implementation of the expect pattern",
             "filename": "python3-pyexpect_1.0.22.bb",
             "filepath": "recipes-devtools/python",
-            "homepage": " https://bitbucket.org/dwt/pyexpect",
+            "homepage": "https://bitbucket.org/dwt/pyexpect",
             "id": 2430679,
             "inherits": "gcc gcc-native pypi python3-dir python3native python3targetconfig python_pep517 setuptools3 setuptools3-base",
             "layerbranch": 1075080,
@@ -14722,7 +14722,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "Python expectaton library",
-            "updated": "2026-05-28T00:05:28+0000"
+            "updated": "2026-11-24T01:11:06+0000"
         },
         {
             "bbclassextend": "",
@@ -15420,7 +15420,7 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "",
-            "filename": "python3-django_6.0.7.bb",
+            "filename": "python3-django_6.0.10.bb",
             "filepath": "recipes-devtools/python",
             "homepage": "https://www.djangoproject.com/",
             "id": 2430710,
@@ -15431,11 +15431,11 @@
             "pn": "python3-django",
             "pr": "r0",
             "provides": "python3-django ",
-            "pv": "6.0.7",
+            "pv": "6.0.10",
             "section": "devel/python",
             "srcrev": "",
             "summary": "A high-level Python Web framework",
-            "updated": "2026-08-17T15:08:47+0000"
+            "updated": "2026-11-24T01:11:03+0000"
         },
         {
             "bbclassextend": "",
@@ -15813,7 +15813,7 @@
             "description": "",
             "filename": "python3-beautifulsoup4_4.14.3.bb",
             "filepath": "recipes-devtools/python",
-            "homepage": " https://www.crummy.com/software/BeautifulSoup/bs4",
+            "homepage": "https://www.crummy.com/software/BeautifulSoup/bs4",
             "id": 2430727,
             "inherits": "gcc gcc-native pypi python3-dir python3native python3targetconfig python_hatchling python_pep517 setuptools3-base",
             "layerbranch": 1075080,
@@ -15826,7 +15826,7 @@
             "section": "devel/python",
             "srcrev": "",
             "summary": "Screen-scraping library",
-            "updated": "2026-05-28T00:05:40+0000"
+            "updated": "2026-11-24T01:11:02+0000"
         },
         {
             "bbclassextend": "",

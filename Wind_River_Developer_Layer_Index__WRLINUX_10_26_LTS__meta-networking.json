@@ -774,7 +774,7 @@
             "short_description": "Wind River Linux 10_26 Long Term Support",
             "sort_priority": 4,
             "update_environment": null,
-            "updated": "2026-10-14T00:10:08+0000",
+            "updated": "2026-11-23T23:11:06+0000",
             "updates_enabled": true
         }
     ],
@@ -787,10 +787,10 @@
             "id": 1075067,
             "layer": 1,
             "local_path": "",
-            "updated": "2026-10-10T14:10:56+0000",
-            "vcs_last_commit": "2026-10-10T07:10:34+0000",
-            "vcs_last_fetch": "2026-10-10T14:10:56+0000",
-            "vcs_last_rev": "2acc0d0060bf962d486c867c1d40f2cb0267190b",
+            "updated": "2026-11-24T01:11:53+0000",
+            "vcs_last_commit": "2026-11-14T12:11:36+0000",
+            "vcs_last_fetch": "2026-11-24T01:11:53+0000",
+            "vcs_last_rev": "822906eba18160cfdaef05685c7f4fc48306c854",
             "vcs_subdir": "meta",
             "version": "15",
             "yp_compatible_version": 44226
@@ -802,10 +802,10 @@
             "id": 1075078,
             "layer": 7,
             "local_path": "",
-            "updated": "2026-09-01T14:09:46+0000",
-            "vcs_last_commit": "2026-08-27T15:08:38+0000",
-            "vcs_last_fetch": "2026-09-01T14:09:46+0000",
-            "vcs_last_rev": "3a2e1f9649b2b13a4bef311ee17bb2ad1ac5fc19",
+            "updated": "2026-11-24T01:11:37+0000",
+            "vcs_last_commit": "2026-11-15T14:11:29+0000",
+            "vcs_last_fetch": "2026-11-24T01:11:37+0000",
+            "vcs_last_rev": "54fdef5eaadb7e1a0f34b9f793b41ba8d23fe2f0",
             "vcs_subdir": "meta-oe",
             "version": "1",
             "yp_compatible_version": 44228
@@ -817,10 +817,10 @@
             "id": 1075080,
             "layer": 12,
             "local_path": "",
-            "updated": "2026-09-01T14:09:10+0000",
-            "vcs_last_commit": "2026-08-27T15:08:38+0000",
-            "vcs_last_fetch": "2026-09-01T14:09:10+0000",
-            "vcs_last_rev": "3a2e1f9649b2b13a4bef311ee17bb2ad1ac5fc19",
+            "updated": "2026-11-24T01:11:10+0000",
+            "vcs_last_commit": "2026-11-14T09:11:58+0000",
+            "vcs_last_fetch": "2026-11-24T01:11:10+0000",
+            "vcs_last_rev": "ff2da65598371c9de7af204b546ab701b15155d0",
             "vcs_subdir": "meta-python",
             "version": "1",
             "yp_compatible_version": 44228
@@ -832,10 +832,10 @@
             "id": 1075107,
             "layer": 11,
             "local_path": "",
-            "updated": "2026-09-01T14:09:58+0000",
-            "vcs_last_commit": "2026-08-27T15:08:38+0000",
-            "vcs_last_fetch": "2026-09-01T14:09:58+0000",
-            "vcs_last_rev": "3a2e1f9649b2b13a4bef311ee17bb2ad1ac5fc19",
+            "updated": "2026-11-24T01:11:14+0000",
+            "vcs_last_commit": "2026-11-14T09:11:58+0000",
+            "vcs_last_fetch": "2026-11-24T01:11:14+0000",
+            "vcs_last_rev": "ff2da65598371c9de7af204b546ab701b15155d0",
             "vcs_subdir": "meta-networking",
             "version": "1",
             "yp_compatible_version": 44228
@@ -1054,7 +1054,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:57+0000"
+            "updated": "2026-11-24T01:11:09+0000"
         },
         {
             "bbclassextend": "",
@@ -1198,7 +1198,7 @@
             "bbclassextend": "native",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "     --enable-shared     --disable-manuals     --with-defaults     --with-install-prefix=/tmp/tmptirtoy1m/tmp/work/core2-32-oe-linux/net-snmp/5.9.5.2/image     --with-persistent-directory=/var/lib/net-snmp     --with-endianness=little     --with-mib-modules=' smux'     --with-sys-contact='no-contact-set@example.com'  --disable-static   --disable-des  --without-elf --enable-ipv6  --without-nl  --disable-embedded-perl --with-perl-modules=no --with-systemd",
+            "configopts": "     --enable-shared     --disable-manuals     --with-defaults     --with-install-prefix=/tmp/tmpd3a7lvf6/tmp/work/core2-32-oe-linux/net-snmp/5.9.5.2/image     --with-persistent-directory=/var/lib/net-snmp     --with-endianness=little     --with-mib-modules=' smux'     --with-sys-contact='no-contact-set@example.com'  --disable-static   --disable-des  --without-elf --enable-ipv6  --without-nl  --disable-embedded-perl --with-perl-modules=no --with-systemd",
             "description": "",
             "filename": "net-snmp_5.9.5.2.bb",
             "filepath": "recipes-protocols/net-snmp",
@@ -1215,7 +1215,7 @@
             "section": "net",
             "srcrev": "",
             "summary": "Various tools relating to the Simple Network Management Protocol",
-            "updated": "2026-05-28T00:05:59+0000"
+            "updated": "2026-11-24T01:11:09+0000"
         },
         {
             "bbclassextend": "",
@@ -1267,7 +1267,7 @@
             "bbclassextend": "native",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "--sbindir=/usr/libexec/frr                              --sysconfdir=/etc/frr                              --localstatedir=/var/run/frr                              --enable-vtysh                              --enable-multipath=64                              --enable-user=frr                              --enable-group=frr                              --enable-vty-group=frrvty                              --enable-configfile-mask=0640                              --enable-logfile-mask=0640                              --disable-doc                              --with-clippy=/tmp/tmptirtoy1m/tmp/work/core2-32-oe-linux/frr/10.6.1/recipe-sysroot-native/usr/lib/clippy                              --disable-static  --disable-capabilities --disable-cumulus --disable-fpm --disable-grpc --disable-ospfapi --disable-ospfclient --without-libpam --disable-protobuf --disable-snmp --disable-zeromq",
+            "configopts": "--sbindir=/usr/libexec/frr                              --sysconfdir=/etc/frr                              --localstatedir=/var/run/frr                              --enable-vtysh                              --enable-multipath=64                              --enable-user=frr                              --enable-group=frr                              --enable-vty-group=frrvty                              --enable-configfile-mask=0640                              --enable-logfile-mask=0640                              --disable-doc                              --with-clippy=/tmp/tmpd3a7lvf6/tmp/work/core2-32-oe-linux/frr/10.6.1/recipe-sysroot-native/usr/lib/clippy                              --disable-static  --disable-capabilities --disable-cumulus --disable-fpm --disable-grpc --disable-ospfapi --disable-ospfclient --without-libpam --disable-protobuf --disable-snmp --disable-zeromq",
             "description": "FRRouting is a free and open source Internet routing protocol suite for Linux and Unix platforms. It implements BGP, OSPF, RIP, IS-IS, PIM, LDP, BFD, Babel, PBR, OpenFabric and VRRP, with alpha support for EIGRP and NHRP.",
             "filename": "frr_10.6.1.bb",
             "filepath": "recipes-protocols/frr",
@@ -1284,7 +1284,7 @@
             "section": "net",
             "srcrev": "71da51baee6fb2a02b24262defc46591c86e8a81",
             "summary": "BGP/OSPF/RIP routing daemon",
-            "updated": "2026-05-28T00:05:00+0000"
+            "updated": "2026-11-24T01:11:08+0000"
         },
         {
             "bbclassextend": "",
@@ -1399,7 +1399,7 @@
             "section": "net",
             "srcrev": "",
             "summary": "IPv4 link-local address allocator",
-            "updated": "2026-05-28T00:05:01+0000"
+            "updated": "2026-11-24T01:11:09+0000"
         },
         {
             "bbclassextend": "",
@@ -1499,7 +1499,7 @@
             "bugtracker": "",
             "configopts": "   -DWANT_I18N=NO -DWANT_ICU=YES -DWANT_IPV6=YES -DWANT_OPENSSL=YES -DWANT_ZLIB=YES",
             "description": "",
-            "filename": "znc_1.10.2.bb",
+            "filename": "znc_1.10.3.bb",
             "filepath": "recipes-irc/znc",
             "homepage": "",
             "id": 2431799,
@@ -1510,11 +1510,11 @@
             "pn": "znc",
             "pr": "r0",
             "provides": "znc ",
-            "pv": "1.10.2",
+            "pv": "1.10.3",
             "section": "net",
-            "srcrev": "59af2206c62724eec0d8c43d3c1c0b70610ca1d9",
+            "srcrev": "6bd91573cebd1e4ee954ebd4eb6db5b654e0e412",
             "summary": "ZNC, an advanced IRC bouncer",
-            "updated": "2026-08-17T15:08:10+0000"
+            "updated": "2026-11-24T01:11:08+0000"
         },
         {
             "bbclassextend": "",
@@ -2135,7 +2135,7 @@
             "section": "net",
             "srcrev": "",
             "summary": "Lightweight, easy to configure DNS forwarder and DHCP server",
-            "updated": "2026-08-17T15:08:10+0000"
+            "updated": "2026-11-24T01:11:09+0000"
         },
         {
             "bbclassextend": "",
@@ -2235,7 +2235,7 @@
             "bugtracker": "",
             "configopts": " --disable-static ",
             "description": "A low-level debug tool for communicating with devices attached to an MDIO bus",
-            "filename": "mdio-tools_1.3.1.bb",
+            "filename": "mdio-tools_1.3.2.bb",
             "filepath": "recipes-support/mdio-tools",
             "homepage": "https://github.com/wkz/mdio-tools",
             "id": 2431831,
@@ -2246,11 +2246,11 @@
             "pn": "mdio-tools",
             "pr": "r0",
             "provides": "mdio-tools ",
-            "pv": "1.3.1",
+            "pv": "1.3.2",
             "section": "networking",
-            "srcrev": "f74eaf38dbda441df4fcaeb21ca4465957953a2f",
+            "srcrev": "a1fca6b8fb3b5a95ebb28324a95673488dddc005",
             "summary": "",
-            "updated": "2026-05-28T00:05:08+0000"
+            "updated": "2026-11-24T01:11:10+0000"
         },
         {
             "bbclassextend": "",
@@ -2258,7 +2258,7 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "A low-level debug tool for communicating with devices attached to an MDIO bus",
-            "filename": "mdio-netlink_1.3.1.bb",
+            "filename": "mdio-netlink_1.3.2.bb",
             "filepath": "recipes-support/mdio-tools",
             "homepage": "https://github.com/wkz/mdio-tools",
             "id": 2431832,
@@ -2269,19 +2269,19 @@
             "pn": "mdio-netlink",
             "pr": "r0",
             "provides": "mdio-netlink ",
-            "pv": "1.3.1",
+            "pv": "1.3.2",
             "section": "networking",
-            "srcrev": "f74eaf38dbda441df4fcaeb21ca4465957953a2f",
+            "srcrev": "a1fca6b8fb3b5a95ebb28324a95673488dddc005",
             "summary": "",
-            "updated": "2026-05-28T00:05:08+0000"
+            "updated": "2026-11-24T01:11:02+0000"
         },
         {
             "bbclassextend": "native",
             "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "",
-            "configopts": " -DENABLE_NETLINK=ON                   -DBUILD_mmdbresolve=OFF                   -DBUILD_randpktdump=OFF                   -DBUILD_androiddump=OFF                   -DBUILD_dcerpcidl2wrs=OFF                   -DM_INCLUDE_DIR=/usr/include                   -DM_LIBRARY=/usr/lib                    -DENABLE_GNUTLS=ON -DENABLE_KRB5=OFF -DENABLE_CAP=ON -DENABLE_PCAP=ON -DENABLE_SMI=OFF -DENABLE_LIBSSH=OFF -DENABLE_LUA=OFF -DENABLE_LZ4=OFF -DENABLE_NGHTTP2=OFF -DENABLE_PLUGINS=OFF -DENABLE_PORTAUDIO=OFF  -DENABLE_QT5=OFF -DBUILD_wireshark=OFF -DENABLE_SBC=ON -DENABLE_ZLIB=OFF -DENABLE_ZSTD=OFF -DLEMON_EXECUTABLE=/tmp/tmptirtoy1m/tmp/work/core2-32-oe-linux/wireshark/4.6.4/recipe-sysroot-native/usr/bin/lemon",
+            "configopts": " -DENABLE_NETLINK=ON                   -DBUILD_mmdbresolve=OFF                   -DBUILD_randpktdump=OFF                   -DBUILD_androiddump=OFF                   -DBUILD_dcerpcidl2wrs=OFF                   -DM_INCLUDE_DIR=/usr/include                   -DM_LIBRARY=/usr/lib                    -DENABLE_GNUTLS=ON -DENABLE_KRB5=OFF -DENABLE_CAP=ON -DENABLE_PCAP=ON -DENABLE_SMI=OFF -DENABLE_LIBSSH=OFF -DENABLE_LUA=OFF -DENABLE_LZ4=OFF -DENABLE_NGHTTP2=OFF -DENABLE_PLUGINS=OFF -DENABLE_PORTAUDIO=OFF  -DENABLE_QT5=OFF -DBUILD_wireshark=OFF -DENABLE_SBC=ON -DENABLE_ZLIB=OFF -DENABLE_ZSTD=OFF -DLEMON_EXECUTABLE=/tmp/tmpd3a7lvf6/tmp/work/core2-32-oe-linux/wireshark/4.6.9/recipe-sysroot-native/usr/bin/lemon",
             "description": "wireshark - a popular network protocol analyzer",
-            "filename": "wireshark_4.6.4.bb",
+            "filename": "wireshark_4.6.9.bb",
             "filepath": "recipes-support/wireshark",
             "homepage": "http://www.wireshark.org",
             "id": 2431833,
@@ -2292,11 +2292,11 @@
             "pn": "wireshark",
             "pr": "r0",
             "provides": "wireshark ",
-            "pv": "4.6.4",
+            "pv": "4.6.9",
             "section": "net",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:08+0000"
+            "updated": "2026-11-24T01:11:14+0000"
         },
         {
             "bbclassextend": "",
@@ -2618,7 +2618,7 @@
             "section": "net",
             "srcrev": "",
             "summary": "strongSwan is an OpenSource IPsec implementation",
-            "updated": "2026-08-25T14:08:42+0000"
+            "updated": "2026-11-24T01:11:13+0000"
         },
         {
             "bbclassextend": "",
@@ -2641,7 +2641,7 @@
             "section": "libdevel",
             "srcrev": "375f99ef9fb4999d778b57bbeece171b3fa9fba6",
             "summary": "A library for deep-packet inspection.",
-            "updated": "2026-05-28T00:05:12+0000"
+            "updated": "2026-11-24T01:11:11+0000"
         },
         {
             "bbclassextend": "",
@@ -2664,7 +2664,7 @@
             "section": "console/network",
             "srcrev": "d3a1229954dd783af06c9fd2dcd9ce926826a228",
             "summary": "Web-based Traffic and Security Network Traffic Monitoring",
-            "updated": "2026-05-28T00:05:12+0000"
+            "updated": "2026-11-24T01:11:11+0000"
         },
         {
             "bbclassextend": "",
@@ -2940,7 +2940,7 @@
             "section": "mail",
             "srcrev": "",
             "summary": "Dovecot is an open source IMAP and POP3 email server",
-            "updated": "2026-08-25T14:08:41+0000"
+            "updated": "2026-11-24T01:11:10+0000"
         },
         {
             "bbclassextend": "",
@@ -3130,7 +3130,7 @@
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": " --disable-rpath                  --disable-rpath-install                  --bundled-libraries=NONE                  --builtin-libraries=replace                  --with-modulesdir=/usr/lib/ldb/modules                  --with-privatelibdir=/usr/lib/ldb                  --with-libiconv=/tmp/tmptirtoy1m/tmp/work/core2-32-oe-linux/libldb/2.8.2/recipe-sysroot/usr                ",
+            "configopts": " --disable-rpath                  --disable-rpath-install                  --bundled-libraries=NONE                  --builtin-libraries=replace                  --with-modulesdir=/usr/lib/ldb/modules                  --with-privatelibdir=/usr/lib/ldb                  --with-libiconv=/tmp/tmpd3a7lvf6/tmp/work/core2-32-oe-linux/libldb/2.8.2/recipe-sysroot/usr                ",
             "description": "",
             "filename": "libldb_2.8.2.bb",
             "filepath": "recipes-support/libldb",
@@ -3147,7 +3147,7 @@
             "section": "libs",
             "srcrev": "",
             "summary": "Hierarchical, reference counted memory pool system with destructors",
-            "updated": "2026-05-28T00:05:17+0000"
+            "updated": "2026-11-24T01:11:10+0000"
         },
         {
             "bbclassextend": "",
@@ -3354,7 +3354,7 @@
             "section": "net",
             "srcrev": "f392168771570b0fdc104c38dea6bbc2ce585710",
             "summary": "Combined traceroute and ping utility",
-            "updated": "2026-05-28T00:05:19+0000"
+            "updated": "2026-11-24T01:11:10+0000"
         },
         {
             "bbclassextend": "",
@@ -3469,7 +3469,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Lightweight http(s) proxy daemon",
-            "updated": "2026-05-28T00:05:20+0000"
+            "updated": "2026-11-24T01:11:13+0000"
         },
         {
             "bbclassextend": "",
@@ -3521,7 +3521,7 @@
             "bbclassextend": "",
             "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "",
-            "configopts": "--with-libexpat=/tmp/tmptirtoy1m/tmp/work/core2-32-oe-linux/unbound/1.24.2/recipe-sysroot/usr                 --disable-rpath --with-ssl=/tmp/tmptirtoy1m/tmp/work/core2-32-oe-linux/unbound/1.24.2/recipe-sysroot/usr                 --enable-largefile --disable-static   --disable-dnscrypt --enable-systemd",
+            "configopts": "--with-libexpat=/tmp/tmpd3a7lvf6/tmp/work/core2-32-oe-linux/unbound/1.24.2/recipe-sysroot/usr                 --disable-rpath --with-ssl=/tmp/tmpd3a7lvf6/tmp/work/core2-32-oe-linux/unbound/1.24.2/recipe-sysroot/usr                 --enable-largefile --disable-static   --disable-dnscrypt --enable-systemd",
             "description": "Unbound's design is a set of modular components which incorporate \tfeatures including enhanced security (DNSSEC) validation, Internet Protocol \tVersion 6 (IPv6), and a client resolver library API as an integral part of the \tarchitecture",
             "filename": "unbound_1.24.2.bb",
             "filepath": "recipes-support/unbound",
@@ -3538,7 +3538,7 @@
             "section": "net",
             "srcrev": "f6269baa605d31859f28770e01a24e3677e5f82c",
             "summary": "Unbound is a validating, recursive, and caching DNS resolver",
-            "updated": "2026-05-28T00:05:21+0000"
+            "updated": "2026-11-24T01:11:13+0000"
         },
         {
             "bbclassextend": "",
@@ -3722,7 +3722,7 @@
             "section": "net",
             "srcrev": "",
             "summary": "iftop does for network usage what top(1) does for CPU usage",
-            "updated": "2026-05-28T00:05:22+0000"
+            "updated": "2026-11-24T01:11:10+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -3860,7 +3860,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "a fast file copy tool for LANs",
-            "updated": "2026-05-28T00:05:24+0000"
+            "updated": "2026-11-24T01:11:11+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -4004,9 +4004,9 @@
             "bbclassextend": "",
             "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "",
-            "configopts": " --disable-static \t         --disable-rpath \t         --disable-static  --with-memcached=/tmp/tmptirtoy1m/tmp/work/core2-32-oe-linux/pgpool2/4.6.4/recipe-sysroot/usr/include/libmemcachedutil-1.0 --with-openssl --with-pgsql-includedir=/tmp/tmptirtoy1m/tmp/work/core2-32-oe-linux/pgpool2/4.6.4/recipe-sysroot/usr/include/postgresql",
+            "configopts": " --disable-static \t         --disable-rpath \t         --disable-static  --with-memcached=/tmp/tmpd3a7lvf6/tmp/work/core2-32-oe-linux/pgpool2/4.6.6/recipe-sysroot/usr/include/libmemcachedutil-1.0 --with-openssl --with-pgsql-includedir=/tmp/tmpd3a7lvf6/tmp/work/core2-32-oe-linux/pgpool2/4.6.6/recipe-sysroot/usr/include/postgresql",
             "description": "Pgpool-II is a middleware that works between PostgreSQL                servers and a PostgreSQL database client. It is distributed                under a license similar to BSD and MIT. It provides the                following features.",
-            "filename": "pgpool2_4.6.4.bb",
+            "filename": "pgpool2_4.6.6.bb",
             "filepath": "recipes-support/pgpool2",
             "homepage": "https://pgpool.net",
             "id": 2431908,
@@ -4017,11 +4017,11 @@
             "pn": "pgpool2",
             "pr": "r0",
             "provides": "pgpool2 ",
-            "pv": "4.6.4",
+            "pv": "4.6.6",
             "section": "base",
             "srcrev": "",
             "summary": "A language independent connection pool server for PostgreSQL.",
-            "updated": "2026-05-28T00:05:25+0000"
+            "updated": "2026-11-24T01:11:12+0000"
         },
         {
             "bbclassextend": "",
@@ -4159,7 +4159,7 @@
             "section": "console/network",
             "srcrev": "dad1033640f249fa4994f976cf6ee96826c15702",
             "summary": "Ncurses SIP Messages flow viewer",
-            "updated": "2026-05-28T00:05:27+0000"
+            "updated": "2026-11-24T01:11:12+0000"
         },
         {
             "bbclassextend": "",
@@ -4259,7 +4259,7 @@
             "bugtracker": "",
             "configopts": " --disable-plugin-auth-pam IPROUTE=/usr/sbin/ip SYSTEMD_UNIT_DIR=/usr/lib/systemd/system                  TMPFILES_DIR=/usr/lib/tmpfiles.d                  --disable-static  --disable-dco --enable-iproute2 --disable-selinux --enable-systemd",
             "description": "",
-            "filename": "openvpn_2.7.0.bb",
+            "filename": "openvpn_2.7.5.bb",
             "filepath": "recipes-support/openvpn",
             "homepage": "https://openvpn.net/",
             "id": 2431919,
@@ -4270,11 +4270,11 @@
             "pn": "openvpn",
             "pr": "r0",
             "provides": "openvpn ",
-            "pv": "2.7.0",
+            "pv": "2.7.5",
             "section": "net",
             "srcrev": "",
             "summary": "A full-featured SSL VPN solution via tun device.",
-            "updated": "2026-09-01T14:09:58+0000"
+            "updated": "2026-11-24T01:11:12+0000"
         },
         {
             "bbclassextend": "",
@@ -4412,7 +4412,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Dynamic firewall daemon with a D-Bus interface",
-            "updated": "2026-09-01T14:09:57+0000"
+            "updated": "2026-11-24T01:11:04+0000"
         },
         {
             "bbclassextend": "",
@@ -4696,7 +4696,7 @@
             "bugtracker": "",
             "configopts": " --enable-largefile INSTALL=install --disable-static   --disable-facl  --disable-auth-file  --disable-cap  --disable-crtls  --disable-curses --disable-ncurses  --disable-dso  --without-getopt --enable-ipv6  --disable-nls  --disable-openssl  --disable-auth-pam  --disable-pcre  --disable-sendfile --enable-shadow  --disable-sia --enable-static=yes  --disable-strip",
             "description": "",
-            "filename": "proftpd_1.3.9c.bb",
+            "filename": "proftpd_1.3.9d.bb",
             "filepath": "recipes-daemons/proftpd",
             "homepage": "http://www.proftpd.org",
             "id": 2431938,
@@ -4707,11 +4707,11 @@
             "pn": "proftpd",
             "pr": "r0",
             "provides": "proftpd ",
-            "pv": "1.3.9c",
+            "pv": "1.3.9d",
             "section": "net",
-            "srcrev": "78a1bea439969913d7002bfb16ee7f0f60e262b4",
+            "srcrev": "f59f248e26bdfa514443e42bf72a145641df635d",
             "summary": "Secure and configurable FTP server",
-            "updated": "2026-08-17T15:08:09+0000"
+            "updated": "2026-11-24T01:11:07+0000"
         },
         {
             "bbclassextend": "",
@@ -4719,7 +4719,7 @@
             "bugtracker": "",
             "configopts": " --with-default-user=squid                  --sysconfdir=/etc/squid                  --with-logdir=/var/log/squid                  'PERL=/usr/bin/env perl'                  --disable-esi  --disable-static  --enable-auth-basic='DB SASL LDAP ' --enable-ipv6  --without-netfilter-conntrack --with-openssl=no --with-systemd --enable-url-rewrite-helpers --disable-strict-error-checking",
             "description": "A fully-featured http proxy and web-cache daemon for Linux. Squid offers a rich access control, authorization and logging environment to develop web proxy and content serving applications. Squid offers a rich set of traffic optimization options, most of which are enabled by default for simpler installation and high performance. ",
-            "filename": "squid_7.5.bb",
+            "filename": "squid_7.7.bb",
             "filepath": "recipes-daemons/squid",
             "homepage": "http://www.squid-cache.org",
             "id": 2431939,
@@ -4730,11 +4730,11 @@
             "pn": "squid",
             "pr": "r0",
             "provides": "squid ",
-            "pv": "7.5",
+            "pv": "7.7",
             "section": "web",
             "srcrev": "",
             "summary": "A fully-featured http proxy and web-cache daemon for Linux",
-            "updated": "2026-05-28T00:05:33+0000"
+            "updated": "2026-11-24T01:11:08+0000"
         },
         {
             "bbclassextend": "",
@@ -4880,7 +4880,7 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "Postfix is Wietse Venema's mail server that started life at IBM research as an alternative to the widely-used Sendmail program. Postfix attempts to be fast, easy to administer, and secure. The outsidei has a definite Sendmail-ish flavor, but the inside is completely different.",
-            "filename": "postfix_3.10.13.bb",
+            "filename": "postfix_3.10.14.bb",
             "filepath": "recipes-daemons/postfix",
             "homepage": "http://www.postfix.org",
             "id": 2431946,
@@ -4891,11 +4891,11 @@
             "pn": "postfix",
             "pr": "r0",
             "provides": "postfix ",
-            "pv": "3.10.13",
+            "pv": "3.10.14",
             "section": "mail",
             "srcrev": "",
             "summary": "Postfix Mail Transport Agent",
-            "updated": "2026-09-01T14:09:57+0000"
+            "updated": "2026-11-24T01:11:07+0000"
         },
         {
             "bbclassextend": "",
@@ -5056,7 +5056,7 @@
             "section": "console/network",
             "srcrev": "a13961110b8238d2d8ea577c1fb7592ba3017ad8",
             "summary": "Open source iec61850 implementation",
-            "updated": "2026-05-28T00:05:44+0000"
+            "updated": "2026-11-24T01:11:05+0000"
         },
         {
             "bbclassextend": "",
@@ -5131,7 +5131,7 @@
             "bbclassextend": "",
             "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "",
-            "configopts": " --enable-fhs                  --with-piddir=/run                  --with-sockets-dir=/run/samba                  --with-modulesdir=/usr/lib/samba                  --with-privatelibdir=/usr/lib/samba                  --with-lockdir=/var/lib/samba                  --with-cachedir=/var/lib/samba                  --disable-rpath-install                  --disable-rpath                  --with-shared-modules=idmap_ad,idmap_rid,idmap_adex,idmap_hash,idmap_tdb2,pdb_tdbsam,pdb_ldap,pdb_ads,pdb_smbpasswd,pdb_wbc_sam,pdb_samba4,auth_unix,auth_wbc,auth_server,auth_netlogond,auth_script,auth_samba4                  --bundled-libraries=heimdal,libquic,NONE                  --disable-glusterfs                  --with-cluster-support                  --with-profiling-data                  --with-libiconv=/tmp/tmp_pg25knu/tmp/work/core2-32-oe-linux/samba/4.23.11/recipe-sysroot/usr                  --with-pam --with-pammodulesdir=/usr/lib/security                  --pythondir=/usr/lib/python3.14/site-packages                 ",
+            "configopts": " --enable-fhs                  --with-piddir=/run                  --with-sockets-dir=/run/samba                  --with-modulesdir=/usr/lib/samba                  --with-privatelibdir=/usr/lib/samba                  --with-lockdir=/var/lib/samba                  --with-cachedir=/var/lib/samba                  --disable-rpath-install                  --disable-rpath                  --with-shared-modules=idmap_ad,idmap_rid,idmap_adex,idmap_hash,idmap_tdb2,pdb_tdbsam,pdb_ldap,pdb_ads,pdb_smbpasswd,pdb_wbc_sam,pdb_samba4,auth_unix,auth_wbc,auth_server,auth_netlogond,auth_script,auth_samba4                  --bundled-libraries=heimdal,libquic,NONE                  --disable-glusterfs                  --with-cluster-support                  --with-profiling-data                  --with-libiconv=/tmp/tmpd3a7lvf6/tmp/work/core2-32-oe-linux/samba/4.23.11/recipe-sysroot/usr                  --with-pam --with-pammodulesdir=/usr/lib/security                  --pythondir=/usr/lib/python3.14/site-packages                 ",
             "description": "",
             "filename": "samba_4.23.11.bb",
             "filepath": "recipes-connectivity/samba",
@@ -5148,7 +5148,7 @@
             "section": "console/network",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-09-01T14:09:57+0000"
+            "updated": "2026-11-24T01:11:06+0000"
         },
         {
             "bbclassextend": "",
@@ -5447,7 +5447,7 @@
             "section": "base",
             "srcrev": "b6ef58f4c4c7fbe90fd1065bccf45b143345f1a6",
             "summary": "Civetweb embedded web server",
-            "updated": "2026-05-28T00:05:49+0000"
+            "updated": "2026-11-24T01:11:04+0000"
         },
         {
             "bbclassextend": "",
@@ -5547,7 +5547,7 @@
             "bugtracker": "",
             "configopts": " -DNN_ENABLE_DOC=OFF                   -DNN_TESTS=ON                  ",
             "description": "nanomsg is a socket library that provides several common communication patterns. It aims to make the networking layer fast, scalable, and easy to use. Implemented in C, it works on a wide range of operating systems with no further dependencies.",
-            "filename": "nanomsg_1.2.2.bb",
+            "filename": "nanomsg_1.2.5.bb",
             "filepath": "recipes-connectivity/nanomsg",
             "homepage": "https://nanomsg.org/",
             "id": 2431975,
@@ -5558,11 +5558,11 @@
             "pn": "nanomsg",
             "pr": "r0",
             "provides": "nanomsg ",
-            "pv": "1.2.2",
+            "pv": "1.2.5",
             "section": "libs/networking",
-            "srcrev": "ccd7f20c1b756f7041598383baffcdc326246db7",
+            "srcrev": "85856cb785ba6dd38c5e9757298a54d1bca55580",
             "summary": "nanomsg socket library",
-            "updated": "2026-05-28T00:05:51+0000"
+            "updated": "2026-11-24T01:11:05+0000"
         },
         {
             "bbclassextend": "",
@@ -5608,7 +5608,7 @@
             "section": "libs/networking",
             "srcrev": "84aa701f42968bf536141a24e826da66963b571a",
             "summary": "nanomsg-next-generation -- light-weight brokerless messaging",
-            "updated": "2026-05-28T00:05:51+0000"
+            "updated": "2026-11-24T01:11:05+0000"
         },
         {
             "bbclassextend": "",
@@ -5746,7 +5746,7 @@
             "section": "libs",
             "srcrev": "1d363f3adceba9d1478230ede476a37b0dcdef24",
             "summary": "wolfSSL Lightweight Embedded SSL/TLS Library",
-            "updated": "2026-05-28T00:05:53+0000"
+            "updated": "2026-11-24T01:11:07+0000"
         },
         {
             "bbclassextend": "",
@@ -5769,7 +5769,7 @@
             "section": "networking",
             "srcrev": "",
             "summary": "Lightweight UPnP IGD daemon",
-            "updated": "2026-05-28T00:05:53+0000"
+            "updated": "2026-11-24T01:11:05+0000"
         },
         {
             "bbclassextend": "",

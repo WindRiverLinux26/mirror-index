@@ -774,7 +774,7 @@
             "short_description": "Wind River Linux 10_26 Long Term Support",
             "sort_priority": 4,
             "update_environment": null,
-            "updated": "2026-10-14T00:10:08+0000",
+            "updated": "2026-11-23T23:11:06+0000",
             "updates_enabled": true
         }
     ],
@@ -787,10 +787,10 @@
             "id": 1075067,
             "layer": 1,
             "local_path": "",
-            "updated": "2026-10-10T14:10:56+0000",
-            "vcs_last_commit": "2026-10-10T07:10:34+0000",
-            "vcs_last_fetch": "2026-10-10T14:10:56+0000",
-            "vcs_last_rev": "2acc0d0060bf962d486c867c1d40f2cb0267190b",
+            "updated": "2026-11-24T01:11:53+0000",
+            "vcs_last_commit": "2026-11-14T12:11:36+0000",
+            "vcs_last_fetch": "2026-11-24T01:11:53+0000",
+            "vcs_last_rev": "822906eba18160cfdaef05685c7f4fc48306c854",
             "vcs_subdir": "meta",
             "version": "15",
             "yp_compatible_version": 44226
@@ -802,10 +802,10 @@
             "id": 1075078,
             "layer": 7,
             "local_path": "",
-            "updated": "2026-09-01T14:09:46+0000",
-            "vcs_last_commit": "2026-08-27T15:08:38+0000",
-            "vcs_last_fetch": "2026-09-01T14:09:46+0000",
-            "vcs_last_rev": "3a2e1f9649b2b13a4bef311ee17bb2ad1ac5fc19",
+            "updated": "2026-11-24T01:11:37+0000",
+            "vcs_last_commit": "2026-11-15T14:11:29+0000",
+            "vcs_last_fetch": "2026-11-24T01:11:37+0000",
+            "vcs_last_rev": "54fdef5eaadb7e1a0f34b9f793b41ba8d23fe2f0",
             "vcs_subdir": "meta-oe",
             "version": "1",
             "yp_compatible_version": 44228
@@ -1158,7 +1158,7 @@
             "section": "libs",
             "srcrev": "c859b25da02955fef659d658b8f324b5cde87be3",
             "summary": "",
-            "updated": "2026-05-28T00:05:54+0000"
+            "updated": "2026-11-24T01:11:22+0000"
         },
         {
             "bbclassextend": " native nativesdk",
@@ -1204,7 +1204,7 @@
             "section": "base",
             "srcrev": "445880108a1d171f755ff6ac77e03fbebbb23729",
             "summary": "MessagePack implementation for C and C++",
-            "updated": "2026-05-28T00:05:54+0000"
+            "updated": "2026-11-24T01:11:24+0000"
         },
         {
             "bbclassextend": "",
@@ -1388,7 +1388,7 @@
             "section": "libs",
             "srcrev": "",
             "summary": "Abseil is a cpp library like STL",
-            "updated": "2026-05-28T00:05:56+0000"
+            "updated": "2026-11-24T01:11:22+0000"
         },
         {
             "bbclassextend": "",
@@ -1626,7 +1626,7 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "nodeJS Evented I/O for V8 JavaScript",
-            "filename": "nodejs_22.23.2.bb",
+            "filename": "nodejs_22.23.4.bb",
             "filepath": "recipes-devtools/nodejs",
             "homepage": "http://nodejs.org",
             "id": 2429023,
@@ -1637,11 +1637,11 @@
             "pn": "nodejs",
             "pr": "r0",
             "provides": "nodejs ",
-            "pv": "22.23.2",
+            "pv": "22.23.4",
             "section": "base",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-08-25T14:08:22+0000"
+            "updated": "2026-11-24T01:11:24+0000"
         },
         {
             "bbclassextend": "",
@@ -1900,7 +1900,7 @@
             "bbclassextend": "native nativesdk",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "     -DgRPC_CARES_PROVIDER=package     -DgRPC_ZLIB_PROVIDER=package     -DgRPC_SSL_PROVIDER=package     -DgRPC_PROTOBUF_PROVIDER=package     -D_gRPC_PROTOBUF_PROTOC_EXECUTABLE=/tmp/tmp4sbo8res/tmp/work/core2-32-oe-linux/grpc/1.80.0/recipe-sysroot-native/usr/bin/protoc     -DgRPC_ABSL_PROVIDER=package     -DgRPC_RE2_PROVIDER=package     -DgRPC_INSTALL=ON     -DCMAKE_CROSSCOMPILING=ON     -DgRPC_INSTALL_LIBDIR=lib     -DgRPC_INSTALL_CMAKEDIR=lib/cmake/grpc       -DgRPC_BUILD_GRPC_CPP_PLUGIN=ON -DgRPC_BUILD_GRPC_CSHARP_PLUGIN=OFF -DgRPC_BUILD_GRPC_NODE_PLUGIN=OFF -DgRPC_BUILD_GRPC_OBJECTIVE_C_PLUGIN=OFF -DgRPC_BUILD_GRPC_PHP_PLUGIN=OFF -DgRPC_USE_PROTO_LITE=OFF -DgRPC_BUILD_GRPC_PYTHON_PLUGIN=OFF -DgRPC_BUILD_GRPC_RUBY_PLUGIN=OFF -DBUILD_SHARED_LIBS=ON",
+            "configopts": "     -DgRPC_CARES_PROVIDER=package     -DgRPC_ZLIB_PROVIDER=package     -DgRPC_SSL_PROVIDER=package     -DgRPC_PROTOBUF_PROVIDER=package     -D_gRPC_PROTOBUF_PROTOC_EXECUTABLE=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/grpc/1.80.0/recipe-sysroot-native/usr/bin/protoc     -DgRPC_ABSL_PROVIDER=package     -DgRPC_RE2_PROVIDER=package     -DgRPC_INSTALL=ON     -DCMAKE_CROSSCOMPILING=ON     -DgRPC_INSTALL_LIBDIR=lib     -DgRPC_INSTALL_CMAKEDIR=lib/cmake/grpc       -DgRPC_BUILD_GRPC_CPP_PLUGIN=ON -DgRPC_BUILD_GRPC_CSHARP_PLUGIN=OFF -DgRPC_BUILD_GRPC_NODE_PLUGIN=OFF -DgRPC_BUILD_GRPC_OBJECTIVE_C_PLUGIN=OFF -DgRPC_BUILD_GRPC_PHP_PLUGIN=OFF -DgRPC_USE_PROTO_LITE=OFF -DgRPC_BUILD_GRPC_PYTHON_PLUGIN=OFF -DgRPC_BUILD_GRPC_RUBY_PLUGIN=OFF -DBUILD_SHARED_LIBS=ON",
             "description": "A high performance, open source, general-purpose RPC framework. Provides gRPC libraries for multiple languages written on top of shared C core library (C++, Node.js, Python, Ruby, Objective-C, PHP, C#)",
             "filename": "grpc_1.80.0.bb",
             "filepath": "recipes-devtools/grpc",
@@ -1917,7 +1917,7 @@
             "section": "libs",
             "srcrev": "f5e2d6e856176c2f6b7691032adfefe21e5f64c1",
             "summary": "",
-            "updated": "2026-08-17T15:08:09+0000"
+            "updated": "2026-11-24T01:11:23+0000"
         },
         {
             "bbclassextend": "native",
@@ -2814,7 +2814,7 @@
             "section": "utils",
             "srcrev": "4467af7068b1bcd7f882defff6e7ea674c5357f4",
             "summary": "Lightweight and flexible command-line JSON processor",
-            "updated": "2026-09-01T14:09:39+0000"
+            "updated": "2026-11-24T01:11:24+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -2998,7 +2998,7 @@
             "section": "base",
             "srcrev": "538273cfd53720a10e34a3d80d3779b607e1ac26",
             "summary": "",
-            "updated": "2026-05-28T00:05:14+0000"
+            "updated": "2026-11-24T01:11:25+0000"
         },
         {
             "bbclassextend": "native",
@@ -3090,13 +3090,13 @@
             "section": "devel/lib",
             "srcrev": "1653ec964730ec7d9892a08a1695ada6d20f5196",
             "summary": "FlatCC FlatBuffers in C for C",
-            "updated": "2026-05-28T00:05:16+0000"
+            "updated": "2026-11-24T01:11:23+0000"
         },
         {
             "bbclassextend": "",
             "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "",
-            "configopts": "--with-ssl=/tmp/tmp4sbo8res/tmp/work/core2-32-oe-linux/ldns/1.9.2/recipe-sysroot/usr --disable-static  --without-drill",
+            "configopts": "--with-ssl=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/ldns/1.9.2/recipe-sysroot/usr --disable-static  --without-drill",
             "description": "",
             "filename": "ldns_1.9.2.bb",
             "filepath": "recipes-devtools/ldns",
@@ -3113,7 +3113,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "LDNS is a DNS library that facilitates DNS tool programming",
-            "updated": "2026-08-17T15:08:10+0000"
+            "updated": "2026-11-24T01:11:24+0000"
         },
         {
             "bbclassextend": "",
@@ -3182,15 +3182,15 @@
             "section": "libs",
             "srcrev": "e082c947e7f7b14240195d55c060a6e1eda1b0a1",
             "summary": "EditorConfig helps maintain consistent coding styles across various editors and IDEs.",
-            "updated": "2026-05-28T00:05:16+0000"
+            "updated": "2026-11-24T01:11:23+0000"
         },
         {
             "bbclassextend": "native",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "--enable-mbstring                 --enable-fpm                 --with-libdir=lib                 --with-gettext=/tmp/tmpmvax_hpw/tmp/work/core2-32-oe-linux/php/8.5.9/recipe-sysroot/usr/lib/..                 --with-zlib=/tmp/tmpmvax_hpw/tmp/work/core2-32-oe-linux/php/8.5.9/recipe-sysroot/usr/lib/..                 --with-iconv=/tmp/tmpmvax_hpw/tmp/work/core2-32-oe-linux/php/8.5.9/recipe-sysroot/usr/lib/..                 --with-bz2=/tmp/tmpmvax_hpw/tmp/work/core2-32-oe-linux/php/8.5.9/recipe-sysroot/usr                 --with-config-file-path=/etc/php/apache2-php8                 ac_cv_c_bigendian_php=no                 ac_cv_path_PROG_SENDMAIL=sendmail                 --enable-sockets                        --enable-pcntl                        --enable-shared                        --disable-rpath                        --with-pic                        --libdir=/usr/lib/php8   --disable-static  --enable-ipv6  --disable-mbregex --with-mysqli=mysqlnd                         --with-pdo-mysql=mysqlnd                          --with-openssl --without-pgsql  --disable-soap --with-sqlite3=/tmp/tmpmvax_hpw/tmp/work/core2-32-oe-linux/php/8.5.9/recipe-sysroot/usr/lib/..                           --with-pdo-sqlite=/tmp/tmpmvax_hpw/tmp/work/core2-32-oe-linux/php/8.5.9/recipe-sysroot/usr/lib/..                            --with-valgrind=no --enable-nls",
+            "configopts": "--enable-mbstring                 --enable-fpm                 --with-libdir=lib                 --with-gettext=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/php/8.5.12/recipe-sysroot/usr/lib/..                 --with-zlib=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/php/8.5.12/recipe-sysroot/usr/lib/..                 --with-iconv=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/php/8.5.12/recipe-sysroot/usr/lib/..                 --with-bz2=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/php/8.5.12/recipe-sysroot/usr                 --with-config-file-path=/etc/php/apache2-php8                 ac_cv_c_bigendian_php=no                 ac_cv_path_PROG_SENDMAIL=sendmail                 --enable-sockets                        --enable-pcntl                        --enable-shared                        --disable-rpath                        --with-pic                        --libdir=/usr/lib/php8   --disable-static  --enable-ipv6  --disable-mbregex --with-mysqli=mysqlnd                         --with-pdo-mysql=mysqlnd                          --with-openssl --without-pgsql  --disable-soap --with-sqlite3=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/php/8.5.12/recipe-sysroot/usr/lib/..                           --with-pdo-sqlite=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/php/8.5.12/recipe-sysroot/usr/lib/..                            --with-valgrind=no --enable-nls",
             "description": "",
-            "filename": "php_8.5.9.bb",
+            "filename": "php_8.5.12.bb",
             "filepath": "recipes-devtools/php",
             "homepage": "https://www.php.net",
             "id": 2429091,
@@ -3201,11 +3201,11 @@
             "pn": "php",
             "pr": "r0",
             "provides": "php ",
-            "pv": "8.5.9",
+            "pv": "8.5.12",
             "section": "console/network",
             "srcrev": "",
             "summary": "A server-side, HTML-embedded scripting language",
-            "updated": "2026-08-25T14:08:22+0000"
+            "updated": "2026-11-24T01:11:25+0000"
         },
         {
             "bbclassextend": "native",
@@ -3435,7 +3435,7 @@
             "section": "libs",
             "srcrev": "",
             "summary": "The Perl Database Interface",
-            "updated": "2026-08-25T14:08:22+0000"
+            "updated": "2026-11-24T01:11:25+0000"
         },
         {
             "bbclassextend": "",
@@ -3786,7 +3786,7 @@
             "bbclassextend": "native nativesdk",
             "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "",
-            "configopts": "     -DBUILD_TESTING=OFF  ",
+            "configopts": "     -DBUILD_TESTING=OFF     -DCMAKE_POSITION_INDEPENDENT_CODE=ON  ",
             "description": "Cap\u2019n Proto is an insanely fast data interchange format and capability-based RPC system. ",
             "filename": "capnproto_1.4.0.bb",
             "filepath": "recipes-devtools/capnproto",
@@ -3803,7 +3803,7 @@
             "section": "console/tools",
             "srcrev": "8b892a8a11a632f5d52b877a49728808a142379a",
             "summary": "Cap'n Proto serialization/RPC system",
-            "updated": "2026-05-28T00:05:23+0000"
+            "updated": "2026-11-24T01:11:22+0000"
         },
         {
             "bbclassextend": "native",
@@ -4436,7 +4436,7 @@
             "filepath": "recipes-bsp/fwupd",
             "homepage": "",
             "id": 2429145,
-            "inherits": "bash-completion gcc gcc-native gi-docgen gobject-introspection gobject-introspection-data manpages meson meson-routines pkgconfig ptest python3-dir python3native qemu siteinfo systemd vala",
+            "inherits": "bash-completion gcc gcc-native gi-docgen gobject-introspection gobject-introspection-data manpages meson meson-routines pkgconfig ptest python3-dir python3native qemu siteinfo systemd useradd useradd_base vala",
             "layerbranch": 1075078,
             "license": "LGPL-2.1-or-later",
             "pe": "",
@@ -4447,13 +4447,13 @@
             "section": "base",
             "srcrev": "",
             "summary": "A simple daemon to allow session software to update firmware",
-            "updated": "2026-05-28T00:05:29+0000"
+            "updated": "2026-11-24T01:11:17+0000"
         },
         {
             "bbclassextend": "",
             "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "",
-            "configopts": "                   -Defi-includedir=/tmp/tmp1mib_x95/tmp/work/core2-32-oe-linux/fwupd-efi/1.8/recipe-sysroot/usr/include/efi                   -Defi-libdir=/tmp/tmp1mib_x95/tmp/work/core2-32-oe-linux/fwupd-efi/1.8/recipe-sysroot/usr/lib                   -Defi_sbat_distro_id=''                   -Defi_sbat_distro_summary='OpenEmbedded'                   -Defi_sbat_distro_url=''                   -Defi_sbat_distro_pkgname='fwupd-efi'                   -Defi_sbat_distro_version='1.8'                   ",
+            "configopts": "                   -Defi-includedir=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/fwupd-efi/1.8/recipe-sysroot/usr/include/efi                   -Defi-libdir=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/fwupd-efi/1.8/recipe-sysroot/usr/lib                   -Defi_sbat_distro_id=''                   -Defi_sbat_distro_summary='OpenEmbedded'                   -Defi_sbat_distro_url=''                   -Defi_sbat_distro_pkgname='fwupd-efi'                   -Defi_sbat_distro_version='1.8'                   ",
             "description": "",
             "filename": "fwupd-efi_1.8.bb",
             "filepath": "recipes-bsp/fwupd",
@@ -4470,7 +4470,7 @@
             "section": "base",
             "srcrev": "8572a93e81e7110b88445d1907fdd73982557347",
             "summary": "EFI executable for fwupd",
-            "updated": "2026-05-28T00:05:29+0000"
+            "updated": "2026-11-24T01:11:17+0000"
         },
         {
             "bbclassextend": "",
@@ -4639,7 +4639,7 @@
             "bugtracker": "",
             "configopts": " ",
             "description": "",
-            "filename": "faad2_2.11.2.bb",
+            "filename": "faad2_2.11.3.bb",
             "filepath": "recipes-multimedia/faad2",
             "homepage": "http://www.audiocoding.com/faad2.html",
             "id": 2429154,
@@ -4650,11 +4650,11 @@
             "pn": "faad2",
             "pr": "r0",
             "provides": "faad2 ",
-            "pv": "2.11.2+git",
+            "pv": "2.11.3",
             "section": "libs",
-            "srcrev": "673a22a3c7c33e96e2ff7aae7c4d2bc190dfbf92",
+            "srcrev": "6918ebb51b8f7e86278da15884bd7114e4b9661e",
             "summary": "An open source MPEG-4 and MPEG-2 AAC decoding library",
-            "updated": "2026-05-28T00:05:31+0000"
+            "updated": "2026-11-24T01:11:28+0000"
         },
         {
             "bbclassextend": "",
@@ -5045,7 +5045,7 @@
             "section": "multimedia",
             "srcrev": "41f6a645068483470267271e1d09966ca3b9f413",
             "summary": "Open Source multimedia player",
-            "updated": "2026-08-25T14:08:23+0000"
+            "updated": "2026-11-24T01:11:29+0000"
         },
         {
             "bbclassextend": "",
@@ -5758,7 +5758,7 @@
             "section": "libs",
             "srcrev": "",
             "summary": "Apache Avro data serialization system.",
-            "updated": "2026-05-28T00:05:41+0000"
+            "updated": "2026-11-24T01:11:30+0000"
         },
         {
             "bbclassextend": "",
@@ -5804,7 +5804,7 @@
             "section": "libs",
             "srcrev": "4bef811283e0ec1658c60e09950bd5a1ddc92e4b",
             "summary": "The iniParser library is a simple C library offering INI file parsing services (both reading and writing).",
-            "updated": "2026-05-28T00:05:41+0000"
+            "updated": "2026-11-24T01:11:33+0000"
         },
         {
             "bbclassextend": "native",
@@ -6310,7 +6310,7 @@
             "section": "base",
             "srcrev": "e787ace6a203d483038a793fd58f958a2f9b48c1",
             "summary": "C library implementing the Javascript Object Signing and Encryption (JOSE)",
-            "updated": "2026-09-01T14:09:44+0000"
+            "updated": "2026-11-24T01:11:30+0000"
         },
         {
             "bbclassextend": "",
@@ -6402,7 +6402,7 @@
             "section": "libs",
             "srcrev": "a09fdd00416e53b6ed436df6ff14339a4f884601",
             "summary": "Multiplatform C library implementing the SSHv2 and SSHv1 protocol",
-            "updated": "2026-09-01T14:09:44+0000"
+            "updated": "2026-11-24T01:11:34+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -6500,9 +6500,9 @@
             "bbclassextend": "native nativesdk",
             "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "https://github.com/DMTF/libspdm/issues",
-            "configopts": "     -DARCH=ia32 \t-DTOOLCHAIN=NONE \t-DTARGET=Release \t-DCRYPTO=openssl \t-DENABLE_BINARY_BUILD=1 \t-DCOMPILED_LIBCRYPTO_PATH=/usr/lib \t-DCOMPILED_LIBSSL_PATH=/usr/lib \t-DDISABLE_TESTS=1 \t-DDISABLE_EDDSA=1 \t-DCMAKE_C_FLAGS='\t -m32 -march=core2 -mtune=core2 -msse3 -mfpmath=sse -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security  --sysroot=/tmp/tmp1mib_x95/tmp/work/core2-32-oe-linux/libspdm/3.8.2/recipe-sysroot  -O2 -g -fcanon-prefix-map  -ffile-prefix-map=/tmp/tmp1mib_x95/tmp/work/core2-32-oe-linux/libspdm/3.8.2/sources/libspdm-3.8.2=/usr/src/debug/libspdm/3.8.2  -ffile-prefix-map=/tmp/tmp1mib_x95/tmp/work/core2-32-oe-linux/libspdm/3.8.2/build=/usr/src/debug/libspdm/3.8.2  -ffile-prefix-map=/tmp/tmp1mib_x95/tmp/work/core2-32-oe-linux/libspdm/3.8.2/recipe-sysroot=  -ffile-prefix-map=/tmp/tmp1mib_x95/tmp/work/core2-32-oe-linux/libspdm/3.8.2/recipe-sysroot-native=  -pipe \t-DLIBSPDM_ENABLE_CAPABILITY_EVENT_CAP=0 \t-DLIBSPDM_ENABLE_CAPABILITY_MEL_CAP=0 \t-DLIBSPDM_ENABLE_CAPABILITY_GET_KEY_PAIR_INFO_CAP=0 \t-DLIBSPDM_ENABLE_CAPABILITY_SET_KEY_PAIR_INFO_CAP=0 \t-DLIBSPDM_HAL_PASS_SPDM_CONTEXT=1         -DLIBSPDM_ENABLE_CAPABILITY_ENDPOINT_INFO_CAP=0 \t -fPIE' \t ",
+            "configopts": "     -DARCH=ia32 \t-DTOOLCHAIN=NONE \t-DTARGET=Release \t-DCRYPTO=openssl \t-DENABLE_BINARY_BUILD=1 \t-DCOMPILED_LIBCRYPTO_PATH=/usr/lib \t-DCOMPILED_LIBSSL_PATH=/usr/lib \t-DDISABLE_TESTS=1 \t-DDISABLE_EDDSA=1 \t-DCMAKE_C_FLAGS='\t -m32 -march=core2 -mtune=core2 -msse3 -mfpmath=sse -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security  --sysroot=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/libspdm/3.8.3/recipe-sysroot  -O2 -g -fcanon-prefix-map  -ffile-prefix-map=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/libspdm/3.8.3/sources/libspdm-3.8.3=/usr/src/debug/libspdm/3.8.3  -ffile-prefix-map=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/libspdm/3.8.3/build=/usr/src/debug/libspdm/3.8.3  -ffile-prefix-map=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/libspdm/3.8.3/recipe-sysroot=  -ffile-prefix-map=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/libspdm/3.8.3/recipe-sysroot-native=  -pipe \t-DLIBSPDM_ENABLE_CAPABILITY_EVENT_CAP=0 \t-DLIBSPDM_ENABLE_CAPABILITY_MEL_CAP=0 \t-DLIBSPDM_ENABLE_CAPABILITY_GET_KEY_PAIR_INFO_CAP=0 \t-DLIBSPDM_ENABLE_CAPABILITY_SET_KEY_PAIR_INFO_CAP=0 \t-DLIBSPDM_HAL_PASS_SPDM_CONTEXT=1         -DLIBSPDM_ENABLE_CAPABILITY_ENDPOINT_INFO_CAP=0 \t -fPIE' \t ",
             "description": "libspdm is a reference implementation of the DMTF\u2019s Security Protocols and Data Models (SPDM). This is used to enable authentication, attestation and key exchange to assist in providing infrastructure security enablement",
-            "filename": "libspdm_3.8.2.bb",
+            "filename": "libspdm_3.8.3.bb",
             "filepath": "recipes-support/libspdm",
             "homepage": "https://github.com/DMTF/libspdm",
             "id": 2429235,
@@ -6513,11 +6513,11 @@
             "pn": "libspdm",
             "pr": "r0",
             "provides": "libspdm ",
-            "pv": "3.8.2",
+            "pv": "3.8.3",
             "section": "base",
-            "srcrev": "f55cf6d48ec69b4ac60a63903e9c6a2cb0fd155d",
+            "srcrev": "98253fee253c9e0b4313e64b373af3c7614c90e5",
             "summary": "DMTF's Reference Implementation of SPDM",
-            "updated": "2026-05-28T00:05:57+0000"
+            "updated": "2026-11-24T01:11:34+0000"
         },
         {
             "bbclassextend": "",
@@ -6954,7 +6954,7 @@
             "section": "base",
             "srcrev": "bc623acf9e7488dc105e4b00069d57e303e2616b",
             "summary": "udisks provides dbus interfaces for disks and storage devices",
-            "updated": "2026-05-28T00:05:10+0000"
+            "updated": "2026-11-24T01:11:36+0000"
         },
         {
             "bbclassextend": "",
@@ -7023,7 +7023,7 @@
             "section": "libs",
             "srcrev": "",
             "summary": "Little cms is a small-footprint, speed optimized color management engine",
-            "updated": "2026-05-28T00:05:12+0000"
+            "updated": "2026-11-24T01:11:33+0000"
         },
         {
             "bbclassextend": "",
@@ -7276,7 +7276,7 @@
             "section": "lib",
             "srcrev": "",
             "summary": "A library for Microsoft compression formats",
-            "updated": "2026-05-28T00:05:16+0000"
+            "updated": "2026-11-24T01:11:30+0000"
         },
         {
             "bbclassextend": " native nativesdk",
@@ -7759,7 +7759,7 @@
             "section": "base",
             "srcrev": "b74503e2dfbca8ef01c284d40aa77dc82be308b9",
             "summary": "Dool is a Python3 compatible fork of Dstat",
-            "updated": "2026-05-28T00:05:21+0000"
+            "updated": "2026-11-24T01:11:31+0000"
         },
         {
             "bbclassextend": "",
@@ -8242,7 +8242,7 @@
             "section": "libs/network",
             "srcrev": "",
             "summary": "FIDO 2.0 support library",
-            "updated": "2026-05-28T00:05:25+0000"
+            "updated": "2026-11-24T01:11:33+0000"
         },
         {
             "bbclassextend": "",
@@ -8265,7 +8265,7 @@
             "section": "libs/network",
             "srcrev": "",
             "summary": "FIDO 2.0 support library",
-            "updated": "2026-05-28T00:05:25+0000"
+            "updated": "2026-11-24T01:11:33+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -8449,7 +8449,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:27+0000"
+            "updated": "2026-11-24T01:11:31+0000"
         },
         {
             "bbclassextend": "",
@@ -8800,7 +8800,7 @@
             "bbclassextend": "",
             "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "",
-            "configopts": " --disable-static  --with-qt=no --with-qt3d=no                    --with-dstat-symlink=yes                     --with-infiniband=no                     --with-python=no                     --with-perl=no                     --with-python3=yes                     --with-pmdajson=no                      --with-perfevent=no                     --with-pmdabcc=yes                     --with-rundir=/tmp/tmp1mib_x95/tmp/work/x86_64-linux/pcp-native/6.3.8/recipe-sysroot-native/var/run                     --with-sysconfigdir=/tmp/tmp1mib_x95/tmp/work/x86_64-linux/pcp-native/6.3.8/recipe-sysroot-native/etc                     --with-logdir=/tmp/tmp1mib_x95/tmp/work/x86_64-linux/pcp-native/6.3.8/recipe-sysroot-native/var/log                     --with-docdir=/tmp/tmp1mib_x95/tmp/work/x86_64-linux/pcp-native/6.3.8/recipe-sysroot-native/usr/share/doc                     ",
+            "configopts": " --disable-static  --with-qt=no --with-qt3d=no                    --with-dstat-symlink=yes                     --with-infiniband=no                     --with-python=no                     --with-perl=no                     --with-python3=yes                     --with-pmdajson=no                      --with-perfevent=no                     --with-pmdabcc=yes                     --with-rundir=/tmp/tmp0boeh22r/tmp/work/x86_64-linux/pcp-native/6.3.8/recipe-sysroot-native/var/run                     --with-sysconfigdir=/tmp/tmp0boeh22r/tmp/work/x86_64-linux/pcp-native/6.3.8/recipe-sysroot-native/etc                     --with-logdir=/tmp/tmp0boeh22r/tmp/work/x86_64-linux/pcp-native/6.3.8/recipe-sysroot-native/var/log                     --with-docdir=/tmp/tmp0boeh22r/tmp/work/x86_64-linux/pcp-native/6.3.8/recipe-sysroot-native/usr/share/doc                     ",
             "description": "",
             "filename": "pcp-native_6.3.8.bb",
             "filepath": "recipes-support/pcp",
@@ -8817,7 +8817,7 @@
             "section": "Applications/System",
             "srcrev": "7b0943ade0bcecaf50ed4b4c2cc9084150420eff",
             "summary": "System-level performance monitoring and performance management",
-            "updated": "2026-05-28T00:05:30+0000"
+            "updated": "2026-11-24T01:11:35+0000"
         },
         {
             "bbclassextend": "",
@@ -8978,7 +8978,7 @@
             "section": "core",
             "srcrev": "",
             "summary": "VirtualBox Linux Guest Drivers",
-            "updated": "2026-09-01T14:09:46+0000"
+            "updated": "2026-11-24T01:11:36+0000"
         },
         {
             "bbclassextend": "",
@@ -9260,7 +9260,7 @@
             "bbclassextend": "native",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "-DOPENCV_EXTRA_MODULES_PATH=/tmp/tmp1mib_x95/tmp/work/core2-32-oe-linux/opencv/4.13.0/sources/opencv-4.13.0/contrib/modules     -DWITH_1394=OFF     -DENABLE_PRECOMPILED_HEADERS=OFF     -DCMAKE_SKIP_RPATH=ON     -DWITH_IPP=OFF     -DOPENCV_GENERATE_PKGCONFIG=ON     -DOPENCV_DOWNLOAD_PATH=/tmp/tmp1mib_x95/tmp/work/core2-32-oe-linux/opencv/4.13.0/downloads     -DOPENCV_ALLOW_DOWNLOADS=OFF     -DCPU_DISPATCH=SSE,SSE2,SSE3,SSSE3            -DX86=ON  -DWITH_OPENCLAMDBLAS=OFF -DWITH_OPENCLAMDFFT=OFF -DBUILD_opencv_dnn=OFF -DWITH_EIGEN=ON -DWITH_FASTCV=OFF -DBUILD_opencv_freetype=OFF -DWITH_ADE=ON -Dade_DIR=/tmp/tmp1mib_x95/tmp/work/core2-32-oe-linux/opencv/4.13.0/recipe-sysroot/usr/lib -DWITH_GPHOTO2=ON -DWITH_GSTREAMER=ON -DWITH_GTK=ON -DWITH_JASPER=OFF -DWITH_JPEG=ON -DWITH_FFMPEG=OFF -DWITH_LIBV4L=ON -DWITH_OPENCL=OFF -DWITH_OPENVINO=OFF -DWITH_PNG=ON -DPYTHON3_INCLUDE_PATH=/tmp/tmp1mib_x95/tmp/work/core2-32-oe-linux/opencv/4.13.0/recipe-sysroot/usr/include/python3.14 -DPYTHON3_NUMPY_INCLUDE_DIRS:PATH=/tmp/tmp1mib_x95/tmp/work/core2-32-oe-linux/opencv/4.13.0/recipe-sysroot/usr/lib/python3.14/site-packages/numpy/_core/include -DBUILD_EXAMPLES=ON -DINSTALL_BIN_EXAMPLES=ON -DINSTALL_PYTHON_EXAMPLES=ON -DWITH_TBB=ON -DBUILD_TESTS=OFF -DBUILD_opencv_text=OFF -DWITH_TIFF=ON -DWITH_V4L=ON",
+            "configopts": "-DOPENCV_EXTRA_MODULES_PATH=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/opencv/4.13.0/sources/opencv-4.13.0/contrib/modules     -DWITH_1394=OFF     -DENABLE_PRECOMPILED_HEADERS=OFF     -DCMAKE_SKIP_RPATH=ON     -DWITH_IPP=OFF     -DOPENCV_GENERATE_PKGCONFIG=ON     -DOPENCV_DOWNLOAD_PATH=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/opencv/4.13.0/downloads     -DOPENCV_ALLOW_DOWNLOADS=OFF     -DCPU_DISPATCH=SSE,SSE2,SSE3,SSSE3            -DX86=ON  -DWITH_OPENCLAMDBLAS=OFF -DWITH_OPENCLAMDFFT=OFF -DBUILD_opencv_dnn=OFF -DWITH_EIGEN=ON -DBUILD_opencv_freetype=OFF -DWITH_ADE=ON -Dade_DIR=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/opencv/4.13.0/recipe-sysroot/usr/lib -DWITH_GPHOTO2=ON -DWITH_GSTREAMER=ON -DWITH_GTK=ON -DWITH_JASPER=OFF -DWITH_JPEG=ON -DWITH_FFMPEG=OFF -DWITH_LIBV4L=ON -DWITH_OPENCL=OFF -DWITH_OPENVINO=OFF -DWITH_PNG=ON -DPYTHON3_INCLUDE_PATH=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/opencv/4.13.0/recipe-sysroot/usr/include/python3.14 -DPYTHON3_NUMPY_INCLUDE_DIRS:PATH=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/opencv/4.13.0/recipe-sysroot/usr/lib/python3.14/site-packages/numpy/_core/include -DBUILD_EXAMPLES=ON -DINSTALL_BIN_EXAMPLES=ON -DINSTALL_PYTHON_EXAMPLES=ON -DWITH_TBB=ON -DBUILD_TESTS=OFF -DBUILD_opencv_text=OFF -DWITH_TIFF=ON -DWITH_V4L=ON",
             "description": "",
             "filename": "opencv_4.13.0.bb",
             "filepath": "recipes-support/opencv",
@@ -9277,7 +9277,7 @@
             "section": "libs",
             "srcrev": "",
             "summary": "Opencv : The Open Computer Vision Library",
-            "updated": "2026-05-28T00:05:34+0000"
+            "updated": "2026-11-24T01:11:35+0000"
         },
         {
             "bbclassextend": "native",
@@ -9346,7 +9346,7 @@
             "section": "base",
             "srcrev": "3028b706908f81767d9b9c744a90778c28f57d61",
             "summary": "",
-            "updated": "2026-05-28T00:05:34+0000"
+            "updated": "2026-11-24T01:11:32+0000"
         },
         {
             "bbclassextend": "native",
@@ -9530,7 +9530,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Making color management just work",
-            "updated": "2026-08-25T14:08:24+0000"
+            "updated": "2026-11-24T01:11:31+0000"
         },
         {
             "bbclassextend": "",
@@ -9651,7 +9651,7 @@
             "bbclassextend": "native",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "-DCMAKE_CROSSCOMPILING_EMULATOR=/tmp/tmpmvax_hpw/tmp/work/core2-32-oe-linux/hdf5/2.0.0/qemuwrapper      -DHDF5_INSTALL_CMAKE_DIR=/usr/lib/cmake     -DCMAKE_INSTALL_PREFIX='/usr'     -DHDF5_INSTALL_LIB_DIR='lib'  ",
+            "configopts": "-DCMAKE_CROSSCOMPILING_EMULATOR=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/hdf5/2.0.0/qemuwrapper      -DHDF5_INSTALL_CMAKE_DIR=/usr/lib/cmake     -DCMAKE_INSTALL_PREFIX='/usr'     -DHDF5_INSTALL_LIB_DIR='lib'  ",
             "description": "Unique technology suite that makes possible the management of extremely large and complex data collections",
             "filename": "hdf5_2.0.0.bb",
             "filepath": "recipes-support/hdf5",
@@ -9668,7 +9668,7 @@
             "section": "libs",
             "srcrev": "",
             "summary": "Management suite for extremely large and complex data collections",
-            "updated": "2026-08-25T14:08:24+0000"
+            "updated": "2026-11-24T01:11:33+0000"
         },
         {
             "bbclassextend": "native",
@@ -9998,7 +9998,7 @@
             "bugtracker": "",
             "configopts": "  -Dtests=true -Dinstalled_tests=true",
             "description": "",
-            "filename": "xdg-dbus-proxy_0.1.7.bb",
+            "filename": "xdg-dbus-proxy_0.1.9.bb",
             "filepath": "recipes-support/xdg-dbus-proxy",
             "homepage": "https://github.com/flatpak/xdg-dbus-proxy",
             "id": 2429387,
@@ -10009,11 +10009,11 @@
             "pn": "xdg-dbus-proxy",
             "pr": "r0",
             "provides": "xdg-dbus-proxy ",
-            "pv": "0.1.7",
+            "pv": "0.1.9",
             "section": "base",
-            "srcrev": "6a170fa77e3cbecb48f9dd2478fe5c0a119eb467",
+            "srcrev": "72b40c8f6d9d585cfbdb249690724f740d207087",
             "summary": "xdg-dbus-proxy is a filtering proxy for D-Bus connections",
-            "updated": "2026-05-28T00:05:40+0000"
+            "updated": "2026-11-24T01:11:37+0000"
         },
         {
             "bbclassextend": "native",
@@ -10088,7 +10088,7 @@
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "     --enable-dynamic-linking     --disable-sub-streams     --disable-pacct     --localstatedir=/var/lib/syslog-ng     --sysconfdir=/etc/syslog-ng     --with-module-dir=/usr/lib/syslog-ng     --with-sysroot=/tmp/tmp1mib_x95/tmp/work/core2-32-oe-linux/syslog-ng/4.11.0/recipe-sysroot     --without-mongoc --disable-mongodb     --with-librabbitmq-client=no     --disable-python     --disable-java --disable-java-modules     --with-pidfile-dir=/var/run/syslog-ng  --disable-static  --disable-sql --disable-example-modules --disable-geoip --disable-http --enable-ipv6 --disable-json --disable-linux-caps --disable-native --disable-smtp --disable-spoof-source --disable-stomp --enable-systemd --with-systemdsystemunitdir=/usr/lib/systemd/system/ --enable-nls",
+            "configopts": "     --enable-dynamic-linking     --disable-sub-streams     --disable-pacct     --localstatedir=/var/lib/syslog-ng     --sysconfdir=/etc/syslog-ng     --with-module-dir=/usr/lib/syslog-ng     --with-sysroot=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/syslog-ng/4.11.0/recipe-sysroot     --without-mongoc --disable-mongodb     --with-librabbitmq-client=no     --disable-python     --disable-java --disable-java-modules     --with-pidfile-dir=/var/run/syslog-ng  --disable-static  --disable-sql --disable-example-modules --disable-geoip --disable-http --enable-ipv6 --disable-json --disable-linux-caps --disable-native --disable-smtp --disable-spoof-source --disable-stomp --enable-systemd --with-systemdsystemunitdir=/usr/lib/systemd/system/ --enable-nls",
             "description": "syslog-ng, as the name shows, is a syslogd replacement, but with new functionality for the new generation. The original syslogd allows messages only to be sorted based on priority/facility pairs; syslog-ng adds the possibility to filter based on message contents using regular expressions. The new configuration scheme is intuitive and powerful. Forwarding logs over TCP and remembering all forwarding hops makes it ideal for firewalled environments. ",
             "filename": "syslog-ng_4.11.0.bb",
             "filepath": "recipes-support/syslog-ng",
@@ -10105,7 +10105,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Alternative system logger daemon",
-            "updated": "2026-05-28T00:05:41+0000"
+            "updated": "2026-11-24T01:11:36+0000"
         },
         {
             "bbclassextend": "",
@@ -10343,7 +10343,7 @@
             "bugtracker": "",
             "configopts": "-DCARES_STATIC=OFF  -DCARES_BUILD_TESTS=ON",
             "description": "",
-            "filename": "c-ares_1.34.8.bb",
+            "filename": "c-ares_1.34.9.bb",
             "filepath": "recipes-support/c-ares",
             "homepage": "https://c-ares.org/",
             "id": 2429402,
@@ -10354,11 +10354,11 @@
             "pn": "c-ares",
             "pr": "r0",
             "provides": "c-ares ",
-            "pv": "1.34.8",
+            "pv": "1.34.9",
             "section": "libs",
             "srcrev": "",
             "summary": "c-ares is a C library that resolves names asynchronously.",
-            "updated": "2026-08-17T15:08:15+0000"
+            "updated": "2026-11-24T01:11:30+0000"
         },
         {
             "bbclassextend": "",
@@ -10366,7 +10366,7 @@
             "bugtracker": "",
             "configopts": "    -DCROW_BUILD_EXAMPLES=OFF     -DCROW_BUILD_TESTS=OFF  ",
             "description": "Crow is a C++ framework for creating HTTP or Websocket web services. It uses routing similar to Python's Flask which makes it easy to use. It is also extremely fast, beating multiple existing C++ frameworks as well as non-C++ frameworks.",
-            "filename": "crow_1.3.2.bb",
+            "filename": "crow_1.3.4.bb",
             "filepath": "recipes-support/crow",
             "homepage": "https://crowcpp.org/",
             "id": 2429403,
@@ -10377,11 +10377,11 @@
             "pn": "crow",
             "pr": "r0",
             "provides": "crow ",
-            "pv": "1.3.2",
+            "pv": "1.3.4",
             "section": "libs",
-            "srcrev": "f8c060c51feeca2c65828fb6f538603db4392d55",
+            "srcrev": "ae0fef0ee67eec897e401321b99b6dd7cfbdc155",
             "summary": "A Fast and Easy to use microframework for the web",
-            "updated": "2026-05-28T00:05:44+0000"
+            "updated": "2026-11-24T01:11:31+0000"
         },
         {
             "bbclassextend": "",
@@ -10872,7 +10872,7 @@
             "bugtracker": "https://github.com/smarty-php/smarty/issues",
             "configopts": " --disable-static",
             "description": "    Smarty facilitates the separation of presentation (HTML/CSS) from     application logic. This implies that PHP code is application logic, and is     separated from the presentation. ",
-            "filename": "smarty_5.8.4.bb",
+            "filename": "smarty_5.8.5.bb",
             "filepath": "recipes-support/smarty",
             "homepage": "https://smarty-php.github.io/smarty/",
             "id": 2429425,
@@ -10883,11 +10883,11 @@
             "pn": "smarty",
             "pr": "r0",
             "provides": "smarty ",
-            "pv": "5.8.4",
+            "pv": "5.8.5",
             "section": "base",
-            "srcrev": "94a27cbbc7820198d7adc17a2be8d457fb267753",
+            "srcrev": "0ae663525dcbc9e996feb2a867e43bc85f960938",
             "summary": "Template engine for PHP",
-            "updated": "2026-08-25T14:08:24+0000"
+            "updated": "2026-11-24T01:11:35+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -11033,7 +11033,7 @@
             "bugtracker": "",
             "configopts": "  -Dwith-openssl=enabled -Dwith-curl=enabled",
             "description": "A file format designed for highly efficient deltas while maintaining good compression",
-            "filename": "zchunk_1.5.3.bb",
+            "filename": "zchunk_1.5.5.bb",
             "filepath": "recipes-support/zchunk",
             "homepage": "",
             "id": 2429432,
@@ -11044,11 +11044,11 @@
             "pn": "zchunk",
             "pr": "r0",
             "provides": "zchunk ",
-            "pv": "1.5.3",
+            "pv": "1.5.5",
             "section": "base",
-            "srcrev": "366cf22e725fc273abe0e082c707753cce76c453",
+            "srcrev": "ae8e9f5b1e820a906c39f7eaf231e71bef72a3a6",
             "summary": "",
-            "updated": "2026-05-28T00:05:49+0000"
+            "updated": "2026-11-24T01:11:37+0000"
         },
         {
             "bbclassextend": "",
@@ -11056,7 +11056,7 @@
             "bugtracker": "https://github.com/michaelrsweet/mxml/issues",
             "configopts": " --disable-static  --enable-threads",
             "description": "Tiny XML Library",
-            "filename": "libmxml_4.0.4.bb",
+            "filename": "libmxml_4.0.5.bb",
             "filepath": "recipes-support/libmxml",
             "homepage": "https://www.msweet.org/mxml/",
             "id": 2429433,
@@ -11067,11 +11067,11 @@
             "pn": "libmxml",
             "pr": "r0",
             "provides": "libmxml ",
-            "pv": "4.0.4",
+            "pv": "4.0.5",
             "section": "base",
-            "srcrev": "0d5afc4278d7a336d554602b951c2979c3f8f296",
+            "srcrev": "18d5c7dd9c71ebc1d3f21fe1e0614300babdda84",
             "summary": "",
-            "updated": "2026-05-28T00:05:49+0000"
+            "updated": "2026-11-24T01:11:34+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -11209,7 +11209,7 @@
             "section": "libs",
             "srcrev": "",
             "summary": "Mozilla's SSL and TLS implementation",
-            "updated": "2026-05-28T00:05:51+0000"
+            "updated": "2026-11-24T01:11:35+0000"
         },
         {
             "bbclassextend": "",
@@ -11508,7 +11508,7 @@
             "section": "console/utils",
             "srcrev": "e82d1a653ca94aa4ed12441424da6ce780b1e530",
             "summary": "Console mouse driver",
-            "updated": "2026-05-28T00:05:54+0000"
+            "updated": "2026-11-24T01:11:32+0000"
         },
         {
             "bbclassextend": "",
@@ -11623,7 +11623,7 @@
             "section": "libs",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:55+0000"
+            "updated": "2026-11-24T01:11:32+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -11746,7 +11746,7 @@
             "bugtracker": "",
             "configopts": "      -DURIPARSER_BUILD_DOCS:BOOL=OFF   -DURIPARSER_BUILD_TESTS:BOOL=ON",
             "description": "",
-            "filename": "uriparser_1.0.2.bb",
+            "filename": "uriparser_1.0.3.bb",
             "filepath": "recipes-support/uriparser",
             "homepage": "https://uriparser.github.io",
             "id": 2429463,
@@ -11757,11 +11757,11 @@
             "pn": "uriparser",
             "pr": "r0",
             "provides": "uriparser ",
-            "pv": "1.0.2",
+            "pv": "1.0.3",
             "section": "base",
             "srcrev": "",
             "summary": "RFC 3986 compliant URI parsing library",
-            "updated": "2026-08-17T15:08:17+0000"
+            "updated": "2026-11-24T01:11:36+0000"
         },
         {
             "bbclassextend": "",
@@ -12244,7 +12244,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-05-28T00:05:04+0000"
+            "updated": "2026-11-24T01:11:32+0000"
         },
         {
             "bbclassextend": "",
@@ -12980,7 +12980,7 @@
             "section": "base",
             "srcrev": "5e00bfa5e137e76c81888727712ced2b3fd99f5b",
             "summary": "Instant terminal sharing",
-            "updated": "2026-05-28T00:05:11+0000"
+            "updated": "2026-11-24T01:11:27+0000"
         },
         {
             "bbclassextend": "",
@@ -13003,7 +13003,7 @@
             "section": "base",
             "srcrev": "99d5b8de8339ba7725e3cff005e2f77ccf699582",
             "summary": "haveged - A simple entropy daemon",
-            "updated": "2026-08-17T15:08:12+0000"
+            "updated": "2026-11-24T01:11:26+0000"
         },
         {
             "bbclassextend": "",
@@ -13632,7 +13632,7 @@
             "bugtracker": "https://github.com/google/brotli/issues",
             "configopts": " ",
             "description": "Brotli is a generic-purpose lossless compression algorithm that it is similar in speed to deflate but offers more dense compression.",
-            "filename": "brotli_1.2.0.bb",
+            "filename": "brotli_1.2.1.bb",
             "filepath": "recipes-extended/brotli",
             "homepage": "https://github.com/google/brotli",
             "id": 2429545,
@@ -13643,11 +13643,11 @@
             "pn": "brotli",
             "pr": "r0",
             "provides": "brotli ",
-            "pv": "1.2.0",
+            "pv": "1.2.1",
             "section": "base",
-            "srcrev": "028fb5a23661f123017c060daa546b55cf4bde29",
+            "srcrev": "db24a98aed38a16de78cc05ca15cdd8dc2a0d92d",
             "summary": "Lossless compression library and tool",
-            "updated": "2026-05-28T00:05:18+0000"
+            "updated": "2026-11-24T01:11:26+0000"
         },
         {
             "bbclassextend": "",
@@ -14981,7 +14981,7 @@
             "section": "libs",
             "srcrev": "",
             "summary": "Redis key-value store",
-            "updated": "2026-09-01T14:09:43+0000"
+            "updated": "2026-11-24T01:11:26+0000"
         },
         {
             "bbclassextend": "",
@@ -15035,7 +15035,7 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "A flexible distributed key-value datastore that supports both caching and beyond caching workloads.",
-            "filename": "valkey_9.0.5.bb",
+            "filename": "valkey_9.0.7.bb",
             "filepath": "recipes-extended/valkey",
             "homepage": "http://valkey.io",
             "id": 2429606,
@@ -15046,11 +15046,11 @@
             "pn": "valkey",
             "pr": "r0",
             "provides": "valkey ",
-            "pv": "9.0.5",
+            "pv": "9.0.7",
             "section": "libs",
-            "srcrev": "a253513ac7ff5790ca119053f3c7fbca4fdaad44",
+            "srcrev": "fe8d406c0b5a64ec897f6455e4de684629883764",
             "summary": "Valkey key-value store",
-            "updated": "2026-08-25T14:08:23+0000"
+            "updated": "2026-11-24T01:11:27+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -15441,7 +15441,7 @@
             "section": "base",
             "srcrev": "9e4894c969eecf26a3ba762f4f7a268aa0fb3e51",
             "summary": "Polkit Authorization Framework",
-            "updated": "2026-05-28T00:05:38+0000"
+            "updated": "2026-11-24T01:11:26+0000"
         },
         {
             "bbclassextend": "",
@@ -15533,7 +15533,7 @@
             "section": "base",
             "srcrev": "3a8402c1de7c7747c95229db26d8d32fb85a7a52",
             "summary": "A fork of json-c library",
-            "updated": "2026-09-01T14:09:43+0000"
+            "updated": "2026-11-24T01:11:27+0000"
         },
         {
             "bbclassextend": "",
@@ -15556,7 +15556,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Rsyslog is an enhanced multi-threaded syslogd",
-            "updated": "2026-05-28T00:05:38+0000"
+            "updated": "2026-11-24T01:11:27+0000"
         },
         {
             "bbclassextend": "",
@@ -16108,7 +16108,7 @@
             "section": "libs",
             "srcrev": "c2ddd01b9b810a30d6a7d6749a3bc9adeb7b01fb",
             "summary": "YANG data modeling language library",
-            "updated": "2026-05-28T00:05:44+0000"
+            "updated": "2026-11-24T01:11:26+0000"
         },
         {
             "bbclassextend": "",
@@ -16229,9 +16229,9 @@
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "-DWITH_EMBEDDED_SERVER=ON                  -DWITH_JEMALLOC=no                  -DWITHOUT_TOKUDB=TRUE                  -DCMAKE_DISABLE_FIND_PACKAGE_Boost=TRUE                  -DGROFF=FALSE                  -DNROFF=FALSE                  -DENABLE_DTRACE=FALSE                  -DWITH_PIC=ON                  -DWITH_PCRE=system                  -DINSTALL_LAYOUT=RPM                  -DINSTALL_DOCDIR:PATH=/tmp/tmp4sbo8res/tmp/work/x86_64-linux/mariadb-native/11.4.12/recipe-sysroot-native/usr/share/doc/mariadb                  -DINSTALL_LIBDIR:PATH=lib                  -DINSTALL_PLUGINDIR:PATH=lib/plugin                  -DINSTALL_PCDIR:PATH=lib/pkgconfig                  -DINSTALL_SYSCONFDIR:PATH=/tmp/tmp4sbo8res/tmp/work/x86_64-linux/mariadb-native/11.4.12/recipe-sysroot-native/etc                  -DMYSQL_DATADIR:PATH=/var/mysql                  -DCAT_EXECUTABLE=`which cat`                  -DHAVE_SYSTEM_LIBFMT_EXITCODE=0                  -DLSTAT_FOLLOWS_SLASHED_SYMLINK_EXITCODE=0                  -DSTAT_EMPTY_STRING_BUG_EXITCODE=0                  -DMASK_LONGDOUBLE_EXITCODE=0                  -DCMAKE_AR:FILEPATH=ar      -DWITH_SSL='bundled' -DPLUGIN_AUTH_PAM=NO -DWITH_VALGRIND=FALSE",
+            "configopts": "-DWITH_EMBEDDED_SERVER=ON                  -DWITH_JEMALLOC=no                  -DWITHOUT_TOKUDB=TRUE                  -DPLUGIN_DUCKDB=NO                  -DCMAKE_DISABLE_FIND_PACKAGE_Boost=TRUE                  -DGROFF=FALSE                  -DNROFF=FALSE                  -DENABLE_DTRACE=FALSE                  -DWITH_PIC=ON                  -DWITH_PCRE=system                  -DINSTALL_LAYOUT=RPM                  -DINSTALL_DOCDIR:PATH=/tmp/tmp0boeh22r/tmp/work/x86_64-linux/mariadb-native/11.4.13/recipe-sysroot-native/usr/share/doc/mariadb                  -DINSTALL_LIBDIR:PATH=lib                  -DINSTALL_PLUGINDIR:PATH=lib/plugin                  -DINSTALL_PCDIR:PATH=lib/pkgconfig                  -DINSTALL_SYSCONFDIR:PATH=/tmp/tmp0boeh22r/tmp/work/x86_64-linux/mariadb-native/11.4.13/recipe-sysroot-native/etc                  -DMYSQL_DATADIR:PATH=/var/mysql                  -DCAT_EXECUTABLE=`which cat`                  -DHAVE_SYSTEM_LIBFMT_EXITCODE=0                  -DLSTAT_FOLLOWS_SLASHED_SYMLINK_EXITCODE=0                  -DSTAT_EMPTY_STRING_BUG_EXITCODE=0                  -DMASK_LONGDOUBLE_EXITCODE=0                  -DCMAKE_AR:FILEPATH=ar      -DWITH_SSL='bundled' -DPLUGIN_AUTH_PAM=NO -DWITH_VALGRIND=FALSE",
             "description": "",
-            "filename": "mariadb-native_11.4.12.bb",
+            "filename": "mariadb-native_11.4.13.bb",
             "filepath": "recipes-dbs/mysql",
             "homepage": "http://mariadb.org",
             "id": 2429658,
@@ -16242,19 +16242,19 @@
             "pn": "mariadb-native",
             "pr": "r0",
             "provides": "mariadb-native  mysql5-native",
-            "pv": "11.4.12",
+            "pv": "11.4.13",
             "section": "libs",
             "srcrev": "",
             "summary": "A robust, scalable, and reliable SQL server",
-            "updated": "2026-08-17T15:08:18+0000"
+            "updated": "2026-11-24T01:11:11+0000"
         },
         {
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "-DWITH_EMBEDDED_SERVER=ON                  -DWITH_JEMALLOC=no                  -DWITHOUT_TOKUDB=TRUE                  -DCMAKE_DISABLE_FIND_PACKAGE_Boost=TRUE                  -DGROFF=FALSE                  -DNROFF=FALSE                  -DENABLE_DTRACE=FALSE                  -DWITH_PIC=ON                  -DWITH_PCRE=system                  -DINSTALL_LAYOUT=RPM                  -DINSTALL_DOCDIR:PATH=/usr/share/doc/mariadb                  -DINSTALL_LIBDIR:PATH=lib                  -DINSTALL_PLUGINDIR:PATH=lib/plugin                  -DINSTALL_PCDIR:PATH=lib/pkgconfig                  -DINSTALL_SYSCONFDIR:PATH=/etc                  -DMYSQL_DATADIR:PATH=/var/mysql                  -DCAT_EXECUTABLE=`which cat`                  -DHAVE_SYSTEM_LIBFMT_EXITCODE=0                  -DLSTAT_FOLLOWS_SLASHED_SYMLINK_EXITCODE=0                  -DSTAT_EMPTY_STRING_BUG_EXITCODE=0                  -DMASK_LONGDOUBLE_EXITCODE=0                  -DCMAKE_AR:FILEPATH=i686-oe-linux-gcc-ar    -DWITH_SSL='system' -DPLUGIN_AUTH_PAM=NO -DWITH_VALGRIND=FALSE",
+            "configopts": "-DWITH_EMBEDDED_SERVER=ON                  -DWITH_JEMALLOC=no                  -DWITHOUT_TOKUDB=TRUE                  -DPLUGIN_DUCKDB=NO                  -DCMAKE_DISABLE_FIND_PACKAGE_Boost=TRUE                  -DGROFF=FALSE                  -DNROFF=FALSE                  -DENABLE_DTRACE=FALSE                  -DWITH_PIC=ON                  -DWITH_PCRE=system                  -DINSTALL_LAYOUT=RPM                  -DINSTALL_DOCDIR:PATH=/usr/share/doc/mariadb                  -DINSTALL_LIBDIR:PATH=lib                  -DINSTALL_PLUGINDIR:PATH=lib/plugin                  -DINSTALL_PCDIR:PATH=lib/pkgconfig                  -DINSTALL_SYSCONFDIR:PATH=/etc                  -DMYSQL_DATADIR:PATH=/var/mysql                  -DCAT_EXECUTABLE=`which cat`                  -DHAVE_SYSTEM_LIBFMT_EXITCODE=0                  -DLSTAT_FOLLOWS_SLASHED_SYMLINK_EXITCODE=0                  -DSTAT_EMPTY_STRING_BUG_EXITCODE=0                  -DMASK_LONGDOUBLE_EXITCODE=0                  -DCMAKE_AR:FILEPATH=i686-oe-linux-gcc-ar    -DWITH_SSL='system' -DPLUGIN_AUTH_PAM=NO -DWITH_VALGRIND=FALSE",
             "description": "",
-            "filename": "mariadb_11.4.12.bb",
+            "filename": "mariadb_11.4.13.bb",
             "filepath": "recipes-dbs/mysql",
             "homepage": "http://mariadb.org",
             "id": 2429659,
@@ -16265,11 +16265,11 @@
             "pn": "mariadb",
             "pr": "r0",
             "provides": "mariadb  mysql5 libmysqlclient",
-            "pv": "11.4.12",
+            "pv": "11.4.13",
             "section": "libs",
             "srcrev": "",
             "summary": "A robust, scalable, and reliable SQL server",
-            "updated": "2026-08-17T15:08:18+0000"
+            "updated": "2026-11-24T01:11:21+0000"
         },
         {
             "bbclassextend": "",
@@ -16277,7 +16277,7 @@
             "bugtracker": "",
             "configopts": " --disable-rpath     --datadir=/usr/share/postgresql     --sysconfdir=/etc/postgresql  --disable-static  --without-gssapi --with-icu --without-ldap --with-libxml --without-libxslt --without-lz4 --with-ssl=openssl --without-pam --with-perl --with-python --with-readline --with-systemd --without-tcl --with-uuid=e2fs --with-zlib --enable-nls",
             "description": "    PostgreSQL is an advanced Object-Relational database management system     (DBMS) that supports almost all SQL constructs (including     transactions, subselects and user-defined types and functions). The     postgresql package includes the client programs and libraries that     you'll need to access a PostgreSQL DBMS server.  These PostgreSQL     client programs are programs that directly manipulate the internal     structure of PostgreSQL databases on a PostgreSQL server. These client     programs can be located on the same machine with the PostgreSQL     server, or may be on a remote machine which accesses a PostgreSQL     server over a network connection. This package contains the docs     in HTML for the whole package, as well as command-line utilities for     managing PostgreSQL databases on a PostgreSQL server.         If you want to manipulate a PostgreSQL database on a local or remote     PostgreSQL server, you need this package. You also need to install     this package if you're installing the postgresql-server package. ",
-            "filename": "postgresql_17.10.bb",
+            "filename": "postgresql_17.11.bb",
             "filepath": "recipes-dbs/postgresql",
             "homepage": "http://www.postgresql.com",
             "id": 2429660,
@@ -16288,11 +16288,11 @@
             "pn": "postgresql",
             "pr": "r0",
             "provides": "postgresql ",
-            "pv": "17.10",
+            "pv": "17.11",
             "section": "base",
             "srcrev": "",
             "summary": "PostgreSQL is a powerful, open source relational database system.",
-            "updated": "2026-05-28T00:05:46+0000"
+            "updated": "2026-11-24T01:11:21+0000"
         },
         {
             "bbclassextend": "",
@@ -16545,7 +16545,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "",
-            "updated": "2026-08-17T15:08:14+0000"
+            "updated": "2026-11-24T01:11:29+0000"
         },
         {
             "bbclassextend": "native",
@@ -16597,7 +16597,7 @@
             "bbclassextend": "",
             "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "",
-            "configopts": "--with-libdnet=included --with-liblinear=included --without-subversion --with-liblua=included --without-zenmap --disable-static   --without-libz --without-ndiff --with-pcap=linux --with-libpcre=/tmp/tmp4sbo8res/tmp/work/core2-32-oe-linux/nmap/7.95/recipe-sysroot/usr/lib/..  --without-openssh2  --without-openssl --without-nmap-update",
+            "configopts": "--with-libdnet=included --with-liblinear=included --without-subversion --with-liblua=included --without-zenmap --disable-static   --without-libz --without-ndiff --with-pcap=linux --with-libpcre=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/nmap/7.95/recipe-sysroot/usr/lib/..  --without-openssh2  --without-openssl --without-nmap-update",
             "description": "Nmap (Network Mapper) is a free and open source (license) utility for network discovery and security auditing.\\nGui support via appending to IMAGE_FEATURES x11-base in local.conf",
             "filename": "nmap_7.95.bb",
             "filepath": "recipes-security/nmap",
@@ -16614,7 +16614,7 @@
             "section": "security",
             "srcrev": "",
             "summary": "network auditing tool",
-            "updated": "2026-08-17T15:08:15+0000"
+            "updated": "2026-11-24T01:11:29+0000"
         },
         {
             "bbclassextend": "",
@@ -16804,7 +16804,7 @@
             "bbclassextend": "",
             "blacklisted": "",
             "bugtracker": "",
-            "configopts": "     -DREVISION='0.36.1'     -DCMAKE_USE_LIBBPF_PACKAGE=ON     -DENABLE_LLVM_SHARED=ON     -DENABLE_CLANG_JIT=ON     -DPY_SKIP_DEB_LAYOUT=ON     -DPYTHON_CMD=/tmp/tmp1mib_x95/tmp/work/core2-32-oe-linux/bcc/0.36.1/recipe-sysroot-native/usr/bin/python3-native/python3     -DPYTHON_FLAGS=--install-lib=/usr/lib/python3.14/site-packages   -DENABLE_EXAMPLES=ON -DENABLE_MAN=OFF",
+            "configopts": "     -DREVISION='0.36.1'     -DCMAKE_USE_LIBBPF_PACKAGE=ON     -DENABLE_LLVM_SHARED=ON     -DENABLE_CLANG_JIT=ON     -DPY_SKIP_DEB_LAYOUT=ON     -DPYTHON_CMD=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/bcc/0.36.1/recipe-sysroot-native/usr/bin/python3-native/python3     -DPYTHON_FLAGS=--install-lib=/usr/lib/python3.14/site-packages   -DENABLE_EXAMPLES=ON -DENABLE_MAN=OFF",
             "description": "",
             "filename": "bcc_0.36.1.bb",
             "filepath": "dynamic-layers/meta-python/recipes-devtools/bcc",
@@ -16821,7 +16821,7 @@
             "section": "base",
             "srcrev": "b9f1b2ab025e3ac95b6aaa1cb20bf222a7b8804e",
             "summary": "BPF Compiler Collection (BCC)",
-            "updated": "2026-05-28T00:05:53+0000"
+            "updated": "2026-11-24T01:11:16+0000"
         },
         {
             "bbclassextend": "",
@@ -17258,7 +17258,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Test SPI devices",
-            "updated": "2026-05-28T00:05:58+0000"
+            "updated": "2026-11-24T01:11:28+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -17818,7 +17818,7 @@
             "bugtracker": "",
             "configopts": "--enable-static --enable-largefile --disable-static-cryptsetup --disable-libargon2 --disable-asciidoc --with-luks2-pbkdf=argon2i     --with-luks2-memory-kb=1048576     --with-luks2-parallel-threads=4     --with-luks2-iter-time=2000 --disable-static  --enable-blkid --enable-cryptsetup --disable-dev-random --disable-fips --enable-integritysetup --enable-internal-argon2 --disable-internal-sse-argon2 --enable-kernel_crypto --enable-keyring --enable-luks-adjust-xts-keysize --with-default-luks-format=LUKS1 --enable-luks2-reencryption --with-crypto_backend=openssl --disable-passwdqc --disable-pwquality --disable-selinux --enable-ssh-token --enable-udev --enable-veritysetup --enable-nls",
             "description": "Cryptsetup is used to conveniently setup dm-crypt managed device-mapper mappings. These include plain dm-crypt volumes and LUKS volumes. The difference is that LUKS uses a metadata header and can hence offer more features than plain dm-crypt. On the other hand, the header is visible and vulnerable to damage.",
-            "filename": "cryptsetup_2.8.7.bb",
+            "filename": "cryptsetup_2.8.8.bb",
             "filepath": "recipes-crypto/cryptsetup",
             "homepage": "https://gitlab.com/cryptsetup/cryptsetup",
             "id": 2429727,
@@ -17829,11 +17829,11 @@
             "pn": "cryptsetup",
             "pr": "r0",
             "provides": "cryptsetup ",
-            "pv": "2.8.7",
+            "pv": "2.8.8",
             "section": "console",
             "srcrev": "",
             "summary": "Manage plain dm-crypt and LUKS encrypted volumes",
-            "updated": "2026-08-25T14:08:22+0000"
+            "updated": "2026-11-24T01:11:21+0000"
         },
         {
             "bbclassextend": "native nativesdk",
@@ -17902,7 +17902,7 @@
             "section": "base",
             "srcrev": "fc937358e71253a6efaa3ba74885364976b040ea",
             "summary": "Linux Kernel Crypto API User Space Interface Library",
-            "updated": "2026-05-28T00:05:04+0000"
+            "updated": "2026-11-24T01:11:21+0000"
         },
         {
             "bbclassextend": "native",
@@ -18615,7 +18615,7 @@
             "section": "libs",
             "srcrev": "",
             "summary": "libgphoto2 allows you to access digital cameras",
-            "updated": "2026-05-28T00:05:11+0000"
+            "updated": "2026-11-24T01:11:28+0000"
         },
         {
             "bbclassextend": "nativesdk",
@@ -19029,7 +19029,7 @@
             "section": "libs",
             "srcrev": "9b54b1ec32731bd23158ca014dc18014db4194c3",
             "summary": "",
-            "updated": "2026-05-28T00:05:16+0000"
+            "updated": "2026-11-24T01:11:28+0000"
         },
         {
             "bbclassextend": "",
@@ -21450,7 +21450,7 @@
             "bbclassextend": "native",
             "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "https://github.com/tesseract-ocr/tesseract/issues",
-            "configopts": " LIBLEPT_HEADERSDIR=/tmp/tmp1mib_x95/tmp/work/core2-32-oe-linux/tesseract/5.5.2/recipe-sysroot/usr/include/leptonica --disable-static ",
+            "configopts": " LIBLEPT_HEADERSDIR=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/tesseract/5.5.2/recipe-sysroot/usr/include/leptonica --disable-static ",
             "description": "",
             "filename": "tesseract_5.5.2.bb",
             "filepath": "recipes-graphics/tesseract",
@@ -21467,7 +21467,7 @@
             "section": "base",
             "srcrev": "6e1d56a847e697de07b38619356550e5cf4e8633",
             "summary": "A commercial quality OCR engine ",
-            "updated": "2026-05-28T00:05:39+0000"
+            "updated": "2026-11-24T01:11:28+0000"
         },
         {
             "bbclassextend": "",
@@ -24118,7 +24118,7 @@
             "bbclassextend": "",
             "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "https://gitlab.com/gpsd/gpsd/-/issues",
-            "configopts": "     sysroot=/tmp/tmp1mib_x95/tmp/work/core2-32-oe-linux/gpsd/3.27.5/recipe-sysroot     libQgpsmm='false'     debug='false'     nostrip='true'     systemd='true'     libdir='/usr/lib'     sbindir='/usr/sbin'     udevdir='/usr/lib/udev'     unitdir='/usr/lib/systemd/system'     manbuild='false'     LINK='i686-oe-linux-gcc  -m32 -march=core2 -mtune=core2 -msse3 -mfpmath=sse -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/tmp/tmp1mib_x95/tmp/work/core2-32-oe-linux/gpsd/3.27.5/recipe-sysroot'      bluez='true' qt='no' usb='true'  MAXLINELENGTH=2097152",
+            "configopts": "     sysroot=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/gpsd/3.27.5/recipe-sysroot     libQgpsmm='false'     debug='false'     nostrip='true'     systemd='true'     libdir='/usr/lib'     sbindir='/usr/sbin'     udevdir='/usr/lib/udev'     unitdir='/usr/lib/systemd/system'     manbuild='false'     LINK='i686-oe-linux-gcc  -m32 -march=core2 -mtune=core2 -msse3 -mfpmath=sse -D_TIME_BITS=64 -D_FILE_OFFSET_BITS=64 -fstack-protector-strong  -O2 -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security --sysroot=/tmp/tmp0boeh22r/tmp/work/core2-32-oe-linux/gpsd/3.27.5/recipe-sysroot'      bluez='true' qt='no' usb='true'  MAXLINELENGTH=2097152",
             "description": "",
             "filename": "gpsd_3.27.5.bb",
             "filepath": "recipes-navigation/gpsd",
@@ -24135,7 +24135,7 @@
             "section": "console/network",
             "srcrev": "",
             "summary": "A TCP/IP Daemon simplifying the communication with GPS devices",
-            "updated": "2026-05-28T00:05:24+0000"
+            "updated": "2026-11-24T01:11:29+0000"
         },
         {
             "bbclassextend": "",
@@ -24227,7 +24227,7 @@
             "section": "base",
             "srcrev": "fbb0baf6af9c4324f0f1591734c78b0089b599d4",
             "summary": "Canonical libwebsockets.org websocket library",
-            "updated": "2026-08-17T15:08:07+0000"
+            "updated": "2026-11-24T01:11:18+0000"
         },
         {
             "bbclassextend": "",
@@ -24296,7 +24296,7 @@
             "section": "base",
             "srcrev": "84b81cd97a1b5515d3d4b304796680da24c666d8",
             "summary": "",
-            "updated": "2026-05-28T00:05:26+0000"
+            "updated": "2026-11-24T01:11:19+0000"
         },
         {
             "bbclassextend": "native",
@@ -24848,7 +24848,7 @@
             "section": "base",
             "srcrev": "18c5c73ee88bb7dc8da0d55dc95164bb77e49dc6",
             "summary": "NFS client library",
-            "updated": "2026-05-28T00:05:31+0000"
+            "updated": "2026-11-24T01:11:18+0000"
         },
         {
             "bbclassextend": "",
@@ -24877,7 +24877,7 @@
             "bbclassextend": "",
             "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "",
-            "configopts": "     --enable-dependency-tracking     --enable-agent     --enable-ipv6     --with-net-snmp     --with-ldap=/tmp/tmp1mib_x95/tmp/work/qemux86-oe-linux/zabbix/7.0.24/recipe-sysroot/usr     --with-unixodbc     --with-ssh2     --with-sqlite3     --with-zlib     --with-libpthread     --with-libevent     --with-libpcre=/tmp/tmp1mib_x95/tmp/work/qemux86-oe-linux/zabbix/7.0.24/recipe-sysroot/usr     --with-libpcre-lib=/tmp/tmp1mib_x95/tmp/work/qemux86-oe-linux/zabbix/7.0.24/recipe-sysroot/usr/lib     --with-iconv=/tmp/tmp1mib_x95/tmp/work/qemux86-oe-linux/zabbix/7.0.24/recipe-sysroot/usr  --disable-static ",
+            "configopts": "     --enable-dependency-tracking     --enable-agent     --enable-ipv6     --with-net-snmp     --with-ldap=/tmp/tmp0boeh22r/tmp/work/qemux86-oe-linux/zabbix/7.0.24/recipe-sysroot/usr     --with-unixodbc     --with-ssh2     --with-sqlite3     --with-zlib     --with-libpthread     --with-libevent     --with-libpcre=/tmp/tmp0boeh22r/tmp/work/qemux86-oe-linux/zabbix/7.0.24/recipe-sysroot/usr     --with-libpcre-lib=/tmp/tmp0boeh22r/tmp/work/qemux86-oe-linux/zabbix/7.0.24/recipe-sysroot/usr/lib     --with-iconv=/tmp/tmp0boeh22r/tmp/work/qemux86-oe-linux/zabbix/7.0.24/recipe-sysroot/usr  --disable-static ",
             "description": "ZABBIX is software that monitors numerous parameters of a network and the health and integrity of servers. ZABBIX uses a flexible notification mechanism that allows users to configure e-mail based alerts for virtually any event. This allows a fast reaction to server problems. ZABBIX offers excellent reporting and data visualisation features based on the stored data. This makes ZABBIX ideal for capacity planning. ZABBIX supports both polling and trapping. All ZABBIX reports and statistics, as well as configuration parameters are accessed through a web-based front end. A web-based front end ensures that the status of your network and the health of your servers can be assessed from any location. Properly configured, ZABBIX can play an important role in monitoring IT infrastructure. This is equally true for small organisations with a few servers and for large companies with a multitude of servers.",
             "filename": "zabbix_7.0.24.bb",
             "filepath": "recipes-connectivity/zabbix",
@@ -24894,7 +24894,7 @@
             "section": "Applications/Internet",
             "srcrev": "",
             "summary": "Open-source monitoring solution for your IT infrastructure",
-            "updated": "2026-05-28T00:05:31+0000"
+            "updated": "2026-11-24T01:11:20+0000"
         },
         {
             "bbclassextend": "",
@@ -25063,7 +25063,7 @@
             "bugtracker": "",
             "configopts": " ",
             "description": "",
-            "filename": "asyncmqtt_10.3.0.bb",
+            "filename": "asyncmqtt_10.3.1.bb",
             "filepath": "recipes-connectivity/asyncmqtt",
             "homepage": "https://github.com/redboltz/async_mqtt",
             "id": 2430042,
@@ -25074,11 +25074,11 @@
             "pn": "asyncmqtt",
             "pr": "r0",
             "provides": "asyncmqtt ",
-            "pv": "10.3.0",
+            "pv": "10.3.1",
             "section": "base",
-            "srcrev": "7129d72c1b9adf159bc506206df3fb422bb9fb84",
+            "srcrev": "0adc511b85358397d8ebb27c10f1ab62da3e3e05",
             "summary": "MQTT communication C++ library using Boost.Asio",
-            "updated": "2026-05-28T00:05:33+0000"
+            "updated": "2026-11-24T01:11:17+0000"
         },
         {
             "bbclassextend": "",
@@ -25285,7 +25285,7 @@
             "section": "kernel/userland",
             "srcrev": "",
             "summary": "User space daemon for extended IEEE 802.11 management",
-            "updated": "2026-08-17T15:08:07+0000"
+            "updated": "2026-11-24T01:11:17+0000"
         },
         {
             "bbclassextend": "",
@@ -25446,7 +25446,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Apache Thrift",
-            "updated": "2026-08-25T14:08:21+0000"
+            "updated": "2026-11-24T01:11:20+0000"
         },
         {
             "bbclassextend": "",
