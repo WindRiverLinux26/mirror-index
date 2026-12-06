@@ -688,13 +688,6 @@
         },
         {
             "description": "",
-            "id": 44230,
-            "image_url": "",
-            "link_url": "",
-            "name": "5.0 5.1 5.2 5.3 6.0"
-        },
-        {
-            "description": "",
             "id": 44231,
             "image_url": "",
             "link_url": "",
@@ -762,6 +755,13 @@
             "image_url": "",
             "link_url": "",
             "name": "6.0 6.1"
+        },
+        {
+            "description": "",
+            "id": 44242,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 5.2 6.0"
         }
     ],
     "branches": [
@@ -774,7 +774,7 @@
             "short_description": "Wind River Linux 10_26 Long Term Support",
             "sort_priority": 4,
             "update_environment": null,
-            "updated": "2026-11-23T23:11:06+0000",
+            "updated": "2026-12-05T23:12:06+0000",
             "updates_enabled": true
         }
     ],
@@ -787,10 +787,10 @@
             "id": 1075067,
             "layer": 1,
             "local_path": "",
-            "updated": "2026-11-24T01:11:53+0000",
-            "vcs_last_commit": "2026-11-14T12:11:36+0000",
-            "vcs_last_fetch": "2026-11-24T01:11:53+0000",
-            "vcs_last_rev": "822906eba18160cfdaef05685c7f4fc48306c854",
+            "updated": "2026-12-04T05:12:42+0000",
+            "vcs_last_commit": "2026-12-04T05:12:27+0000",
+            "vcs_last_fetch": "2026-12-04T05:12:42+0000",
+            "vcs_last_rev": "8fbc6b1c0094c18abc0e31d9c03eecd63b223f1e",
             "vcs_subdir": "meta",
             "version": "15",
             "yp_compatible_version": 44226
@@ -802,10 +802,10 @@
             "id": 1075090,
             "layer": 192,
             "local_path": "",
-            "updated": "2026-11-24T01:11:56+0000",
-            "vcs_last_commit": "2026-11-13T10:11:00+0000",
-            "vcs_last_fetch": "2026-11-24T01:11:56+0000",
-            "vcs_last_rev": "f235af9762d2359ccd9590eafc8196ad1349ad11",
+            "updated": "2026-12-01T18:12:52+0000",
+            "vcs_last_commit": "2026-11-30T20:11:21+0000",
+            "vcs_last_fetch": "2026-12-01T18:12:52+0000",
+            "vcs_last_rev": "6b38e9dc1ea5b898a1b14348fc147f236362e9f8",
             "vcs_subdir": "",
             "version": "1",
             "yp_compatible_version": 44228
@@ -952,6 +952,29 @@
             "srcrev": "57a139f9bf6ef644f9c1deb4f7df4bb4c76d6179",
             "summary": "Utilities and example programs for use with XDP",
             "updated": "2026-05-28T00:05:38+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "",
+            "bugtracker": "",
+            "configopts": " -Dcpu_instruction_set=core2  -Dexamples=all  --default-library=static",
+            "description": "Intel(r) Data Plane Development Kit",
+            "filename": "dpdk_25.11.marvell.bb",
+            "filepath": "recipes-extended/dpdk",
+            "homepage": "http://dpdk.org",
+            "id": 2551085,
+            "inherits": "gcc gcc-native meson meson-routines pkgconfig python3-dir python3native qemu siteinfo",
+            "layerbranch": 1075090,
+            "license": "BSD-3-Clause & LGPL-2.1-only & GPL-2.0-only",
+            "pe": "",
+            "pn": "dpdk",
+            "pr": "r0",
+            "provides": "dpdk ",
+            "pv": "25.11.marvell",
+            "section": "base",
+            "srcrev": "3958ab300e81e1e2b55f65ffbc20710fdd7e60a6",
+            "summary": "",
+            "updated": "2026-12-01T18:12:52+0000"
         }
     ],
     "wrtemplates": []

@@ -688,13 +688,6 @@
         },
         {
             "description": "",
-            "id": 44230,
-            "image_url": "",
-            "link_url": "",
-            "name": "5.0 5.1 5.2 5.3 6.0"
-        },
-        {
-            "description": "",
             "id": 44231,
             "image_url": "",
             "link_url": "",
@@ -762,6 +755,13 @@
             "image_url": "",
             "link_url": "",
             "name": "6.0 6.1"
+        },
+        {
+            "description": "",
+            "id": 44242,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 5.2 6.0"
         }
     ],
     "branches": [
@@ -774,7 +774,7 @@
             "short_description": "Wind River Linux 10_26 Long Term Support",
             "sort_priority": 4,
             "update_environment": null,
-            "updated": "2026-11-23T23:11:06+0000",
+            "updated": "2026-12-05T23:12:06+0000",
             "updates_enabled": true
         }
     ],
@@ -784,7 +784,7 @@
             "id": 16849,
             "layerbranch": 1077961,
             "name": "xilinx-image-recovery",
-            "updated": "2026-05-28T01:05:50+0000"
+            "updated": "2026-12-05T11:12:33+0000"
         }
     ],
     "layerBranches": [
@@ -795,13 +795,43 @@
             "id": 1075067,
             "layer": 1,
             "local_path": "",
-            "updated": "2026-11-24T01:11:53+0000",
-            "vcs_last_commit": "2026-11-14T12:11:36+0000",
-            "vcs_last_fetch": "2026-11-24T01:11:53+0000",
-            "vcs_last_rev": "822906eba18160cfdaef05685c7f4fc48306c854",
+            "updated": "2026-12-04T05:12:42+0000",
+            "vcs_last_commit": "2026-12-04T05:12:27+0000",
+            "vcs_last_fetch": "2026-12-04T05:12:42+0000",
+            "vcs_last_rev": "8fbc6b1c0094c18abc0e31d9c03eecd63b223f1e",
             "vcs_subdir": "meta",
             "version": "15",
             "yp_compatible_version": 44226
+        },
+        {
+            "actual_branch": "",
+            "branch": 492,
+            "collection": "openembedded-layer",
+            "id": 1075078,
+            "layer": 7,
+            "local_path": "",
+            "updated": "2026-12-04T15:12:19+0000",
+            "vcs_last_commit": "2026-12-04T12:12:03+0000",
+            "vcs_last_fetch": "2026-12-04T15:12:19+0000",
+            "vcs_last_rev": "b1040c42651beb0ed9e4252aa7f91d0f00cc622d",
+            "vcs_subdir": "meta-oe",
+            "version": "1",
+            "yp_compatible_version": 44228
+        },
+        {
+            "actual_branch": "",
+            "branch": 492,
+            "collection": "filesystems-layer",
+            "id": 1075117,
+            "layer": 8,
+            "local_path": "",
+            "updated": "2026-11-24T01:11:23+0000",
+            "vcs_last_commit": "2026-11-14T09:11:58+0000",
+            "vcs_last_fetch": "2026-11-24T01:11:23+0000",
+            "vcs_last_rev": "ff2da65598371c9de7af204b546ab701b15155d0",
+            "vcs_subdir": "meta-filesystems",
+            "version": "1",
+            "yp_compatible_version": 44228
         },
         {
             "actual_branch": "",
@@ -810,13 +840,13 @@
             "id": 1075121,
             "layer": 436,
             "local_path": "",
-            "updated": "2026-09-22T08:09:54+0000",
-            "vcs_last_commit": "2026-09-22T06:09:13+0000",
-            "vcs_last_fetch": "2026-09-22T08:09:54+0000",
-            "vcs_last_rev": "bdd17304edf8cc26644d56beafd225ea50c235e8",
+            "updated": "2026-12-05T11:12:52+0000",
+            "vcs_last_commit": "2026-11-20T17:11:07+0000",
+            "vcs_last_fetch": "2026-12-05T11:12:52+0000",
+            "vcs_last_rev": "d867d625aa6188bfb9a10bbebef3faaeb437e784",
             "vcs_subdir": "meta-xilinx-core",
             "version": null,
-            "yp_compatible_version": 44236
+            "yp_compatible_version": 44229
         },
         {
             "actual_branch": "",
@@ -825,13 +855,13 @@
             "id": 1075128,
             "layer": 435,
             "local_path": "",
-            "updated": "2026-09-20T21:09:44+0000",
-            "vcs_last_commit": "2026-08-28T07:08:21+0000",
-            "vcs_last_fetch": "2026-09-20T21:09:44+0000",
-            "vcs_last_rev": "87e9720005303add471ee1e840bc09fa3d94dba9",
+            "updated": "2026-12-05T11:12:19+0000",
+            "vcs_last_commit": "2026-11-16T07:11:25+0000",
+            "vcs_last_fetch": "2026-12-05T11:12:19+0000",
+            "vcs_last_rev": "3c1a3a2bc654c6c543f90f7b4ae928f373364b7e",
             "vcs_subdir": "meta-xilinx-standalone",
             "version": null,
-            "yp_compatible_version": 44236
+            "yp_compatible_version": 44229
         },
         {
             "actual_branch": "",
@@ -840,13 +870,13 @@
             "id": 1075134,
             "layer": 572,
             "local_path": "",
-            "updated": "2026-09-20T21:09:24+0000",
-            "vcs_last_commit": "2026-08-28T07:08:21+0000",
-            "vcs_last_fetch": "2026-09-20T21:09:24+0000",
-            "vcs_last_rev": "9d1e0fdb4792ba43f933e2ca765bbc3c642e7db0",
+            "updated": "2026-12-05T11:12:56+0000",
+            "vcs_last_commit": "2026-11-16T07:11:16+0000",
+            "vcs_last_fetch": "2026-12-05T11:12:56+0000",
+            "vcs_last_rev": "5a75f788aaa4e8a377308e3236fe3cccc36be93f",
             "vcs_subdir": "meta-xilinx-standalone-sdt",
             "version": null,
-            "yp_compatible_version": 44236
+            "yp_compatible_version": 44229
         },
         {
             "actual_branch": "",
@@ -855,13 +885,13 @@
             "id": 1077961,
             "layer": 581,
             "local_path": "",
-            "updated": "2026-09-20T21:09:49+0000",
-            "vcs_last_commit": "2026-08-28T07:08:21+0000",
-            "vcs_last_fetch": "2026-09-20T21:09:49+0000",
-            "vcs_last_rev": "5fd594d4ea0f74591dd4207c21b12494ae545242",
+            "updated": "2026-12-05T11:12:35+0000",
+            "vcs_last_commit": "2026-11-16T07:11:12+0000",
+            "vcs_last_fetch": "2026-12-05T11:12:35+0000",
+            "vcs_last_rev": "c8ecc563aa68983f720ee6e6aaf799cde7696dca",
             "vcs_subdir": "meta-xilinx-imgrcvry",
             "version": null,
-            "yp_compatible_version": 44236
+            "yp_compatible_version": 44229
         }
     ],
     "layerDependencies": [
@@ -872,28 +902,40 @@
             "required": true
         },
         {
+            "dependency": 576,
+            "id": 155725,
+            "layerbranch": 1077961,
+            "required": false
+        },
+        {
+            "dependency": 8,
+            "id": 159167,
+            "layerbranch": 1077961,
+            "required": true
+        },
+        {
+            "dependency": 7,
+            "id": 159168,
+            "layerbranch": 1077961,
+            "required": true
+        },
+        {
             "dependency": 436,
-            "id": 155722,
+            "id": 159169,
             "layerbranch": 1077961,
             "required": true
         },
         {
             "dependency": 435,
-            "id": 155723,
+            "id": 159170,
             "layerbranch": 1077961,
             "required": true
         },
         {
             "dependency": 572,
-            "id": 155724,
+            "id": 159171,
             "layerbranch": 1077961,
             "required": true
-        },
-        {
-            "dependency": 576,
-            "id": 155725,
-            "layerbranch": 1077961,
-            "required": false
         }
     ],
     "layerItems": [
@@ -911,6 +953,44 @@
             "updated": "2018-05-30T23:05:28+0000",
             "usage_url": "README",
             "vcs_url": "#BASE_URL#/oe-core",
+            "vcs_web_commit_url": "",
+            "vcs_web_file_base_url": "",
+            "vcs_web_tree_base_url": "",
+            "vcs_web_url": ""
+        },
+        {
+            "collection": "openembedded-layer",
+            "comparison": false,
+            "description": "Additional shared OE metadata",
+            "id": 7,
+            "index_preference": 0,
+            "layer_type": "A",
+            "mailing_list_url": "",
+            "name": "meta-oe",
+            "status": "P",
+            "summary": "Additional shared OE metadata",
+            "updated": "2018-05-30T22:05:13+0000",
+            "usage_url": "README",
+            "vcs_url": "#BASE_URL#/meta-openembedded",
+            "vcs_web_commit_url": "",
+            "vcs_web_file_base_url": "",
+            "vcs_web_tree_base_url": "",
+            "vcs_web_url": ""
+        },
+        {
+            "collection": "filesystems-layer",
+            "comparison": false,
+            "description": "Filesystem related libraries and programs.  Includes support for FUSE and related components.",
+            "id": 8,
+            "index_preference": 0,
+            "layer_type": "A",
+            "mailing_list_url": "",
+            "name": "meta-filesystems",
+            "status": "P",
+            "summary": "Filesystem related libraries and programs",
+            "updated": "2018-05-30T22:05:59+0000",
+            "usage_url": "README",
+            "vcs_url": "#BASE_URL#/meta-openembedded",
             "vcs_web_commit_url": "",
             "vcs_web_file_base_url": "",
             "vcs_web_tree_base_url": "",
@@ -946,7 +1026,7 @@
             "name": "meta-xilinx-core",
             "status": "P",
             "summary": "This layer provides support for MicroBlaze, Zynq and ZynqMP.",
-            "updated": "2022-03-03T00:03:48+0000",
+            "updated": "2026-12-03T08:12:52+0000",
             "usage_url": "",
             "vcs_url": "#BASE_URL#/meta-xilinx",
             "vcs_web_commit_url": "",
@@ -1016,30 +1096,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "MAC address configuration from EEPROM",
-            "updated": "2026-06-08T20:06:57+0000"
-        },
-        {
-            "bbclassextend": "",
-            "blacklisted": "Not supported by Wind River Linux",
-            "bugtracker": "",
-            "configopts": " --disable-static",
-            "description": "U-Boot, a boot loader for Embedded boards based on PowerPC, ARM, MIPS and several other processors, which can be installed in a boot ROM and used to initialize and test the hardware or to download and run application code.",
-            "filename": "u-boot-xlnx-imgrcvry_2025.01-xilinx-v2025.1.bb",
-            "filepath": "recipes-bsp/u-boot",
-            "homepage": "http://www.denx.de/wiki/U-Boot/WebHome",
-            "id": 2462093,
-            "inherits": "cml1 deploy gcc gcc-native kernel-arch pkgconfig python3-dir python3native shared-manifest uboot-config uboot-extlinux-config uboot-sign xilinx-platform-init",
-            "layerbranch": 1077961,
-            "license": "GPL-2.0-or-later",
-            "pe": "1",
-            "pn": "u-boot-xlnx-imgrcvry",
-            "pr": "r0",
-            "provides": "u-boot-xlnx-imgrcvry virtual/bootloader",
-            "pv": "2025.01-xilinx-v2025.1+git",
-            "section": "bootloaders",
-            "srcrev": "5e0d8abc7e092b62a5de17aa7aadfad7af5f0f59",
-            "summary": "Universal Boot Loader for embedded devices",
-            "updated": "2026-05-28T01:05:48+0000"
+            "updated": "2026-12-05T11:12:34+0000"
         },
         {
             "bbclassextend": "",
@@ -1060,32 +1117,9 @@
             "provides": "u-boot-xlnx-imgrcvry virtual/bootloader",
             "pv": "2026.01-xilinx-v2026.1+git",
             "section": "bootloaders",
-            "srcrev": "980da51527e0a9a7a79ac218347ade2bfd5bb330",
+            "srcrev": "1602a1d0b275303898322d5b3b511ccc43096062",
             "summary": "Universal Boot Loader for embedded devices",
-            "updated": "2026-06-08T20:06:57+0000"
-        },
-        {
-            "bbclassextend": "",
-            "blacklisted": "Not supported by Wind River Linux",
-            "bugtracker": "",
-            "configopts": " --disable-static",
-            "description": "Slim Linux kernel image used by the AMD Xilinx image-recovery boot path: when the primary boot partition is corrupt, the boot ROM falls back to this image so the system can still come up and re-flash a working primary image.",
-            "filename": "image-recovery-linux_2025.2.bb",
-            "filepath": "recipes-bsp/image-recovery-linux",
-            "homepage": "",
-            "id": 2462095,
-            "inherits": "gcc gcc-native",
-            "layerbranch": 1077961,
-            "license": "MIT",
-            "pe": "",
-            "pn": "image-recovery-linux",
-            "pr": "r0",
-            "provides": "image-recovery-linux ",
-            "pv": "2025.2",
-            "section": "base",
-            "srcrev": "a38f20e793e69af4b767f630532b6650a33453de",
-            "summary": "AMD Xilinx image-recovery Linux helper kernel for boot-image fall-back on supported boards.",
-            "updated": "2026-05-28T01:05:49+0000"
+            "updated": "2026-12-05T11:12:34+0000"
         },
         {
             "bbclassextend": "",
@@ -1093,7 +1127,7 @@
             "bugtracker": "",
             "configopts": " --disable-static ",
             "description": "Image Recovery",
-            "filename": "image-recovery-linux_1.1.bb",
+            "filename": "image-recovery-linux_1.2.bb",
             "filepath": "recipes-bsp/image-recovery-linux",
             "homepage": "",
             "id": 2462096,
@@ -1104,34 +1138,11 @@
             "pn": "image-recovery-linux",
             "pr": "r0",
             "provides": "image-recovery-linux ",
-            "pv": "1.1",
+            "pv": "1.2",
             "section": "base",
-            "srcrev": "41fe71a896acb3a8b9af42225c9b8643b583e6bf",
+            "srcrev": "5092f4beaa1a82c6137827a9c92782e3c9c27c05",
             "summary": "AMD Xilinx image-recovery Linux helper kernel for boot-image fall-back on supported boards.",
-            "updated": "2026-09-20T21:09:48+0000"
-        },
-        {
-            "bbclassextend": "",
-            "blacklisted": "Not supported by Wind River Linux",
-            "bugtracker": "",
-            "configopts": " --disable-static",
-            "description": "Slim Linux kernel image used by the AMD Xilinx image-recovery boot path: when the primary boot partition is corrupt, the boot ROM falls back to this image so the system can still come up and re-flash a working primary image.",
-            "filename": "image-recovery-linux_2025.1.bb",
-            "filepath": "recipes-bsp/image-recovery-linux",
-            "homepage": "",
-            "id": 2462097,
-            "inherits": "gcc gcc-native",
-            "layerbranch": 1077961,
-            "license": "MIT",
-            "pe": "",
-            "pn": "image-recovery-linux",
-            "pr": "r0",
-            "provides": "image-recovery-linux ",
-            "pv": "2025.1",
-            "section": "base",
-            "srcrev": "acbe5b61f6ee2245abfa53f6fc7d08de6a757338",
-            "summary": "AMD Xilinx image-recovery Linux helper kernel for boot-image fall-back on supported boards.",
-            "updated": "2026-05-28T01:05:49+0000"
+            "updated": "2026-12-05T11:12:34+0000"
         },
         {
             "bbclassextend": "",
@@ -1154,7 +1165,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Image recovery web",
-            "updated": "2026-06-08T20:06:57+0000"
+            "updated": "2026-12-05T11:12:34+0000"
         },
         {
             "bbclassextend": "",
@@ -1162,7 +1173,7 @@
             "bugtracker": "",
             "configopts": " --disable-static",
             "description": "Python helper utility that orchestrates AMD System Boot Image (BOOT.BIN) selection and fall-back across the primary and recovery boot partitions.",
-            "filename": "python3-image-mgmt_1.1.bb",
+            "filename": "python3-image-mgmt_1.2.bb",
             "filepath": "recipes-support/python",
             "homepage": "",
             "id": 2462099,
@@ -1173,11 +1184,11 @@
             "pn": "python3-image-mgmt",
             "pr": "r0",
             "provides": "python3-image-mgmt ",
-            "pv": "1.1",
+            "pv": "1.2",
             "section": "base",
-            "srcrev": "41fe71a896acb3a8b9af42225c9b8643b583e6bf",
+            "srcrev": "5092f4beaa1a82c6137827a9c92782e3c9c27c05",
             "summary": "AMD System Boot Image Management Tool",
-            "updated": "2026-09-20T21:09:49+0000"
+            "updated": "2026-12-05T11:12:33+0000"
         },
         {
             "bbclassextend": "",
@@ -1189,7 +1200,7 @@
             "filepath": "recipes-core/images",
             "homepage": "",
             "id": 2462100,
-            "inherits": "bootgen-bif core-image create-spdx-image-3.0 create-spdx-sdk-3.0 gcc gcc-native gen-machine-conf image image-artifact-names image-postinst-intercepts image-types-imgrcvry image_types image_types_wic kernel-arch license_image nopackages overlayfs-etc popul",
+            "inherits": "bootgen-bif core-image create-spdx-image-3.0 create-spdx-sdk-3.0 gcc gcc-native image image-artifact-names image-postinst-intercepts image-types-imgrcvry image_types image_types_wic kernel-arch license_image nopackages overlayfs-etc populate_sdk_base popu",
             "layerbranch": 1077961,
             "license": "MIT",
             "pe": "",
@@ -1200,7 +1211,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Image capable of booting a image-recovery utility.",
-            "updated": "2026-05-28T01:05:50+0000"
+            "updated": "2026-12-05T11:12:35+0000"
         },
         {
             "bbclassextend": "",
@@ -1223,7 +1234,7 @@
             "section": "base",
             "srcrev": "",
             "summary": "Image_recovery specific libubootenv configuration files",
-            "updated": "2026-06-08T20:06:57+0000"
+            "updated": "2026-12-05T11:12:34+0000"
         }
     ],
     "wrtemplates": []

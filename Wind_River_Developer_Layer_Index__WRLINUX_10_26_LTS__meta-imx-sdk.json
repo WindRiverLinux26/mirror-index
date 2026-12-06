@@ -688,13 +688,6 @@
         },
         {
             "description": "",
-            "id": 44230,
-            "image_url": "",
-            "link_url": "",
-            "name": "5.0 5.1 5.2 5.3 6.0"
-        },
-        {
-            "description": "",
             "id": 44231,
             "image_url": "",
             "link_url": "",
@@ -762,6 +755,13 @@
             "image_url": "",
             "link_url": "",
             "name": "6.0 6.1"
+        },
+        {
+            "description": "",
+            "id": 44242,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 5.2 6.0"
         }
     ],
     "branches": [
@@ -774,7 +774,7 @@
             "short_description": "Wind River Linux 10_26 Long Term Support",
             "sort_priority": 4,
             "update_environment": null,
-            "updated": "2026-11-23T23:11:06+0000",
+            "updated": "2026-12-05T23:12:06+0000",
             "updates_enabled": true
         }
     ],
@@ -1013,7 +1013,7 @@
             "name": "meta-imx-bsp",
             "status": "P",
             "summary": "meta-imx/meta-imx-bsp",
-            "updated": "2024-05-09T07:05:01+0000",
+            "updated": "2026-12-03T08:12:52+0000",
             "usage_url": "",
             "vcs_url": "#BASE_URL#/meta-imx",
             "vcs_web_commit_url": "",

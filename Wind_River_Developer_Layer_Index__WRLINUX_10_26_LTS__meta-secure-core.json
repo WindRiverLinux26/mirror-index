@@ -688,13 +688,6 @@
         },
         {
             "description": "",
-            "id": 44230,
-            "image_url": "",
-            "link_url": "",
-            "name": "5.0 5.1 5.2 5.3 6.0"
-        },
-        {
-            "description": "",
             "id": 44231,
             "image_url": "",
             "link_url": "",
@@ -762,6 +755,13 @@
             "image_url": "",
             "link_url": "",
             "name": "6.0 6.1"
+        },
+        {
+            "description": "",
+            "id": 44242,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 5.2 6.0"
         }
     ],
     "branches": [
@@ -774,7 +774,7 @@
             "short_description": "Wind River Linux 10_26 Long Term Support",
             "sort_priority": 4,
             "update_environment": null,
-            "updated": "2026-11-23T23:11:06+0000",
+            "updated": "2026-12-05T23:12:06+0000",
             "updates_enabled": true
         }
     ],
@@ -787,10 +787,10 @@
             "id": 1075067,
             "layer": 1,
             "local_path": "",
-            "updated": "2026-11-24T01:11:53+0000",
-            "vcs_last_commit": "2026-11-14T12:11:36+0000",
-            "vcs_last_fetch": "2026-11-24T01:11:53+0000",
-            "vcs_last_rev": "822906eba18160cfdaef05685c7f4fc48306c854",
+            "updated": "2026-12-04T05:12:42+0000",
+            "vcs_last_commit": "2026-12-04T05:12:27+0000",
+            "vcs_last_fetch": "2026-12-04T05:12:42+0000",
+            "vcs_last_rev": "8fbc6b1c0094c18abc0e31d9c03eecd63b223f1e",
             "vcs_subdir": "meta",
             "version": "15",
             "yp_compatible_version": 44226
@@ -802,10 +802,10 @@
             "id": 1075088,
             "layer": 129,
             "local_path": "",
-            "updated": "2026-05-21T23:05:52+0000",
-            "vcs_last_commit": "2026-04-24T03:04:42+0000",
-            "vcs_last_fetch": "2026-05-21T23:05:52+0000",
-            "vcs_last_rev": "f33367d299a4146b8bc39262a53f38f315d02896",
+            "updated": "2026-12-04T10:12:01+0000",
+            "vcs_last_commit": "2026-12-04T09:12:35+0000",
+            "vcs_last_fetch": "2026-12-04T10:12:01+0000",
+            "vcs_last_rev": "d2b0c71e8e9c1a00504c7ccef3255f2576c0dafd",
             "vcs_subdir": "meta-signing-key",
             "version": null,
             "yp_compatible_version": 44229
@@ -817,10 +817,10 @@
             "id": 1075487,
             "layer": 149,
             "local_path": "",
-            "updated": "2026-05-21T23:05:05+0000",
-            "vcs_last_commit": "2026-04-08T03:04:52+0000",
-            "vcs_last_fetch": "2026-05-21T23:05:05+0000",
-            "vcs_last_rev": "df8e7a0d963ffc4e22a6ffba766029089bd0fa50",
+            "updated": "2026-12-04T10:12:10+0000",
+            "vcs_last_commit": "2026-05-27T20:05:19+0000",
+            "vcs_last_fetch": "2026-12-04T10:12:10+0000",
+            "vcs_last_rev": "39046a01747a59394b9ddc2fe5e6835038d731c3",
             "vcs_subdir": "meta-secure-core-common",
             "version": null,
             "yp_compatible_version": 44229

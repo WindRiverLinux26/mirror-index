@@ -688,13 +688,6 @@
         },
         {
             "description": "",
-            "id": 44230,
-            "image_url": "",
-            "link_url": "",
-            "name": "5.0 5.1 5.2 5.3 6.0"
-        },
-        {
-            "description": "",
             "id": 44231,
             "image_url": "",
             "link_url": "",
@@ -762,6 +755,13 @@
             "image_url": "",
             "link_url": "",
             "name": "6.0 6.1"
+        },
+        {
+            "description": "",
+            "id": 44242,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 5.2 6.0"
         }
     ],
     "branches": [
@@ -774,7 +774,7 @@
             "short_description": "Wind River Linux 10_26 Long Term Support",
             "sort_priority": 4,
             "update_environment": null,
-            "updated": "2026-11-23T23:11:06+0000",
+            "updated": "2026-12-05T23:12:06+0000",
             "updates_enabled": true
         }
     ],
@@ -787,13 +787,28 @@
             "id": 1075067,
             "layer": 1,
             "local_path": "",
-            "updated": "2026-11-24T01:11:53+0000",
-            "vcs_last_commit": "2026-11-14T12:11:36+0000",
-            "vcs_last_fetch": "2026-11-24T01:11:53+0000",
-            "vcs_last_rev": "822906eba18160cfdaef05685c7f4fc48306c854",
+            "updated": "2026-12-04T05:12:42+0000",
+            "vcs_last_commit": "2026-12-04T05:12:27+0000",
+            "vcs_last_fetch": "2026-12-04T05:12:42+0000",
+            "vcs_last_rev": "8fbc6b1c0094c18abc0e31d9c03eecd63b223f1e",
             "vcs_subdir": "meta",
             "version": "15",
             "yp_compatible_version": 44226
+        },
+        {
+            "actual_branch": "",
+            "branch": 492,
+            "collection": "openembedded-layer",
+            "id": 1075078,
+            "layer": 7,
+            "local_path": "",
+            "updated": "2026-12-04T15:12:19+0000",
+            "vcs_last_commit": "2026-12-04T12:12:03+0000",
+            "vcs_last_fetch": "2026-12-04T15:12:19+0000",
+            "vcs_last_rev": "b1040c42651beb0ed9e4252aa7f91d0f00cc622d",
+            "vcs_subdir": "meta-oe",
+            "version": "1",
+            "yp_compatible_version": 44228
         },
         {
             "actual_branch": "",
@@ -802,13 +817,13 @@
             "id": 1075121,
             "layer": 436,
             "local_path": "",
-            "updated": "2026-09-22T08:09:54+0000",
-            "vcs_last_commit": "2026-09-22T06:09:13+0000",
-            "vcs_last_fetch": "2026-09-22T08:09:54+0000",
-            "vcs_last_rev": "bdd17304edf8cc26644d56beafd225ea50c235e8",
+            "updated": "2026-12-05T11:12:52+0000",
+            "vcs_last_commit": "2026-11-20T17:11:07+0000",
+            "vcs_last_fetch": "2026-12-05T11:12:52+0000",
+            "vcs_last_rev": "d867d625aa6188bfb9a10bbebef3faaeb437e784",
             "vcs_subdir": "meta-xilinx-core",
             "version": null,
-            "yp_compatible_version": 44236
+            "yp_compatible_version": 44229
         },
         {
             "actual_branch": "",
@@ -817,13 +832,13 @@
             "id": 1075124,
             "layer": 561,
             "local_path": "",
-            "updated": "2026-09-20T21:09:00+0000",
-            "vcs_last_commit": "2026-08-28T07:08:21+0000",
-            "vcs_last_fetch": "2026-09-20T21:09:00+0000",
-            "vcs_last_rev": "b0deff9180dd758444b9dbeda2c5c13d87d153e8",
+            "updated": "2026-12-05T11:12:50+0000",
+            "vcs_last_commit": "2026-11-17T09:11:49+0000",
+            "vcs_last_fetch": "2026-12-05T11:12:50+0000",
+            "vcs_last_rev": "f65cd6656bb354c79bb14c76a3cc8f04c2ae8e4d",
             "vcs_subdir": "meta-xilinx-mali400",
             "version": null,
-            "yp_compatible_version": 44236
+            "yp_compatible_version": 44229
         }
     ],
     "layerDependencies": [
@@ -834,10 +849,22 @@
             "required": true
         },
         {
-            "dependency": 436,
-            "id": 154473,
+            "dependency": 7,
+            "id": 159161,
             "layerbranch": 1075124,
             "required": true
+        },
+        {
+            "dependency": 436,
+            "id": 159162,
+            "layerbranch": 1075124,
+            "required": true
+        },
+        {
+            "dependency": 575,
+            "id": 159163,
+            "layerbranch": 1075124,
+            "required": false
         }
     ],
     "layerItems": [
@@ -861,6 +888,25 @@
             "vcs_web_url": ""
         },
         {
+            "collection": "openembedded-layer",
+            "comparison": false,
+            "description": "Additional shared OE metadata",
+            "id": 7,
+            "index_preference": 0,
+            "layer_type": "A",
+            "mailing_list_url": "",
+            "name": "meta-oe",
+            "status": "P",
+            "summary": "Additional shared OE metadata",
+            "updated": "2018-05-30T22:05:13+0000",
+            "usage_url": "README",
+            "vcs_url": "#BASE_URL#/meta-openembedded",
+            "vcs_web_commit_url": "",
+            "vcs_web_file_base_url": "",
+            "vcs_web_tree_base_url": "",
+            "vcs_web_url": ""
+        },
+        {
             "collection": "xilinx",
             "comparison": false,
             "description": "This layer provides support for MicroBlaze, Zynq and ZynqMP.",
@@ -871,7 +917,7 @@
             "name": "meta-xilinx-core",
             "status": "P",
             "summary": "This layer provides support for MicroBlaze, Zynq and ZynqMP.",
-            "updated": "2022-03-03T00:03:48+0000",
+            "updated": "2026-12-03T08:12:52+0000",
             "usage_url": "",
             "vcs_url": "#BASE_URL#/meta-xilinx",
             "vcs_web_commit_url": "",
@@ -943,9 +989,9 @@
             "provides": "libmali-xlnx  virtual/libgles1 virtual/libgles2 virtual/egl virtual/libgbm",
             "pv": "r9p0-01rel0",
             "section": "base",
-            "srcrev": "644dc96597172e3cf15aea63b4ee947d421810aa",
+            "srcrev": "13dee33ded558d0b623cb99483f109dec0bc0d83",
             "summary": "Arm Mali-400 user-space GLES driver libraries for Zynq UltraScale+ MPSoC (EG/EV variants).",
-            "updated": "2026-06-08T20:06:02+0000"
+            "updated": "2026-12-05T11:12:50+0000"
         },
         {
             "bbclassextend": "",
@@ -973,29 +1019,6 @@
         {
             "bbclassextend": "",
             "blacklisted": "Not supported by Wind River Linux",
-            "bugtracker": "https://github.com/kmscon/kmscon/issues",
-            "configopts": "    -Delogind=disabled     -Dextra_debug=false     -Dfont_unifont=enabled     -Dsession_dummy=enabled     -Dsession_terminal=enabled     -Dtests=false     -Dvideo_fbdev=enabled    -Dfont_freetype=disabled  -Dfont_pango=disabled  -Dmulti_seat=disabled -Drenderer_gltex=enabled -Dvideo_drm3d=enabled  -Dvideo_drm2d=disabled",
-            "description": "    Kmscon is a simple terminal emulator based on linux kernel mode setting     (KMS). It is an attempt to replace the in-kernel VT implementation with     a userspace console. ",
-            "filename": "kmscon_9.3.3.bb",
-            "filepath": "recipes-graphics/kmscon",
-            "homepage": "https://github.com/kmscon/kmscon",
-            "id": 2461647,
-            "inherits": "gcc gcc-native meson meson-routines pkgconfig python3-dir python3native qemu siteinfo systemd",
-            "layerbranch": 1075124,
-            "license": "MIT",
-            "pe": "",
-            "pn": "kmscon",
-            "pr": "r0",
-            "provides": "kmscon ",
-            "pv": "9.3.3",
-            "section": "graphics",
-            "srcrev": "03e50c7db0489daaa41b5f62946fd6aaeab63a6e",
-            "summary": "Simple terminal emulator based on linux kernel mode setting (KMS).",
-            "updated": "2026-06-08T20:06:02+0000"
-        },
-        {
-            "bbclassextend": "",
-            "blacklisted": "Not supported by Wind River Linux",
             "bugtracker": "https://github.com/kmscon/libtsm/issues",
             "configopts": "      -Dextra_debug=false     -Dtests=false     -Dgtktsm=false ",
             "description": "    TSM is a state machine for DEC VT100-VT520 compatible terminal emulators.     It tries to support all common standards while keeping compatibility to     existing emulators like xterm, gnome-terminal, konsole, etc.     TSM itself does not provide any rendering nor window management. It is a     simple plain state machine without any external dependencies. It can be     used to implement terminal emulators, but also to implement other     applications that need to interpret terminal escape sequences. ",
@@ -1015,6 +1038,29 @@
             "srcrev": "6cdacfc452bf29d98e297fe3a96e55e94a88ce3e",
             "summary": "Terminal Emulator State Machine",
             "updated": "2026-06-08T20:06:03+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": "     -DCMAKE_BUILD_TYPE=Release     -DSDK_PLATFORM_TARGET=  ",
+            "description": "OpenGL ES, OpenCL and Vulkan sample applications from the AMD GPU Unified SDK, with their runtime assets, installed under /usr/share/gpu-unified-sdk and classified into opencl/, vulkan/ and one opengles/<backend>/ directory per OpenGL ES windowing backend (grouped further into opengl_es_2.0/ and opengl_es_3.0/). SDK_PLATFORM selects the backend (wayland | x11 | fbdev), and also accepts a space-separated list or \\\"all\\\" to ship several; the OpenCL and Vulkan samples are backend independent and built once.",
+            "filename": "gpu-unified-sdk_1.0.bb",
+            "filepath": "recipes-graphics/gpu-unified-sdk",
+            "homepage": "https://github.com/Xilinx/gpu-unified-sdk",
+            "id": 2551195,
+            "inherits": "cmake features_check gcc gcc-native pkgconfig",
+            "layerbranch": 1075124,
+            "license": "BSD-3-Clause",
+            "pe": "",
+            "pn": "gpu-unified-sdk",
+            "pr": "r0",
+            "provides": "gpu-unified-sdk ",
+            "pv": "1.0+git",
+            "section": "graphics",
+            "srcrev": "710772bd1f3bf9e9e6fb736748bc6a2930bd87d3",
+            "summary": "AMD GPU Unified SDK samples (OpenGL ES, OpenCL, Vulkan)",
+            "updated": "2026-12-05T11:12:50+0000"
         }
     ],
     "wrtemplates": []
