@@ -774,7 +774,7 @@
             "short_description": "Wind River Linux 10_26 Long Term Support",
             "sort_priority": 4,
             "update_environment": null,
-            "updated": "2026-12-07T23:12:05+0000",
+            "updated": "2026-12-10T23:12:06+0000",
             "updates_enabled": true
         }
     ],
@@ -847,10 +847,10 @@
             "id": 1075125,
             "layer": 49,
             "local_path": "",
-            "updated": "2026-12-04T15:12:39+0000",
-            "vcs_last_commit": "2026-12-04T14:12:01+0000",
-            "vcs_last_fetch": "2026-12-04T15:12:39+0000",
-            "vcs_last_rev": "eb192009434727156e596f4147833b71e25eacf5",
+            "updated": "2026-12-11T00:12:09+0000",
+            "vcs_last_commit": "2026-12-10T23:12:32+0000",
+            "vcs_last_fetch": "2026-12-11T00:12:09+0000",
+            "vcs_last_rev": "20327952d897a307ce585630dc84292715f0cd81",
             "vcs_subdir": "",
             "version": "2",
             "yp_compatible_version": 44213
@@ -907,10 +907,10 @@
             "id": 1078852,
             "layer": 556,
             "local_path": "",
-            "updated": "2026-12-04T15:12:22+0000",
-            "vcs_last_commit": "2026-12-04T14:12:02+0000",
-            "vcs_last_fetch": "2026-12-04T15:12:22+0000",
-            "vcs_last_rev": "c969df61ae213d55996a8a3cdb3e5ef6a5b97466",
+            "updated": "2026-12-11T00:12:26+0000",
+            "vcs_last_commit": "2026-12-10T23:12:06+0000",
+            "vcs_last_fetch": "2026-12-11T00:12:26+0000",
+            "vcs_last_rev": "3cdcf46048e10d0e5fa0cc9e51a05ff8311600e1",
             "vcs_subdir": "",
             "version": "1",
             "yp_compatible_version": 44227
@@ -997,7 +997,7 @@
             "name": "wrlinux",
             "status": "P",
             "summary": "Wind River Linux distribution definitions",
-            "updated": "2018-05-30T22:05:16+0000",
+            "updated": "2026-12-10T06:12:03+0000",
             "usage_url": "README",
             "vcs_url": "#BASE_URL#/wrlinux",
             "vcs_web_commit_url": "",
@@ -1145,7 +1145,7 @@
             "id": 113875,
             "layerbranch": 1078852,
             "name": "amd-zynq",
-            "updated": "2026-12-04T15:12:22+0000"
+            "updated": "2026-12-11T00:12:26+0000"
         }
     ],
     "recipes": [
