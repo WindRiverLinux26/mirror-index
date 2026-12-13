@@ -1,0 +1,1291 @@
+{
+    "CFG": {
+        "BRANCH": "WRLINUX_10_26_LTS_RCPL0002",
+        "CACHE": "config/index-cache/layers_wrs_com",
+        "DESCRIPTION": "Wind River Developer Layer Index",
+        "TYPE": "restapi-web",
+        "URL": "http://layers.wrs.com/layerindex/api/"
+    },
+    "YPCompatibleVersions": [
+        {
+            "description": "",
+            "id": 2,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud wrl"
+        },
+        {
+            "description": "",
+            "id": 3,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud"
+        },
+        {
+            "description": "",
+            "id": 4,
+            "image_url": "",
+            "link_url": "",
+            "name": "sumo thud"
+        },
+        {
+            "description": "",
+            "id": 5,
+            "image_url": "",
+            "link_url": "",
+            "name": "rocko"
+        },
+        {
+            "description": "",
+            "id": 6,
+            "image_url": "",
+            "link_url": "",
+            "name": "rocko sumo thud"
+        },
+        {
+            "description": "",
+            "id": 7,
+            "image_url": "",
+            "link_url": "",
+            "name": "sumo thud wrl"
+        },
+        {
+            "description": "",
+            "id": 8,
+            "image_url": "",
+            "link_url": "",
+            "name": "rocko wrl"
+        },
+        {
+            "description": "",
+            "id": 9,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud warrior"
+        },
+        {
+            "description": "",
+            "id": 11,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud warrior wrl"
+        },
+        {
+            "description": "",
+            "id": 16,
+            "image_url": "",
+            "link_url": "",
+            "name": "sumo"
+        },
+        {
+            "description": "",
+            "id": 97,
+            "image_url": "",
+            "link_url": "",
+            "name": "warrior zeus"
+        },
+        {
+            "description": "",
+            "id": 98,
+            "image_url": "",
+            "link_url": "",
+            "name": "zeus"
+        },
+        {
+            "description": "",
+            "id": 99,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud warrior zeus"
+        },
+        {
+            "description": "",
+            "id": 100,
+            "image_url": "",
+            "link_url": "",
+            "name": "wrl zeus"
+        },
+        {
+            "description": "",
+            "id": 101,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud warrior wrl zeus"
+        },
+        {
+            "description": "",
+            "id": 102,
+            "image_url": "",
+            "link_url": "",
+            "name": "warrior wrl zeus"
+        },
+        {
+            "description": "",
+            "id": 103,
+            "image_url": "",
+            "link_url": "",
+            "name": "sumo thud warrior zeus"
+        },
+        {
+            "description": "",
+            "id": 275,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud zeus"
+        },
+        {
+            "description": "",
+            "id": 1808,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud wrl zeus"
+        },
+        {
+            "description": "",
+            "id": 1809,
+            "image_url": "",
+            "link_url": "",
+            "name": "gatesgarth hardknott"
+        },
+        {
+            "description": "",
+            "id": 15718,
+            "image_url": "",
+            "link_url": "",
+            "name": "hardknott"
+        },
+        {
+            "description": "",
+            "id": 16389,
+            "image_url": "",
+            "link_url": "",
+            "name": "hardknott wrl"
+        },
+        {
+            "description": "",
+            "id": 27299,
+            "image_url": "",
+            "link_url": "",
+            "name": "honister"
+        },
+        {
+            "description": "",
+            "id": 30256,
+            "image_url": "",
+            "link_url": "",
+            "name": "hardknott honister"
+        },
+        {
+            "description": "",
+            "id": 36944,
+            "image_url": "",
+            "link_url": "",
+            "name": "gatesgarth hardknott honi"
+        },
+        {
+            "description": "",
+            "id": 42542,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.7 3.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 42544,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.3"
+        },
+        {
+            "description": "",
+            "id": 42545,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.3 wrl"
+        },
+        {
+            "description": "",
+            "id": 42546,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.3 3.4"
+        },
+        {
+            "description": "",
+            "id": 42547,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.4"
+        },
+        {
+            "description": "",
+            "id": 42549,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.1 3.2 3.3 3.4"
+        },
+        {
+            "description": "",
+            "id": 42551,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.4 wrl"
+        },
+        {
+            "description": "",
+            "id": 42552,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.2 3.3"
+        },
+        {
+            "description": "",
+            "id": 42553,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6 wrl"
+        },
+        {
+            "description": "",
+            "id": 42554,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6 2.7 3.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 42555,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.5 2.6"
+        },
+        {
+            "description": "",
+            "id": 42556,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6 2.7"
+        },
+        {
+            "description": "",
+            "id": 42558,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6"
+        },
+        {
+            "description": "",
+            "id": 42559,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.4 2.5 2.6"
+        },
+        {
+            "description": "",
+            "id": 42560,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.5 2.6 wrl"
+        },
+        {
+            "description": "",
+            "id": 42561,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6 2.7 3.0"
+        },
+        {
+            "description": "",
+            "id": 42562,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.7 3.0"
+        },
+        {
+            "description": "",
+            "id": 42563,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.7 3.0 3.1 3.2 3.3"
+        },
+        {
+            "description": "",
+            "id": 42564,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 42565,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.5 2.6 2.7 3.0"
+        },
+        {
+            "description": "",
+            "id": 42566,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.4"
+        },
+        {
+            "description": "",
+            "id": 42567,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.2 3.3 3.4"
+        },
+        {
+            "description": "",
+            "id": 42568,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6 3.0"
+        },
+        {
+            "description": "",
+            "id": 42569,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.0"
+        },
+        {
+            "description": "",
+            "id": 42570,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6 3.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 42579,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0"
+        },
+        {
+            "description": "",
+            "id": 42580,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 42581,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.1 3.2 3.3 3.4 4.0"
+        },
+        {
+            "description": "",
+            "id": 42582,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.4 4.0"
+        },
+        {
+            "description": "",
+            "id": 42583,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.1 3.3 3.4 4.0"
+        },
+        {
+            "description": "",
+            "id": 42585,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.1"
+        },
+        {
+            "description": "",
+            "id": 42588,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.2 3.3 3.4 4.0"
+        },
+        {
+            "description": "",
+            "id": 42589,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.7 3.0 3.2 3.3 3.4 4.0"
+        },
+        {
+            "description": "",
+            "id": 42594,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.1 4.2"
+        },
+        {
+            "description": "",
+            "id": 42596,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.2 wrl"
+        },
+        {
+            "description": "",
+            "id": 42597,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.2"
+        },
+        {
+            "description": "",
+            "id": 42598,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.1 4.2"
+        },
+        {
+            "description": "",
+            "id": 42599,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.1 4.0 4.1 4.2"
+        },
+        {
+            "description": "",
+            "id": 44173,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.2 3.3 3.4 4.0 4.1 4.2"
+        },
+        {
+            "description": "",
+            "id": 44174,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.1 4.2 wrl"
+        },
+        {
+            "description": "",
+            "id": 44175,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.2 wrl"
+        },
+        {
+            "description": "",
+            "id": 44176,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.2"
+        },
+        {
+            "description": "",
+            "id": 44178,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.3"
+        },
+        {
+            "description": "",
+            "id": 44179,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.3 3.4 4.0 4.1 4.2 4.3"
+        },
+        {
+            "description": "",
+            "id": 44181,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.1 4.2 4.3"
+        },
+        {
+            "description": "",
+            "id": 44186,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.0 3.1 4.2 wrl"
+        },
+        {
+            "description": "",
+            "id": 44187,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 44188,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0"
+        },
+        {
+            "description": "",
+            "id": 44189,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.3 5.0"
+        },
+        {
+            "description": "",
+            "id": 44190,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.1 4.2 4.3 5.0"
+        },
+        {
+            "description": "",
+            "id": 44191,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 5.0"
+        },
+        {
+            "description": "",
+            "id": 44192,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.3 5.0"
+        },
+        {
+            "description": "",
+            "id": 44193,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.1 4.2 4.3 5.0"
+        },
+        {
+            "description": "",
+            "id": 44195,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.2 4.3 5.0"
+        },
+        {
+            "description": "",
+            "id": 44202,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.4 4.0 4.1 4.2 4.3 5.0"
+        },
+        {
+            "description": "",
+            "id": 44204,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.2 wrl"
+        },
+        {
+            "description": "",
+            "id": 44205,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.1 5.2"
+        },
+        {
+            "description": "",
+            "id": 44206,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.2"
+        },
+        {
+            "description": "",
+            "id": 44207,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 5.1 5.2"
+        },
+        {
+            "description": "",
+            "id": 44208,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.1 4.2 4.3 5.0 5.1 5.2"
+        },
+        {
+            "description": "",
+            "id": 44209,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 5.0 5.1 5.2"
+        },
+        {
+            "description": "",
+            "id": 44212,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.2 5.3"
+        },
+        {
+            "description": "",
+            "id": 44213,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.3 wrl"
+        },
+        {
+            "description": "",
+            "id": 44214,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.3"
+        },
+        {
+            "description": "",
+            "id": 44217,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 5.0 5.2"
+        },
+        {
+            "description": "",
+            "id": 44223,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.2 5.0 5.3 6.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 44224,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.2 5.0 5.2 5.3 6.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 44225,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 5.2"
+        },
+        {
+            "description": "",
+            "id": 44226,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.3 6.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 44227,
+            "image_url": "",
+            "link_url": "",
+            "name": "6.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 44228,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.3 6.0"
+        },
+        {
+            "description": "",
+            "id": 44229,
+            "image_url": "",
+            "link_url": "",
+            "name": "6.0"
+        },
+        {
+            "description": "",
+            "id": 44231,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.2 4.3 5.0 5.1 5.2 5.3"
+        },
+        {
+            "description": "",
+            "id": 44232,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.3 5.0 5.1 5.2 5.3 6.0"
+        },
+        {
+            "description": "",
+            "id": 44234,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.3 6.0 6.1 wrl"
+        },
+        {
+            "description": "",
+            "id": 44235,
+            "image_url": "",
+            "link_url": "",
+            "name": "6.1 wrl"
+        },
+        {
+            "description": "",
+            "id": 44236,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 6.0"
+        },
+        {
+            "description": "",
+            "id": 44237,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.3 6.0 6.1"
+        },
+        {
+            "description": "",
+            "id": 44238,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.2 5.3 6.0"
+        },
+        {
+            "description": "",
+            "id": 44239,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 5.3 6.0"
+        },
+        {
+            "description": "",
+            "id": 44240,
+            "image_url": "",
+            "link_url": "",
+            "name": "6.1"
+        },
+        {
+            "description": "",
+            "id": 44241,
+            "image_url": "",
+            "link_url": "",
+            "name": "6.0 6.1"
+        },
+        {
+            "description": "",
+            "id": 44242,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 5.2 6.0"
+        }
+    ],
+    "branches": [
+        {
+            "bitbake_branch": "WRLINUX_10_26_LTS_RCPL0002",
+            "comparison": false,
+            "hidden": false,
+            "id": 507,
+            "name": "WRLINUX_10_26_LTS_RCPL0002",
+            "short_description": "WRLinux 10_26 LTS RCPL 0002",
+            "sort_priority": 5,
+            "update_environment": null,
+            "updated": "2026-12-11T23:12:09+0000",
+            "updates_enabled": true
+        }
+    ],
+    "distros": [],
+    "layerBranches": [
+        {
+            "actual_branch": "",
+            "branch": 507,
+            "collection": "altera-bsp",
+            "id": 1093389,
+            "layer": 591,
+            "local_path": "",
+            "updated": "2026-12-11T06:12:58+0000",
+            "vcs_last_commit": "2026-12-10T14:12:00+0000",
+            "vcs_last_fetch": "2026-12-11T06:12:58+0000",
+            "vcs_last_rev": "0322cb14ca453a831475b52a5f3a00aef9e69206",
+            "vcs_subdir": "meta-altera-bsp",
+            "version": null,
+            "yp_compatible_version": 44229
+        }
+    ],
+    "layerDependencies": [],
+    "layerItems": [
+        {
+            "collection": "altera-bsp",
+            "comparison": false,
+            "description": "# meta-altera-bsp\nThis bitbake layer contains Altera SoCFPGA BSP metadata such as machine configurations, boot firmware components and embedded Linux kernel.\n",
+            "id": 591,
+            "index_preference": 0,
+            "layer_type": "B",
+            "mailing_list_url": "",
+            "name": "meta-altera-bsp",
+            "status": "P",
+            "summary": "meta-altera-bsp",
+            "updated": "2026-12-03T08:12:52+0000",
+            "usage_url": "",
+            "vcs_url": "#BASE_URL#/meta-altera-fpga",
+            "vcs_web_commit_url": "",
+            "vcs_web_file_base_url": "",
+            "vcs_web_tree_base_url": "",
+            "vcs_web_url": ""
+        }
+    ],
+    "machines": [
+        {
+            "description": " Agilex5 SoCFPGA",
+            "id": 118339,
+            "layerbranch": 1093389,
+            "name": "agilex5e_013b",
+            "updated": "2026-12-04T08:12:55+0000"
+        },
+        {
+            "description": " Agilex5 DE25 Nano (Terasic)",
+            "id": 118340,
+            "layerbranch": 1093389,
+            "name": "agilex5e_de25_nano",
+            "updated": "2026-12-04T08:12:55+0000"
+        },
+        {
+            "description": " Agilex3 SoCFPGA",
+            "id": 118341,
+            "layerbranch": 1093389,
+            "name": "agilex3",
+            "updated": "2026-12-04T08:12:55+0000"
+        },
+        {
+            "description": " Agilex5 SoCFPGA",
+            "id": 118342,
+            "layerbranch": 1093389,
+            "name": "agilex5e",
+            "updated": "2026-12-04T08:12:55+0000"
+        }
+    ],
+    "recipes": [
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "",
+            "filename": "u-boot-socfpga_v2025.10.bb",
+            "filepath": "recipes-bsp/u-boot",
+            "homepage": "http://www.denx.de/wiki/U-Boot/WebHome",
+            "id": 2551163,
+            "inherits": "cml1 deploy gcc gcc-native kernel-arch python3-dir python3native uboot-config uboot-extlinux-config uboot-sign",
+            "layerbranch": 1093389,
+            "license": "GPL-2.0-or-later",
+            "pe": "1",
+            "pn": "u-boot-socfpga",
+            "pr": "r0",
+            "provides": "u-boot-socfpga virtual/bootloader",
+            "pv": "v2025.10+gitX",
+            "section": "bootloaders",
+            "srcrev": "a0db71cfad37d884e57fd49299b84df214bae9fd",
+            "summary": "Universal Boot Loader for embedded devices",
+            "updated": "2026-12-04T08:12:56+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "",
+            "filename": "u-boot-socfpga_v2025.01.bb",
+            "filepath": "recipes-bsp/u-boot",
+            "homepage": "http://www.denx.de/wiki/U-Boot/WebHome",
+            "id": 2551164,
+            "inherits": "cml1 deploy gcc gcc-native kernel-arch python3-dir python3native uboot-config uboot-extlinux-config uboot-sign",
+            "layerbranch": 1093389,
+            "license": "GPL-2.0-or-later",
+            "pe": "1",
+            "pn": "u-boot-socfpga",
+            "pr": "r0",
+            "provides": "u-boot-socfpga virtual/bootloader",
+            "pv": "v2025.01+gitX",
+            "section": "bootloaders",
+            "srcrev": "cd3a9044d66128bc67c4ce60eb752ac528620f54",
+            "summary": "Universal Boot Loader for embedded devices",
+            "updated": "2026-12-04T08:12:56+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "",
+            "filename": "u-boot-socfpga_v2026.01.bb",
+            "filepath": "recipes-bsp/u-boot",
+            "homepage": "http://www.denx.de/wiki/U-Boot/WebHome",
+            "id": 2551165,
+            "inherits": "cml1 deploy gcc gcc-native kernel-arch python3-dir python3native uboot-config uboot-extlinux-config uboot-sign",
+            "layerbranch": 1093389,
+            "license": "GPL-2.0-or-later",
+            "pe": "1",
+            "pn": "u-boot-socfpga",
+            "pr": "r0",
+            "provides": "u-boot-socfpga virtual/bootloader",
+            "pv": "v2026.01+gitX",
+            "section": "bootloaders",
+            "srcrev": "6e59447316d06b25ca98caaa5c16787f5c74e862",
+            "summary": "Universal Boot Loader for embedded devices",
+            "updated": "2026-12-04T08:12:56+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "",
+            "filename": "u-boot-socfpga_v2025.07.bb",
+            "filepath": "recipes-bsp/u-boot",
+            "homepage": "http://www.denx.de/wiki/U-Boot/WebHome",
+            "id": 2551166,
+            "inherits": "cml1 deploy gcc gcc-native kernel-arch python3-dir python3native uboot-config uboot-extlinux-config uboot-sign",
+            "layerbranch": 1093389,
+            "license": "GPL-2.0-or-later",
+            "pe": "1",
+            "pn": "u-boot-socfpga",
+            "pr": "r0",
+            "provides": "u-boot-socfpga virtual/bootloader",
+            "pv": "v2025.07+gitX",
+            "section": "bootloaders",
+            "srcrev": "e5f40a8ed1ec65f20c4e2491bfe8e738efce6d94",
+            "summary": "Universal Boot Loader for embedded devices",
+            "updated": "2026-12-04T08:12:56+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "",
+            "filename": "u-boot-socfpga_v2024.07.bb",
+            "filepath": "recipes-bsp/u-boot",
+            "homepage": "http://www.denx.de/wiki/U-Boot/WebHome",
+            "id": 2551167,
+            "inherits": "cml1 deploy gcc gcc-native kernel-arch python3-dir python3native uboot-config uboot-extlinux-config uboot-sign",
+            "layerbranch": 1093389,
+            "license": "GPL-2.0-or-later",
+            "pe": "1",
+            "pn": "u-boot-socfpga",
+            "pr": "r0",
+            "provides": "u-boot-socfpga virtual/bootloader",
+            "pv": "v2024.07+gitX",
+            "section": "bootloaders",
+            "srcrev": "0dad0a0a4781fdcf8a3abcecdf563bff7f07606e",
+            "summary": "Universal Boot Loader for embedded devices",
+            "updated": "2026-12-04T08:12:57+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "",
+            "filename": "u-boot-socfpga-scr.bb",
+            "filepath": "recipes-bsp/u-boot",
+            "homepage": "",
+            "id": 2551168,
+            "inherits": "deploy gcc gcc-native nopackages",
+            "layerbranch": 1093389,
+            "license": "MIT",
+            "pe": "",
+            "pn": "u-boot-socfpga-scr",
+            "pr": "r0",
+            "provides": "u-boot-socfpga-scr ",
+            "pv": "1.0",
+            "section": "base",
+            "srcrev": "",
+            "summary": "U-boot boot scripts for Altera SoCFPGA devices",
+            "updated": "2026-12-04T08:12:57+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "",
+            "filename": "u-boot-socfpga_v2026.04.bb",
+            "filepath": "recipes-bsp/u-boot",
+            "homepage": "http://www.denx.de/wiki/U-Boot/WebHome",
+            "id": 2551169,
+            "inherits": "cml1 deploy gcc gcc-native kernel-arch python3-dir python3native uboot-config uboot-extlinux-config uboot-sign",
+            "layerbranch": 1093389,
+            "license": "GPL-2.0-or-later",
+            "pe": "1",
+            "pn": "u-boot-socfpga",
+            "pr": "r0",
+            "provides": "u-boot-socfpga virtual/bootloader",
+            "pv": "v2026.04+gitX",
+            "section": "bootloaders",
+            "srcrev": "e09d6fcc95f33b8a60377103f6e37e635660a3ee",
+            "summary": "Universal Boot Loader for embedded devices",
+            "updated": "2026-12-04T08:12:57+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "",
+            "filename": "u-boot-socfpga_v2025.04.bb",
+            "filepath": "recipes-bsp/u-boot",
+            "homepage": "http://www.denx.de/wiki/U-Boot/WebHome",
+            "id": 2551170,
+            "inherits": "cml1 deploy gcc gcc-native kernel-arch python3-dir python3native uboot-config uboot-extlinux-config uboot-sign",
+            "layerbranch": 1093389,
+            "license": "GPL-2.0-or-later",
+            "pe": "1",
+            "pn": "u-boot-socfpga",
+            "pr": "r0",
+            "provides": "u-boot-socfpga virtual/bootloader",
+            "pv": "v2025.04+gitX",
+            "section": "bootloaders",
+            "srcrev": "08197d3d7344b6d32f3ac6154771f2412a50d967",
+            "summary": "Universal Boot Loader for embedded devices",
+            "updated": "2026-12-04T08:12:57+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "",
+            "filename": "u-boot-socfpga-env-var.bb",
+            "filepath": "recipes-bsp/u-boot",
+            "homepage": "",
+            "id": 2551171,
+            "inherits": "deploy gcc gcc-native nopackages",
+            "layerbranch": 1093389,
+            "license": "MIT",
+            "pe": "",
+            "pn": "u-boot-socfpga-env-var",
+            "pr": "r0",
+            "provides": "u-boot-socfpga-env-var ",
+            "pv": "1.0",
+            "section": "base",
+            "srcrev": "",
+            "summary": "U-boot boot environment for Altera SoCFPGA devices",
+            "updated": "2026-12-04T08:12:57+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "Devicetree addons for Altera SoCFPGA Development Kit examples",
+            "filename": "device-tree.bb",
+            "filepath": "recipes-bsp/device-tree",
+            "homepage": "",
+            "id": 2551172,
+            "inherits": "deploy devicetree gcc gcc-native kernel-arch",
+            "layerbranch": 1093389,
+            "license": "MIT & GPL-2.0-only",
+            "pe": "",
+            "pn": "device-tree",
+            "pr": "r0",
+            "provides": "device-tree virtual/dtb",
+            "pv": "1.0",
+            "section": "bsp",
+            "srcrev": "",
+            "summary": "Altera SoCFPGA Development Kit devicetrees",
+            "updated": "2026-12-04T08:12:57+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "ARM Trusted Firmware",
+            "filename": "arm-trusted-firmware_v2.13.bb",
+            "filepath": "recipes-bsp/arm-trusted-firmware",
+            "homepage": "",
+            "id": 2551173,
+            "inherits": "deploy gcc gcc-native",
+            "layerbranch": 1093389,
+            "license": "BSD-3-Clause",
+            "pe": "",
+            "pn": "arm-trusted-firmware",
+            "pr": "r0",
+            "provides": "arm-trusted-firmware arm-trusted-firmware",
+            "pv": "v2.13",
+            "section": "base",
+            "srcrev": "376b6cd83a2ad2cc18189370fdeed2d658d2532d",
+            "summary": "",
+            "updated": "2026-12-04T08:12:57+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "ARM Trusted Firmware",
+            "filename": "arm-trusted-firmware_v2.11.bb",
+            "filepath": "recipes-bsp/arm-trusted-firmware",
+            "homepage": "",
+            "id": 2551174,
+            "inherits": "deploy gcc gcc-native",
+            "layerbranch": 1093389,
+            "license": "BSD-3-Clause",
+            "pe": "",
+            "pn": "arm-trusted-firmware",
+            "pr": "r0",
+            "provides": "arm-trusted-firmware arm-trusted-firmware",
+            "pv": "v2.11",
+            "section": "base",
+            "srcrev": "fbf2b01a916c14e86ee1a95926fb99c6d0005dd7",
+            "summary": "",
+            "updated": "2026-12-04T08:12:57+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "ARM Trusted Firmware",
+            "filename": "arm-trusted-firmware_v2.12.bb",
+            "filepath": "recipes-bsp/arm-trusted-firmware",
+            "homepage": "",
+            "id": 2551175,
+            "inherits": "deploy gcc gcc-native",
+            "layerbranch": 1093389,
+            "license": "BSD-3-Clause",
+            "pe": "",
+            "pn": "arm-trusted-firmware",
+            "pr": "r0",
+            "provides": "arm-trusted-firmware arm-trusted-firmware",
+            "pv": "v2.12",
+            "section": "base",
+            "srcrev": "b51695f4f8ee345738bf7c6e0a8edc1d4d637cdf",
+            "summary": "",
+            "updated": "2026-12-04T08:12:58+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "ARM Trusted Firmware",
+            "filename": "arm-trusted-firmware_v2.14.bb",
+            "filepath": "recipes-bsp/arm-trusted-firmware",
+            "homepage": "",
+            "id": 2551176,
+            "inherits": "deploy gcc gcc-native",
+            "layerbranch": 1093389,
+            "license": "BSD-3-Clause",
+            "pe": "",
+            "pn": "arm-trusted-firmware",
+            "pr": "r0",
+            "provides": "arm-trusted-firmware arm-trusted-firmware",
+            "pv": "v2.14",
+            "section": "base",
+            "srcrev": "2ea5afda7f34774ddcc677fb3a728fa57f780a1e",
+            "summary": "",
+            "updated": "2026-12-04T08:12:58+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "Linux Kernel for Altera SoCFPGA",
+            "filename": "linux-socfpga-lts_6.18.bb",
+            "filepath": "recipes-kernel/linux",
+            "homepage": "https://www.yoctoproject.org/",
+            "id": 2551177,
+            "inherits": "cml1 deploy features_check gcc gcc-native image-artifact-names kernel kernel-arch kernel-artifact-names kernel-devicetree kernel-module-split kernel-uboot kernel-uimage kernel-yocto linux-kernel-base pkgconfig",
+            "layerbranch": 1093389,
+            "license": "GPL-2.0-with-Linux-syscall-note",
+            "pe": "",
+            "pn": "linux-socfpga-lts",
+            "pr": "r0",
+            "provides": "linux-socfpga-lts  virtual/kernel",
+            "pv": "6.18.20-lts+gitX",
+            "section": "kernel",
+            "srcrev": "d8e46bd82a1e1dbbc641db7f0f57d7ddeb2621b1",
+            "summary": "Linux kernel",
+            "updated": "2026-12-04T08:12:58+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "Linux Kernel for Altera SoCFPGA",
+            "filename": "linux-socfpga_6.6.bb",
+            "filepath": "recipes-kernel/linux",
+            "homepage": "https://www.yoctoproject.org/",
+            "id": 2551178,
+            "inherits": "cml1 deploy features_check gcc gcc-native image-artifact-names kernel kernel-arch kernel-artifact-names kernel-devicetree kernel-module-split kernel-uboot kernel-uimage kernel-yocto linux-kernel-base pkgconfig",
+            "layerbranch": 1093389,
+            "license": "GPL-2.0-with-Linux-syscall-note",
+            "pe": "",
+            "pn": "linux-socfpga",
+            "pr": "r0",
+            "provides": "linux-socfpga  virtual/kernel",
+            "pv": "6.6+gitX",
+            "section": "kernel",
+            "srcrev": "8e56f4dd61552e0c33b6b36107457188c2cc0406",
+            "summary": "Linux kernel",
+            "updated": "2026-12-04T08:12:58+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "Linux Kernel for Altera SoCFPGA",
+            "filename": "linux-socfpga-lts_6.12.bb",
+            "filepath": "recipes-kernel/linux",
+            "homepage": "https://www.yoctoproject.org/",
+            "id": 2551179,
+            "inherits": "cml1 deploy features_check gcc gcc-native image-artifact-names kernel kernel-arch kernel-artifact-names kernel-devicetree kernel-module-split kernel-uboot kernel-uimage kernel-yocto linux-kernel-base pkgconfig",
+            "layerbranch": 1093389,
+            "license": "GPL-2.0-with-Linux-syscall-note",
+            "pe": "",
+            "pn": "linux-socfpga-lts",
+            "pr": "r0",
+            "provides": "linux-socfpga-lts  virtual/kernel",
+            "pv": "6.12.43-lts+gitX",
+            "section": "kernel",
+            "srcrev": "4ce49ba4bd8f598ff39e77b5d3d8c0bac1c9dcb1",
+            "summary": "Linux kernel",
+            "updated": "2026-12-04T08:12:58+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "Linux Kernel for Altera SoCFPGA",
+            "filename": "linux-socfpga-lts_6.6.bb",
+            "filepath": "recipes-kernel/linux",
+            "homepage": "https://www.yoctoproject.org/",
+            "id": 2551180,
+            "inherits": "cml1 deploy features_check gcc gcc-native image-artifact-names kernel kernel-arch kernel-artifact-names kernel-devicetree kernel-module-split kernel-uboot kernel-uimage kernel-yocto linux-kernel-base pkgconfig",
+            "layerbranch": 1093389,
+            "license": "GPL-2.0-with-Linux-syscall-note",
+            "pe": "",
+            "pn": "linux-socfpga-lts",
+            "pr": "r0",
+            "provides": "linux-socfpga-lts  virtual/kernel",
+            "pv": "6.6.51-lts+gitX",
+            "section": "kernel",
+            "srcrev": "7dddbad0a3a725b140b8fc4621159cd4628374a8",
+            "summary": "Linux kernel",
+            "updated": "2026-12-04T08:12:58+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": "",
+            "description": "",
+            "filename": "fpga-bitstream.bb",
+            "filepath": "recipes-fpga/fpga-bitstream",
+            "homepage": "",
+            "id": 2551181,
+            "inherits": "",
+            "layerbranch": 1093389,
+            "license": "",
+            "pe": "",
+            "pn": "fpga-bitstream",
+            "pr": "",
+            "provides": "",
+            "pv": "1.0",
+            "section": "",
+            "srcrev": "",
+            "summary": "",
+            "updated": "2026-12-04T08:12:58+0000"
+        }
+    ],
+    "wrtemplates": []
+}

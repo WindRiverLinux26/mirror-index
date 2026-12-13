@@ -1,0 +1,1215 @@
+{
+    "CFG": {
+        "BRANCH": "WRLINUX_10_26_LTS_RCPL0002",
+        "CACHE": "config/index-cache/layers_wrs_com",
+        "DESCRIPTION": "Wind River Developer Layer Index",
+        "TYPE": "restapi-web",
+        "URL": "http://layers.wrs.com/layerindex/api/"
+    },
+    "YPCompatibleVersions": [
+        {
+            "description": "",
+            "id": 2,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud wrl"
+        },
+        {
+            "description": "",
+            "id": 3,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud"
+        },
+        {
+            "description": "",
+            "id": 4,
+            "image_url": "",
+            "link_url": "",
+            "name": "sumo thud"
+        },
+        {
+            "description": "",
+            "id": 5,
+            "image_url": "",
+            "link_url": "",
+            "name": "rocko"
+        },
+        {
+            "description": "",
+            "id": 6,
+            "image_url": "",
+            "link_url": "",
+            "name": "rocko sumo thud"
+        },
+        {
+            "description": "",
+            "id": 7,
+            "image_url": "",
+            "link_url": "",
+            "name": "sumo thud wrl"
+        },
+        {
+            "description": "",
+            "id": 8,
+            "image_url": "",
+            "link_url": "",
+            "name": "rocko wrl"
+        },
+        {
+            "description": "",
+            "id": 9,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud warrior"
+        },
+        {
+            "description": "",
+            "id": 11,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud warrior wrl"
+        },
+        {
+            "description": "",
+            "id": 16,
+            "image_url": "",
+            "link_url": "",
+            "name": "sumo"
+        },
+        {
+            "description": "",
+            "id": 97,
+            "image_url": "",
+            "link_url": "",
+            "name": "warrior zeus"
+        },
+        {
+            "description": "",
+            "id": 98,
+            "image_url": "",
+            "link_url": "",
+            "name": "zeus"
+        },
+        {
+            "description": "",
+            "id": 99,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud warrior zeus"
+        },
+        {
+            "description": "",
+            "id": 100,
+            "image_url": "",
+            "link_url": "",
+            "name": "wrl zeus"
+        },
+        {
+            "description": "",
+            "id": 101,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud warrior wrl zeus"
+        },
+        {
+            "description": "",
+            "id": 102,
+            "image_url": "",
+            "link_url": "",
+            "name": "warrior wrl zeus"
+        },
+        {
+            "description": "",
+            "id": 103,
+            "image_url": "",
+            "link_url": "",
+            "name": "sumo thud warrior zeus"
+        },
+        {
+            "description": "",
+            "id": 275,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud zeus"
+        },
+        {
+            "description": "",
+            "id": 1808,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud wrl zeus"
+        },
+        {
+            "description": "",
+            "id": 1809,
+            "image_url": "",
+            "link_url": "",
+            "name": "gatesgarth hardknott"
+        },
+        {
+            "description": "",
+            "id": 15718,
+            "image_url": "",
+            "link_url": "",
+            "name": "hardknott"
+        },
+        {
+            "description": "",
+            "id": 16389,
+            "image_url": "",
+            "link_url": "",
+            "name": "hardknott wrl"
+        },
+        {
+            "description": "",
+            "id": 27299,
+            "image_url": "",
+            "link_url": "",
+            "name": "honister"
+        },
+        {
+            "description": "",
+            "id": 30256,
+            "image_url": "",
+            "link_url": "",
+            "name": "hardknott honister"
+        },
+        {
+            "description": "",
+            "id": 36944,
+            "image_url": "",
+            "link_url": "",
+            "name": "gatesgarth hardknott honi"
+        },
+        {
+            "description": "",
+            "id": 42542,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.7 3.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 42544,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.3"
+        },
+        {
+            "description": "",
+            "id": 42545,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.3 wrl"
+        },
+        {
+            "description": "",
+            "id": 42546,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.3 3.4"
+        },
+        {
+            "description": "",
+            "id": 42547,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.4"
+        },
+        {
+            "description": "",
+            "id": 42549,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.1 3.2 3.3 3.4"
+        },
+        {
+            "description": "",
+            "id": 42551,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.4 wrl"
+        },
+        {
+            "description": "",
+            "id": 42552,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.2 3.3"
+        },
+        {
+            "description": "",
+            "id": 42553,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6 wrl"
+        },
+        {
+            "description": "",
+            "id": 42554,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6 2.7 3.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 42555,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.5 2.6"
+        },
+        {
+            "description": "",
+            "id": 42556,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6 2.7"
+        },
+        {
+            "description": "",
+            "id": 42558,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6"
+        },
+        {
+            "description": "",
+            "id": 42559,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.4 2.5 2.6"
+        },
+        {
+            "description": "",
+            "id": 42560,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.5 2.6 wrl"
+        },
+        {
+            "description": "",
+            "id": 42561,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6 2.7 3.0"
+        },
+        {
+            "description": "",
+            "id": 42562,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.7 3.0"
+        },
+        {
+            "description": "",
+            "id": 42563,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.7 3.0 3.1 3.2 3.3"
+        },
+        {
+            "description": "",
+            "id": 42564,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 42565,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.5 2.6 2.7 3.0"
+        },
+        {
+            "description": "",
+            "id": 42566,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.4"
+        },
+        {
+            "description": "",
+            "id": 42567,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.2 3.3 3.4"
+        },
+        {
+            "description": "",
+            "id": 42568,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6 3.0"
+        },
+        {
+            "description": "",
+            "id": 42569,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.0"
+        },
+        {
+            "description": "",
+            "id": 42570,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6 3.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 42579,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0"
+        },
+        {
+            "description": "",
+            "id": 42580,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 42581,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.1 3.2 3.3 3.4 4.0"
+        },
+        {
+            "description": "",
+            "id": 42582,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.4 4.0"
+        },
+        {
+            "description": "",
+            "id": 42583,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.1 3.3 3.4 4.0"
+        },
+        {
+            "description": "",
+            "id": 42585,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.1"
+        },
+        {
+            "description": "",
+            "id": 42588,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.2 3.3 3.4 4.0"
+        },
+        {
+            "description": "",
+            "id": 42589,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.7 3.0 3.2 3.3 3.4 4.0"
+        },
+        {
+            "description": "",
+            "id": 42594,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.1 4.2"
+        },
+        {
+            "description": "",
+            "id": 42596,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.2 wrl"
+        },
+        {
+            "description": "",
+            "id": 42597,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.2"
+        },
+        {
+            "description": "",
+            "id": 42598,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.1 4.2"
+        },
+        {
+            "description": "",
+            "id": 42599,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.1 4.0 4.1 4.2"
+        },
+        {
+            "description": "",
+            "id": 44173,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.2 3.3 3.4 4.0 4.1 4.2"
+        },
+        {
+            "description": "",
+            "id": 44174,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.1 4.2 wrl"
+        },
+        {
+            "description": "",
+            "id": 44175,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.2 wrl"
+        },
+        {
+            "description": "",
+            "id": 44176,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.2"
+        },
+        {
+            "description": "",
+            "id": 44178,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.3"
+        },
+        {
+            "description": "",
+            "id": 44179,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.3 3.4 4.0 4.1 4.2 4.3"
+        },
+        {
+            "description": "",
+            "id": 44181,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.1 4.2 4.3"
+        },
+        {
+            "description": "",
+            "id": 44186,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.0 3.1 4.2 wrl"
+        },
+        {
+            "description": "",
+            "id": 44187,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 44188,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0"
+        },
+        {
+            "description": "",
+            "id": 44189,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.3 5.0"
+        },
+        {
+            "description": "",
+            "id": 44190,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.1 4.2 4.3 5.0"
+        },
+        {
+            "description": "",
+            "id": 44191,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 5.0"
+        },
+        {
+            "description": "",
+            "id": 44192,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.3 5.0"
+        },
+        {
+            "description": "",
+            "id": 44193,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.1 4.2 4.3 5.0"
+        },
+        {
+            "description": "",
+            "id": 44195,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.2 4.3 5.0"
+        },
+        {
+            "description": "",
+            "id": 44202,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.4 4.0 4.1 4.2 4.3 5.0"
+        },
+        {
+            "description": "",
+            "id": 44204,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.2 wrl"
+        },
+        {
+            "description": "",
+            "id": 44205,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.1 5.2"
+        },
+        {
+            "description": "",
+            "id": 44206,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.2"
+        },
+        {
+            "description": "",
+            "id": 44207,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 5.1 5.2"
+        },
+        {
+            "description": "",
+            "id": 44208,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.1 4.2 4.3 5.0 5.1 5.2"
+        },
+        {
+            "description": "",
+            "id": 44209,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 5.0 5.1 5.2"
+        },
+        {
+            "description": "",
+            "id": 44212,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.2 5.3"
+        },
+        {
+            "description": "",
+            "id": 44213,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.3 wrl"
+        },
+        {
+            "description": "",
+            "id": 44214,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.3"
+        },
+        {
+            "description": "",
+            "id": 44217,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 5.0 5.2"
+        },
+        {
+            "description": "",
+            "id": 44223,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.2 5.0 5.3 6.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 44224,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.2 5.0 5.2 5.3 6.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 44225,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 5.2"
+        },
+        {
+            "description": "",
+            "id": 44226,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.3 6.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 44227,
+            "image_url": "",
+            "link_url": "",
+            "name": "6.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 44228,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.3 6.0"
+        },
+        {
+            "description": "",
+            "id": 44229,
+            "image_url": "",
+            "link_url": "",
+            "name": "6.0"
+        },
+        {
+            "description": "",
+            "id": 44231,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.2 4.3 5.0 5.1 5.2 5.3"
+        },
+        {
+            "description": "",
+            "id": 44232,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.3 5.0 5.1 5.2 5.3 6.0"
+        },
+        {
+            "description": "",
+            "id": 44234,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.3 6.0 6.1 wrl"
+        },
+        {
+            "description": "",
+            "id": 44235,
+            "image_url": "",
+            "link_url": "",
+            "name": "6.1 wrl"
+        },
+        {
+            "description": "",
+            "id": 44236,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 6.0"
+        },
+        {
+            "description": "",
+            "id": 44237,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.3 6.0 6.1"
+        },
+        {
+            "description": "",
+            "id": 44238,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.2 5.3 6.0"
+        },
+        {
+            "description": "",
+            "id": 44239,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 5.3 6.0"
+        },
+        {
+            "description": "",
+            "id": 44240,
+            "image_url": "",
+            "link_url": "",
+            "name": "6.1"
+        },
+        {
+            "description": "",
+            "id": 44241,
+            "image_url": "",
+            "link_url": "",
+            "name": "6.0 6.1"
+        },
+        {
+            "description": "",
+            "id": 44242,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 5.2 6.0"
+        }
+    ],
+    "branches": [
+        {
+            "bitbake_branch": "WRLINUX_10_26_LTS_RCPL0002",
+            "comparison": false,
+            "hidden": false,
+            "id": 507,
+            "name": "WRLINUX_10_26_LTS_RCPL0002",
+            "short_description": "WRLinux 10_26 LTS RCPL 0002",
+            "sort_priority": 5,
+            "update_environment": null,
+            "updated": "2026-12-11T23:12:09+0000",
+            "updates_enabled": true
+        }
+    ],
+    "distros": [],
+    "layerBranches": [
+        {
+            "actual_branch": "",
+            "branch": 507,
+            "collection": "core",
+            "id": 1091062,
+            "layer": 1,
+            "local_path": "",
+            "updated": "2026-12-04T08:12:39+0000",
+            "vcs_last_commit": "2026-12-04T05:12:27+0000",
+            "vcs_last_fetch": "2026-12-04T08:12:39+0000",
+            "vcs_last_rev": "8fbc6b1c0094c18abc0e31d9c03eecd63b223f1e",
+            "vcs_subdir": "meta",
+            "version": "15",
+            "yp_compatible_version": 44226
+        },
+        {
+            "actual_branch": "",
+            "branch": 507,
+            "collection": "xilinx-microblaze",
+            "id": 1091083,
+            "layer": 438,
+            "local_path": "",
+            "updated": "2026-12-05T16:12:26+0000",
+            "vcs_last_commit": "2026-11-16T07:11:25+0000",
+            "vcs_last_fetch": "2026-12-05T16:12:26+0000",
+            "vcs_last_rev": "3c1a3a2bc654c6c543f90f7b4ae928f373364b7e",
+            "vcs_subdir": "meta-microblaze",
+            "version": null,
+            "yp_compatible_version": 44229
+        },
+        {
+            "actual_branch": "",
+            "branch": 507,
+            "collection": "meta-arm",
+            "id": 1091102,
+            "layer": 474,
+            "local_path": "",
+            "updated": "2026-12-04T08:12:33+0000",
+            "vcs_last_commit": "2026-11-30T20:11:05+0000",
+            "vcs_last_fetch": "2026-12-04T08:12:33+0000",
+            "vcs_last_rev": "ab393a8784eb9cb6efd995999fc8fc0ad4afcb6b",
+            "vcs_subdir": "meta-arm",
+            "version": null,
+            "yp_compatible_version": 44229
+        },
+        {
+            "actual_branch": "",
+            "branch": 507,
+            "collection": "xilinx",
+            "id": 1091111,
+            "layer": 436,
+            "local_path": "",
+            "updated": "2026-12-05T16:12:15+0000",
+            "vcs_last_commit": "2026-11-20T17:11:07+0000",
+            "vcs_last_fetch": "2026-12-05T16:12:15+0000",
+            "vcs_last_rev": "d867d625aa6188bfb9a10bbebef3faaeb437e784",
+            "vcs_subdir": "meta-xilinx-core",
+            "version": null,
+            "yp_compatible_version": 44229
+        },
+        {
+            "actual_branch": "",
+            "branch": 507,
+            "collection": "wrlinux",
+            "id": 1091116,
+            "layer": 49,
+            "local_path": "",
+            "updated": "2026-12-12T19:12:12+0000",
+            "vcs_last_commit": "2026-12-12T18:12:58+0000",
+            "vcs_last_fetch": "2026-12-12T19:12:12+0000",
+            "vcs_last_rev": "31afc77a8bec7f7a4df53cee1fd7a826b1c3fadf",
+            "vcs_subdir": "",
+            "version": "2",
+            "yp_compatible_version": 44213
+        },
+        {
+            "actual_branch": "",
+            "branch": 507,
+            "collection": "xilinx-standalone",
+            "id": 1091119,
+            "layer": 435,
+            "local_path": "",
+            "updated": "2026-12-05T16:12:25+0000",
+            "vcs_last_commit": "2026-11-16T07:11:25+0000",
+            "vcs_last_fetch": "2026-12-05T16:12:25+0000",
+            "vcs_last_rev": "3c1a3a2bc654c6c543f90f7b4ae928f373364b7e",
+            "vcs_subdir": "meta-xilinx-standalone",
+            "version": null,
+            "yp_compatible_version": 44229
+        },
+        {
+            "actual_branch": "",
+            "branch": 507,
+            "collection": "xilinx-standalone-sdt",
+            "id": 1091126,
+            "layer": 572,
+            "local_path": "",
+            "updated": "2026-12-05T16:12:52+0000",
+            "vcs_last_commit": "2026-11-16T07:11:16+0000",
+            "vcs_last_fetch": "2026-12-05T16:12:52+0000",
+            "vcs_last_rev": "5a75f788aaa4e8a377308e3236fe3cccc36be93f",
+            "vcs_subdir": "meta-xilinx-standalone-sdt",
+            "version": null,
+            "yp_compatible_version": 44229
+        },
+        {
+            "actual_branch": "",
+            "branch": 507,
+            "collection": "amd-adaptive-socs-bsp",
+            "id": 1091127,
+            "layer": 576,
+            "local_path": "",
+            "updated": "2026-12-05T16:12:09+0000",
+            "vcs_last_commit": "2026-11-16T07:11:57+0000",
+            "vcs_last_fetch": "2026-12-05T16:12:09+0000",
+            "vcs_last_rev": "a58c59ef6b80e78d285adf8ded56a19bf4419e3b",
+            "vcs_subdir": "meta-amd-adaptive-socs-bsp",
+            "version": null,
+            "yp_compatible_version": 44229
+        },
+        {
+            "actual_branch": "",
+            "branch": 507,
+            "collection": "wr-amd-versal",
+            "id": 1093504,
+            "layer": 563,
+            "local_path": "",
+            "updated": "2026-12-05T16:12:59+0000",
+            "vcs_last_commit": "2026-12-04T14:12:55+0000",
+            "vcs_last_fetch": "2026-12-05T16:12:59+0000",
+            "vcs_last_rev": "5b5e68391f853d17266255012add583639f3f3de",
+            "vcs_subdir": "",
+            "version": "1",
+            "yp_compatible_version": 44226
+        }
+    ],
+    "layerDependencies": [
+        {
+            "dependency": 576,
+            "id": 159186,
+            "layerbranch": 1093504,
+            "required": true
+        },
+        {
+            "dependency": 1,
+            "id": 159187,
+            "layerbranch": 1093504,
+            "required": true
+        },
+        {
+            "dependency": 474,
+            "id": 159188,
+            "layerbranch": 1093504,
+            "required": true
+        },
+        {
+            "dependency": 49,
+            "id": 159189,
+            "layerbranch": 1093504,
+            "required": true
+        },
+        {
+            "dependency": 436,
+            "id": 159190,
+            "layerbranch": 1093504,
+            "required": true
+        },
+        {
+            "dependency": 438,
+            "id": 159191,
+            "layerbranch": 1093504,
+            "required": true
+        },
+        {
+            "dependency": 435,
+            "id": 159192,
+            "layerbranch": 1093504,
+            "required": true
+        },
+        {
+            "dependency": 572,
+            "id": 159193,
+            "layerbranch": 1093504,
+            "required": true
+        }
+    ],
+    "layerItems": [
+        {
+            "collection": "core",
+            "comparison": false,
+            "description": "OpenEmbedded-Core is a layer containing the core metadata for current versions\r\nof OpenEmbedded. It is distro-less (can build a functional image with\r\nDISTRO = \"nodistro\") and contains only emulated machine support.",
+            "id": 1,
+            "index_preference": 1000,
+            "layer_type": "A",
+            "mailing_list_url": "",
+            "name": "openembedded-core",
+            "status": "P",
+            "summary": "Core Metadata",
+            "updated": "2018-05-30T23:05:28+0000",
+            "usage_url": "README",
+            "vcs_url": "#BASE_URL#/oe-core",
+            "vcs_web_commit_url": "",
+            "vcs_web_file_base_url": "",
+            "vcs_web_tree_base_url": "",
+            "vcs_web_url": ""
+        },
+        {
+            "collection": "wrlinux",
+            "comparison": false,
+            "description": "This layer provides the Wind River Linux distribution definitions, \r\ndistribution-specific integration and bug fixes, and other wrlinux components.",
+            "id": 49,
+            "index_preference": 900,
+            "layer_type": "D",
+            "mailing_list_url": "",
+            "name": "wrlinux",
+            "status": "P",
+            "summary": "Wind River Linux distribution definitions",
+            "updated": "2026-12-10T06:12:03+0000",
+            "usage_url": "README",
+            "vcs_url": "#BASE_URL#/wrlinux",
+            "vcs_web_commit_url": "",
+            "vcs_web_file_base_url": "",
+            "vcs_web_tree_base_url": "",
+            "vcs_web_url": ""
+        },
+        {
+            "collection": "xilinx-standalone",
+            "comparison": false,
+            "description": "This layer is meant to augment Yocto/OE functionality to provide a\r\nBaremetal/Standalone Toolchain as well as a generic version of various\r\nfirmware that is required to boot a ZynqMP or Versal system.\r\n\r\nFor optimized versions of the firmware and additional components you must\r\nuse the meta-xilinx-tools layer.",
+            "id": 435,
+            "index_preference": 0,
+            "layer_type": "B",
+            "mailing_list_url": "",
+            "name": "meta-xilinx-standalone",
+            "status": "P",
+            "summary": "This layer provides a Baremetal/Standalone Toolchain as well as a generic version of various firmware that is required to boot a ZynqMP or Versal system.",
+            "updated": "2022-03-03T00:03:58+0000",
+            "usage_url": "",
+            "vcs_url": "#BASE_URL#/meta-xilinx",
+            "vcs_web_commit_url": "",
+            "vcs_web_file_base_url": "",
+            "vcs_web_tree_base_url": "",
+            "vcs_web_url": ""
+        },
+        {
+            "collection": "xilinx",
+            "comparison": false,
+            "description": "This layer provides support for MicroBlaze, Zynq and ZynqMP.",
+            "id": 436,
+            "index_preference": 0,
+            "layer_type": "B",
+            "mailing_list_url": "",
+            "name": "meta-xilinx-core",
+            "status": "P",
+            "summary": "This layer provides support for MicroBlaze, Zynq and ZynqMP.",
+            "updated": "2026-12-03T08:12:52+0000",
+            "usage_url": "",
+            "vcs_url": "#BASE_URL#/meta-xilinx",
+            "vcs_web_commit_url": "",
+            "vcs_web_file_base_url": "",
+            "vcs_web_tree_base_url": "",
+            "vcs_web_url": ""
+        },
+        {
+            "collection": "xilinx-microblaze",
+            "comparison": false,
+            "description": "This layer provides support specific to the MicroBlaze architecture",
+            "id": 438,
+            "index_preference": 0,
+            "layer_type": "B",
+            "mailing_list_url": "",
+            "name": "meta-microblaze",
+            "status": "P",
+            "summary": "This layer provides support specific to the MicroBlaze architecture",
+            "updated": "2025-10-24T00:10:04+0000",
+            "usage_url": "",
+            "vcs_url": "#BASE_URL#/meta-xilinx",
+            "vcs_web_commit_url": "",
+            "vcs_web_file_base_url": "",
+            "vcs_web_tree_base_url": "",
+            "vcs_web_url": ""
+        },
+        {
+            "collection": "meta-arm",
+            "comparison": false,
+            "description": "This repository contains the Arm layers for OpenEmbedded.",
+            "id": 474,
+            "index_preference": 0,
+            "layer_type": "B",
+            "mailing_list_url": "",
+            "name": "meta-arm",
+            "status": "P",
+            "summary": "This repository contains the Arm layers for OpenEmbedded.",
+            "updated": "2026-12-03T08:12:52+0000",
+            "usage_url": "",
+            "vcs_url": "#BASE_URL#/meta-arm",
+            "vcs_web_commit_url": "",
+            "vcs_web_file_base_url": "",
+            "vcs_web_tree_base_url": "",
+            "vcs_web_url": ""
+        },
+        {
+            "collection": "wr-amd-versal",
+            "comparison": false,
+            "description": "BSP for AMD ZCU102 board",
+            "id": 563,
+            "index_preference": 0,
+            "layer_type": "B",
+            "mailing_list_url": "",
+            "name": "amd-versal",
+            "status": "P",
+            "summary": "BSP for AMD ZCU102 board",
+            "updated": "2024-12-12T00:12:22+0000",
+            "usage_url": "",
+            "vcs_url": "#BASE_URL#/amd-versal",
+            "vcs_web_commit_url": "",
+            "vcs_web_file_base_url": "",
+            "vcs_web_tree_base_url": "",
+            "vcs_web_url": ""
+        },
+        {
+            "collection": "xilinx-standalone-sdt",
+            "comparison": false,
+            "description": "This layer contains System Device Tree build metadata such as multiconfig operating\r\nenvironment(baremetal, freertos etc) boot firmware drivers, libraries and \r\napplications recipes.",
+            "id": 572,
+            "index_preference": 0,
+            "layer_type": "S",
+            "mailing_list_url": "",
+            "name": "meta-xilinx-standalone-sdt",
+            "status": "P",
+            "summary": "meta-xilinx-standalone-sdt",
+            "updated": "2025-10-24T00:10:51+0000",
+            "usage_url": "",
+            "vcs_url": "#BASE_URL#/meta-xilinx",
+            "vcs_web_commit_url": "",
+            "vcs_web_file_base_url": "",
+            "vcs_web_tree_base_url": "",
+            "vcs_web_url": ""
+        },
+        {
+            "collection": "amd-adaptive-socs-bsp",
+            "comparison": false,
+            "description": "This layer enables AMD Adaptive SoC's bsp features such as evaluation board\r\nsystem device tree build metadata such as machine configurations files, multiconfig\r\nfiles, system device tree files, boot pdi, kernel configuration fragments, series\r\nconfiguration compiler(.scc) files etc. This layer also supports to enable Xen \r\nhypervisor.",
+            "id": 576,
+            "index_preference": 0,
+            "layer_type": "S",
+            "mailing_list_url": "",
+            "name": "meta-amd-adaptive-socs-bsp",
+            "status": "P",
+            "summary": "meta-amd-adaptive-socs-bsp",
+            "updated": "2026-12-03T08:12:52+0000",
+            "usage_url": "",
+            "vcs_url": "#BASE_URL#/meta-amd-adaptive-socs",
+            "vcs_web_commit_url": "",
+            "vcs_web_file_base_url": "",
+            "vcs_web_tree_base_url": "",
+            "vcs_web_url": ""
+        }
+    ],
+    "machines": [
+        {
+            "description": " AMD Versal AI Edge Gen 2 VEK385",
+            "id": 118356,
+            "layerbranch": 1093504,
+            "name": "amd-versal2",
+            "updated": "2026-12-05T16:12:58+0000"
+        },
+        {
+            "description": " AMD Versal",
+            "id": 118357,
+            "layerbranch": 1093504,
+            "name": "amd-versal",
+            "updated": "2026-12-05T16:12:58+0000"
+        }
+    ],
+    "recipes": [
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "",
+            "filename": "wrlinux-versal-common_v2025.2.bb",
+            "filepath": "recipes-extended/images",
+            "homepage": "",
+            "id": 2551207,
+            "inherits": "deploy gcc gcc-native",
+            "layerbranch": 1093504,
+            "license": "MIT",
+            "pe": "",
+            "pn": "wrlinux-versal-common",
+            "pr": "r0",
+            "provides": "wrlinux-versal-common ",
+            "pv": "v2025.2",
+            "section": "base",
+            "srcrev": "",
+            "summary": "A recipe to pack up necessary files into tar.gz for Vitis to use",
+            "updated": "2026-12-05T16:12:59+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "",
+            "filename": "versal-fw-demo.bb",
+            "filepath": "recipes-firmware/versal-fw-demo",
+            "homepage": "",
+            "id": 2551208,
+            "inherits": "bootgen-bif deploy devicetree dfx_user_dts gcc gcc-native kernel-arch",
+            "layerbranch": 1093504,
+            "license": "MIT",
+            "pe": "",
+            "pn": "versal-fw-demo",
+            "pr": "r0",
+            "provides": "versal-fw-demo ",
+            "pv": "1.0",
+            "section": "base",
+            "srcrev": "",
+            "summary": "Full Bitstream loading app firmware using dfx_user_dts bbclass",
+            "updated": "2026-12-05T16:12:59+0000"
+        }
+    ],
+    "wrtemplates": [
+        {
+            "description": "",
+            "id": 139771,
+            "layerbranch": 1093504,
+            "name": "default",
+            "updated": "2026-12-05T16:12:58+0000"
+        }
+    ]
+}

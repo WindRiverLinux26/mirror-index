@@ -1,0 +1,1469 @@
+{
+    "CFG": {
+        "BRANCH": "WRLINUX_10_26_LTS_RCPL0002",
+        "CACHE": "config/index-cache/layers_wrs_com",
+        "DESCRIPTION": "Wind River Developer Layer Index",
+        "TYPE": "restapi-web",
+        "URL": "http://layers.wrs.com/layerindex/api/"
+    },
+    "YPCompatibleVersions": [
+        {
+            "description": "",
+            "id": 2,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud wrl"
+        },
+        {
+            "description": "",
+            "id": 3,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud"
+        },
+        {
+            "description": "",
+            "id": 4,
+            "image_url": "",
+            "link_url": "",
+            "name": "sumo thud"
+        },
+        {
+            "description": "",
+            "id": 5,
+            "image_url": "",
+            "link_url": "",
+            "name": "rocko"
+        },
+        {
+            "description": "",
+            "id": 6,
+            "image_url": "",
+            "link_url": "",
+            "name": "rocko sumo thud"
+        },
+        {
+            "description": "",
+            "id": 7,
+            "image_url": "",
+            "link_url": "",
+            "name": "sumo thud wrl"
+        },
+        {
+            "description": "",
+            "id": 8,
+            "image_url": "",
+            "link_url": "",
+            "name": "rocko wrl"
+        },
+        {
+            "description": "",
+            "id": 9,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud warrior"
+        },
+        {
+            "description": "",
+            "id": 11,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud warrior wrl"
+        },
+        {
+            "description": "",
+            "id": 16,
+            "image_url": "",
+            "link_url": "",
+            "name": "sumo"
+        },
+        {
+            "description": "",
+            "id": 97,
+            "image_url": "",
+            "link_url": "",
+            "name": "warrior zeus"
+        },
+        {
+            "description": "",
+            "id": 98,
+            "image_url": "",
+            "link_url": "",
+            "name": "zeus"
+        },
+        {
+            "description": "",
+            "id": 99,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud warrior zeus"
+        },
+        {
+            "description": "",
+            "id": 100,
+            "image_url": "",
+            "link_url": "",
+            "name": "wrl zeus"
+        },
+        {
+            "description": "",
+            "id": 101,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud warrior wrl zeus"
+        },
+        {
+            "description": "",
+            "id": 102,
+            "image_url": "",
+            "link_url": "",
+            "name": "warrior wrl zeus"
+        },
+        {
+            "description": "",
+            "id": 103,
+            "image_url": "",
+            "link_url": "",
+            "name": "sumo thud warrior zeus"
+        },
+        {
+            "description": "",
+            "id": 275,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud zeus"
+        },
+        {
+            "description": "",
+            "id": 1808,
+            "image_url": "",
+            "link_url": "",
+            "name": "thud wrl zeus"
+        },
+        {
+            "description": "",
+            "id": 1809,
+            "image_url": "",
+            "link_url": "",
+            "name": "gatesgarth hardknott"
+        },
+        {
+            "description": "",
+            "id": 15718,
+            "image_url": "",
+            "link_url": "",
+            "name": "hardknott"
+        },
+        {
+            "description": "",
+            "id": 16389,
+            "image_url": "",
+            "link_url": "",
+            "name": "hardknott wrl"
+        },
+        {
+            "description": "",
+            "id": 27299,
+            "image_url": "",
+            "link_url": "",
+            "name": "honister"
+        },
+        {
+            "description": "",
+            "id": 30256,
+            "image_url": "",
+            "link_url": "",
+            "name": "hardknott honister"
+        },
+        {
+            "description": "",
+            "id": 36944,
+            "image_url": "",
+            "link_url": "",
+            "name": "gatesgarth hardknott honi"
+        },
+        {
+            "description": "",
+            "id": 42542,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.7 3.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 42544,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.3"
+        },
+        {
+            "description": "",
+            "id": 42545,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.3 wrl"
+        },
+        {
+            "description": "",
+            "id": 42546,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.3 3.4"
+        },
+        {
+            "description": "",
+            "id": 42547,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.4"
+        },
+        {
+            "description": "",
+            "id": 42549,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.1 3.2 3.3 3.4"
+        },
+        {
+            "description": "",
+            "id": 42551,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.4 wrl"
+        },
+        {
+            "description": "",
+            "id": 42552,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.2 3.3"
+        },
+        {
+            "description": "",
+            "id": 42553,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6 wrl"
+        },
+        {
+            "description": "",
+            "id": 42554,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6 2.7 3.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 42555,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.5 2.6"
+        },
+        {
+            "description": "",
+            "id": 42556,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6 2.7"
+        },
+        {
+            "description": "",
+            "id": 42558,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6"
+        },
+        {
+            "description": "",
+            "id": 42559,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.4 2.5 2.6"
+        },
+        {
+            "description": "",
+            "id": 42560,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.5 2.6 wrl"
+        },
+        {
+            "description": "",
+            "id": 42561,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6 2.7 3.0"
+        },
+        {
+            "description": "",
+            "id": 42562,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.7 3.0"
+        },
+        {
+            "description": "",
+            "id": 42563,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.7 3.0 3.1 3.2 3.3"
+        },
+        {
+            "description": "",
+            "id": 42564,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 42565,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.5 2.6 2.7 3.0"
+        },
+        {
+            "description": "",
+            "id": 42566,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.4"
+        },
+        {
+            "description": "",
+            "id": 42567,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.2 3.3 3.4"
+        },
+        {
+            "description": "",
+            "id": 42568,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6 3.0"
+        },
+        {
+            "description": "",
+            "id": 42569,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.0"
+        },
+        {
+            "description": "",
+            "id": 42570,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.6 3.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 42579,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0"
+        },
+        {
+            "description": "",
+            "id": 42580,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 42581,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.1 3.2 3.3 3.4 4.0"
+        },
+        {
+            "description": "",
+            "id": 42582,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.4 4.0"
+        },
+        {
+            "description": "",
+            "id": 42583,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.1 3.3 3.4 4.0"
+        },
+        {
+            "description": "",
+            "id": 42585,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.1"
+        },
+        {
+            "description": "",
+            "id": 42588,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.2 3.3 3.4 4.0"
+        },
+        {
+            "description": "",
+            "id": 42589,
+            "image_url": "",
+            "link_url": "",
+            "name": "2.7 3.0 3.2 3.3 3.4 4.0"
+        },
+        {
+            "description": "",
+            "id": 42594,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.1 4.2"
+        },
+        {
+            "description": "",
+            "id": 42596,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.2 wrl"
+        },
+        {
+            "description": "",
+            "id": 42597,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.2"
+        },
+        {
+            "description": "",
+            "id": 42598,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.1 4.2"
+        },
+        {
+            "description": "",
+            "id": 42599,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.1 4.0 4.1 4.2"
+        },
+        {
+            "description": "",
+            "id": 44173,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.2 3.3 3.4 4.0 4.1 4.2"
+        },
+        {
+            "description": "",
+            "id": 44174,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.1 4.2 wrl"
+        },
+        {
+            "description": "",
+            "id": 44175,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.2 wrl"
+        },
+        {
+            "description": "",
+            "id": 44176,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.2"
+        },
+        {
+            "description": "",
+            "id": 44178,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.3"
+        },
+        {
+            "description": "",
+            "id": 44179,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.3 3.4 4.0 4.1 4.2 4.3"
+        },
+        {
+            "description": "",
+            "id": 44181,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.1 4.2 4.3"
+        },
+        {
+            "description": "",
+            "id": 44186,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.0 3.1 4.2 wrl"
+        },
+        {
+            "description": "",
+            "id": 44187,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 44188,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0"
+        },
+        {
+            "description": "",
+            "id": 44189,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.3 5.0"
+        },
+        {
+            "description": "",
+            "id": 44190,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.1 4.2 4.3 5.0"
+        },
+        {
+            "description": "",
+            "id": 44191,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 5.0"
+        },
+        {
+            "description": "",
+            "id": 44192,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.3 5.0"
+        },
+        {
+            "description": "",
+            "id": 44193,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.1 4.2 4.3 5.0"
+        },
+        {
+            "description": "",
+            "id": 44195,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.2 4.3 5.0"
+        },
+        {
+            "description": "",
+            "id": 44202,
+            "image_url": "",
+            "link_url": "",
+            "name": "3.4 4.0 4.1 4.2 4.3 5.0"
+        },
+        {
+            "description": "",
+            "id": 44204,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.2 wrl"
+        },
+        {
+            "description": "",
+            "id": 44205,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.1 5.2"
+        },
+        {
+            "description": "",
+            "id": 44206,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.2"
+        },
+        {
+            "description": "",
+            "id": 44207,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 5.1 5.2"
+        },
+        {
+            "description": "",
+            "id": 44208,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.1 4.2 4.3 5.0 5.1 5.2"
+        },
+        {
+            "description": "",
+            "id": 44209,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 5.0 5.1 5.2"
+        },
+        {
+            "description": "",
+            "id": 44212,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.2 5.3"
+        },
+        {
+            "description": "",
+            "id": 44213,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.3 wrl"
+        },
+        {
+            "description": "",
+            "id": 44214,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.3"
+        },
+        {
+            "description": "",
+            "id": 44217,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 5.0 5.2"
+        },
+        {
+            "description": "",
+            "id": 44223,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.0 4.2 5.0 5.3 6.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 44224,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.2 5.0 5.2 5.3 6.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 44225,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 5.2"
+        },
+        {
+            "description": "",
+            "id": 44226,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.3 6.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 44227,
+            "image_url": "",
+            "link_url": "",
+            "name": "6.0 wrl"
+        },
+        {
+            "description": "",
+            "id": 44228,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.3 6.0"
+        },
+        {
+            "description": "",
+            "id": 44229,
+            "image_url": "",
+            "link_url": "",
+            "name": "6.0"
+        },
+        {
+            "description": "",
+            "id": 44231,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.2 4.3 5.0 5.1 5.2 5.3"
+        },
+        {
+            "description": "",
+            "id": 44232,
+            "image_url": "",
+            "link_url": "",
+            "name": "4.3 5.0 5.1 5.2 5.3 6.0"
+        },
+        {
+            "description": "",
+            "id": 44234,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.3 6.0 6.1 wrl"
+        },
+        {
+            "description": "",
+            "id": 44235,
+            "image_url": "",
+            "link_url": "",
+            "name": "6.1 wrl"
+        },
+        {
+            "description": "",
+            "id": 44236,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 6.0"
+        },
+        {
+            "description": "",
+            "id": 44237,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.3 6.0 6.1"
+        },
+        {
+            "description": "",
+            "id": 44238,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.2 5.3 6.0"
+        },
+        {
+            "description": "",
+            "id": 44239,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 5.3 6.0"
+        },
+        {
+            "description": "",
+            "id": 44240,
+            "image_url": "",
+            "link_url": "",
+            "name": "6.1"
+        },
+        {
+            "description": "",
+            "id": 44241,
+            "image_url": "",
+            "link_url": "",
+            "name": "6.0 6.1"
+        },
+        {
+            "description": "",
+            "id": 44242,
+            "image_url": "",
+            "link_url": "",
+            "name": "5.0 5.2 6.0"
+        }
+    ],
+    "branches": [
+        {
+            "bitbake_branch": "WRLINUX_10_26_LTS_RCPL0002",
+            "comparison": false,
+            "hidden": false,
+            "id": 507,
+            "name": "WRLINUX_10_26_LTS_RCPL0002",
+            "short_description": "WRLinux 10_26 LTS RCPL 0002",
+            "sort_priority": 5,
+            "update_environment": null,
+            "updated": "2026-12-11T23:12:09+0000",
+            "updates_enabled": true
+        }
+    ],
+    "distros": [],
+    "layerBranches": [
+        {
+            "actual_branch": "",
+            "branch": 507,
+            "collection": "altera-platform",
+            "id": 1093388,
+            "layer": 590,
+            "local_path": "",
+            "updated": "2026-12-12T19:12:49+0000",
+            "vcs_last_commit": "2026-12-12T17:12:11+0000",
+            "vcs_last_fetch": "2026-12-12T19:12:49+0000",
+            "vcs_last_rev": "408da79e9712b315926d34277466a1c83697924a",
+            "vcs_subdir": "meta-altera-platform",
+            "version": null,
+            "yp_compatible_version": 44229
+        }
+    ],
+    "layerDependencies": [],
+    "layerItems": [
+        {
+            "collection": "altera-platform",
+            "comparison": false,
+            "description": "applications.fpga.soc.meta-altera-fpga\nAltera bitbake layers for customizing and building an embedded Linux solution for SoCFPGA.\n",
+            "id": 590,
+            "index_preference": 0,
+            "layer_type": "B",
+            "mailing_list_url": "",
+            "name": "meta-altera-platform",
+            "status": "P",
+            "summary": "meta-altera-platform",
+            "updated": "2026-12-01T22:12:31+0000",
+            "usage_url": "",
+            "vcs_url": "#BASE_URL#/meta-altera-fpga",
+            "vcs_web_commit_url": "",
+            "vcs_web_file_base_url": "",
+            "vcs_web_tree_base_url": "",
+            "vcs_web_url": ""
+        }
+    ],
+    "machines": [],
+    "recipes": [
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "The STREAM benchmark is a simple synthetic benchmark program that measures sustainable memory bandwidth (in MB/s) and the corresponding computation rate for simple vector kernels. STREAM measures performance using a sequential data stream of memory writes and reads. N.B. This is the standalone version by John McCalpin; another version is included in LMBench.",
+            "filename": "stream_git.bb",
+            "filepath": "recipes-benchmarking/stream",
+            "homepage": "",
+            "id": 2551135,
+            "inherits": "gcc gcc-native",
+            "layerbranch": 1093388,
+            "license": "STREAM",
+            "pe": "",
+            "pn": "stream",
+            "pr": "r0",
+            "provides": "stream ",
+            "pv": "1.0+gitX",
+            "section": "console/utils",
+            "srcrev": "6703f7504a38a8da96b353cadafa64d3c2d7a2d3",
+            "summary": "Synthetic benchmark to measure sustainable memory bandwidth",
+            "updated": "2026-12-04T08:12:45+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static ",
+            "description": "Simple NUMA policy support. It consists of a numactl program to run other programs with a specific NUMA policy and a libnuma to do allocations with NUMA policy in applications.",
+            "filename": "numactl_git.bb",
+            "filepath": "recipes-benchmarking/numactl",
+            "homepage": "http://oss.sgi.com/projects/libnuma/",
+            "id": 2551136,
+            "inherits": "autotools autotools-brokensep gcc gcc-native ptest siteinfo",
+            "layerbranch": 1093388,
+            "license": "GPL-2.0-only & LGPL-2.1-only",
+            "pe": "",
+            "pn": "numactl",
+            "pr": "r0",
+            "provides": "numactl ",
+            "pv": "2.0.14",
+            "section": "apps",
+            "srcrev": "dd6de072c92c892a86e18c0fd0dfa1ba57a9a05d",
+            "summary": "Development package for building Applications that use numa",
+            "updated": "2026-12-04T08:12:46+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "Example script to run all hps-benchmarks",
+            "filename": "run-hps-benchmarks.bb",
+            "filepath": "recipes-benchmarking/run-hps-benchmarks",
+            "homepage": "",
+            "id": 2551137,
+            "inherits": "gcc gcc-native",
+            "layerbranch": 1093388,
+            "license": "MIT",
+            "pe": "",
+            "pn": "run-hps-benchmarks",
+            "pr": "r0",
+            "provides": "run-hps-benchmarks ",
+            "pv": "1.0",
+            "section": "base",
+            "srcrev": "",
+            "summary": "",
+            "updated": "2026-12-04T08:12:46+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "Coremark: CPU performance benchmarking tool",
+            "filename": "coremark_git.bb",
+            "filepath": "recipes-benchmarking/coremark",
+            "homepage": "https://www.eembc.org/coremark/",
+            "id": 2551138,
+            "inherits": "gcc gcc-native",
+            "layerbranch": 1093388,
+            "license": "GPL-2.0-only",
+            "pe": "",
+            "pn": "coremark",
+            "pr": "r0",
+            "provides": "coremark ",
+            "pv": "1.0+git",
+            "section": "base",
+            "srcrev": "1f483d5b8316753a742cbf5590caf5bd0a4e4777",
+            "summary": "",
+            "updated": "2026-12-04T08:12:46+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " -DARCH=linux_aarch64 ",
+            "description": "",
+            "filename": "gsrd-intel-fcs-lib_1.0.bb",
+            "filepath": "recipes-gsrd/gsrd-intel-fcs-lib",
+            "homepage": "",
+            "id": 2551139,
+            "inherits": "cmake gcc gcc-native",
+            "layerbranch": 1093388,
+            "license": "MIT-0",
+            "pe": "",
+            "pn": "gsrd-intel-fcs-lib",
+            "pr": "r0",
+            "provides": "gsrd-intel-fcs-lib ",
+            "pv": "1.0+gitX",
+            "section": "base",
+            "srcrev": "87b4b726f4981be102fc8f09feab051fe3578334",
+            "summary": "Intel FPGA Crypto Service library",
+            "updated": "2026-12-05T16:12:11+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " -DARCH=linux_aarch64 ",
+            "description": "",
+            "filename": "gsrd-intel-fcs-client_1.0.bb",
+            "filepath": "recipes-gsrd/gsrd-intel-fcs-lib",
+            "homepage": "",
+            "id": 2551140,
+            "inherits": "cmake gcc gcc-native",
+            "layerbranch": 1093388,
+            "license": "MIT-0",
+            "pe": "",
+            "pn": "gsrd-intel-fcs-client",
+            "pr": "r0",
+            "provides": "gsrd-intel-fcs-client ",
+            "pv": "1.0+gitX",
+            "section": "base",
+            "srcrev": "87b4b726f4981be102fc8f09feab051fe3578334",
+            "summary": "Intel FPGA Crypto Service client",
+            "updated": "2026-12-05T16:12:11+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "Altera SoCFPGA GSRD lighttpd configuration customization to enable cgi and set 404 page",
+            "filename": "gsrd-lighttpd-conf_1.0.bb",
+            "filepath": "recipes-gsrd/gsrd-lighttpd-conf",
+            "homepage": "",
+            "id": 2551141,
+            "inherits": "allarch gcc gcc-native",
+            "layerbranch": 1093388,
+            "license": "BSD-3-Clause",
+            "pe": "",
+            "pn": "gsrd-lighttpd-conf",
+            "pr": "r0",
+            "provides": "gsrd-lighttpd-conf ",
+            "pv": "1.0",
+            "section": "gsrd",
+            "srcrev": "",
+            "summary": "Altera SoCFPGA GSRD customization",
+            "updated": "2026-12-04T08:12:46+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " -DCROSS_COMPILE=\"i686-oe-linux-\" -DFETCHCONTENT_FULLY_DISCONNECTED=OFF -DIP_ACCESS_API_LIB_GIT_URL=\"/tmp/tmpe9887dfm/tmp/work/core2-32-oe-linux/remote-debug-app/1.0+gitX/sources/remote-debug-app-1.0+gitX/fpga-ip-access\" ",
+            "description": "",
+            "filename": "remote-debug-app_1.0.bb",
+            "filepath": "recipes-gsrd/remote-debug-app",
+            "homepage": "",
+            "id": 2551142,
+            "inherits": "cmake gcc gcc-native pkgconfig",
+            "layerbranch": 1093388,
+            "license": "BSD-3-Clause",
+            "pe": "",
+            "pn": "remote-debug-app",
+            "pr": "r0",
+            "provides": "remote-debug-app ",
+            "pv": "1.0+gitX",
+            "section": "base",
+            "srcrev": "",
+            "summary": "",
+            "updated": "2026-12-04T08:12:46+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "Altera SoCFPGA GSRD web content",
+            "filename": "gsrd-webcontent.bb",
+            "filepath": "recipes-gsrd/gsrd-webcontent",
+            "homepage": "",
+            "id": 2551143,
+            "inherits": "gcc gcc-native",
+            "layerbranch": 1093388,
+            "license": "BSD-3-Clause",
+            "pe": "",
+            "pn": "gsrd-webcontent",
+            "pr": "r0",
+            "provides": "gsrd-webcontent ",
+            "pv": "1.0",
+            "section": "gsrd",
+            "srcrev": "",
+            "summary": "",
+            "updated": "2026-12-04T08:12:47+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " -DPLATFORM=linux-aarch64 ",
+            "description": "",
+            "filename": "gsrd-unilibrsu-client_1.0.bb",
+            "filepath": "recipes-gsrd/gsrd-unilibrsu-lib",
+            "homepage": "",
+            "id": 2551144,
+            "inherits": "cmake gcc gcc-native",
+            "layerbranch": 1093388,
+            "license": "MIT-0",
+            "pe": "",
+            "pn": "gsrd-unilibrsu-client",
+            "pr": "r0",
+            "provides": "gsrd-unilibrsu-client ",
+            "pv": "1.0+gitX",
+            "section": "base",
+            "srcrev": "21b64b1c8acf42b72239fc2062f5d33507814813",
+            "summary": "Altera unified LibRSU (Remote System Update) Linux example client",
+            "updated": "2026-12-04T08:12:47+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " -DPLATFORM=linux-aarch64 ",
+            "description": "",
+            "filename": "gsrd-unilibrsu-lib_1.0.bb",
+            "filepath": "recipes-gsrd/gsrd-unilibrsu-lib",
+            "homepage": "",
+            "id": 2551145,
+            "inherits": "cmake gcc gcc-native",
+            "layerbranch": 1093388,
+            "license": "MIT-0",
+            "pe": "",
+            "pn": "gsrd-unilibrsu-lib",
+            "pr": "r0",
+            "provides": "gsrd-unilibrsu-lib ",
+            "pv": "1.0+gitX",
+            "section": "base",
+            "srcrev": "21b64b1c8acf42b72239fc2062f5d33507814813",
+            "summary": "Altera unified LibRSU (Remote System Update) library",
+            "updated": "2026-12-04T08:12:47+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "Altera SoCFPGA GSRD Initialization Script",
+            "filename": "gsrd-initscripts.bb",
+            "filepath": "recipes-gsrd/gsrd-initscripts",
+            "homepage": "",
+            "id": 2551146,
+            "inherits": "allarch gcc gcc-native systemd",
+            "layerbranch": 1093388,
+            "license": "BSD-3-Clause",
+            "pe": "",
+            "pn": "gsrd-initscripts",
+            "pr": "r0",
+            "provides": "gsrd-initscripts ",
+            "pv": "1.0",
+            "section": "gsrd",
+            "srcrev": "",
+            "summary": "",
+            "updated": "2026-12-04T08:12:47+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "",
+            "filename": "socfpga-xen-passthrough.bb",
+            "filepath": "recipes-gsrd/socfpga-xen-passthrough",
+            "homepage": "",
+            "id": 2551147,
+            "inherits": "gcc gcc-native",
+            "layerbranch": 1093388,
+            "license": "GPL-2.0-only",
+            "pe": "",
+            "pn": "socfpga-xen-passthrough",
+            "pr": "r0",
+            "provides": "socfpga-xen-passthrough ",
+            "pv": "1.0",
+            "section": "base",
+            "srcrev": "bdb3cd3da3f8973afb8f39fbfb729a50fdd68740",
+            "summary": "SOC FPGA Xen passthrough example",
+            "updated": "2026-12-04T08:12:47+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "Intel SoCFPGA GSRD custom applications",
+            "filename": "gsrd-apps_1.0.bb",
+            "filepath": "recipes-gsrd/gsrd-apps",
+            "homepage": "",
+            "id": 2551148,
+            "inherits": "gcc gcc-native",
+            "layerbranch": 1093388,
+            "license": "BSD-3-Clause",
+            "pe": "",
+            "pn": "gsrd-apps",
+            "pr": "r0",
+            "provides": "gsrd-apps ",
+            "pv": "1.0",
+            "section": "gsrd",
+            "srcrev": "57b44fdf88bb344491118db066142938344ee3c3",
+            "summary": "",
+            "updated": "2026-12-04T08:12:47+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "List of packages that enable web server feature",
+            "filename": "packagegroup-web-server-essential.bb",
+            "filepath": "recipes-images/packagegroups",
+            "homepage": "",
+            "id": 2551149,
+            "inherits": "allarch gcc gcc-native packagegroup",
+            "layerbranch": 1093388,
+            "license": "MIT",
+            "pe": "",
+            "pn": "packagegroup-web-server-essential",
+            "pr": "r1",
+            "provides": "packagegroup-web-server-essential ",
+            "pv": "1.0",
+            "section": "base",
+            "srcrev": "",
+            "summary": "",
+            "updated": "2026-12-04T08:12:47+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "List of packages that are needed for TSN reference application demo",
+            "filename": "packagegroup-tsn-essential.bb",
+            "filepath": "recipes-images/packagegroups",
+            "homepage": "",
+            "id": 2551150,
+            "inherits": "allarch gcc gcc-native packagegroup",
+            "layerbranch": 1093388,
+            "license": "MIT",
+            "pe": "",
+            "pn": "packagegroup-tsn-essential",
+            "pr": "r1",
+            "provides": "packagegroup-tsn-essential ",
+            "pv": "1.0",
+            "section": "base",
+            "srcrev": "",
+            "summary": "",
+            "updated": "2026-12-04T08:12:47+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "List of packages that are commonly used in all image types",
+            "filename": "packagegroup-common-essential.bb",
+            "filepath": "recipes-images/packagegroups",
+            "homepage": "",
+            "id": 2551151,
+            "inherits": "gcc gcc-native packagegroup",
+            "layerbranch": 1093388,
+            "license": "MIT",
+            "pe": "",
+            "pn": "packagegroup-common-essential",
+            "pr": "r1",
+            "provides": "packagegroup-common-essential ",
+            "pv": "1.0",
+            "section": "base",
+            "srcrev": "",
+            "summary": "",
+            "updated": "2026-12-04T08:12:48+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "List of packages that are commonly needed for development purposes",
+            "filename": "packagegroup-dev-tools-essential.bb",
+            "filepath": "recipes-images/packagegroups",
+            "homepage": "",
+            "id": 2551152,
+            "inherits": "gcc gcc-native packagegroup",
+            "layerbranch": 1093388,
+            "license": "MIT",
+            "pe": "",
+            "pn": "packagegroup-dev-tools-essential",
+            "pr": "r1",
+            "provides": "packagegroup-dev-tools-essential ",
+            "pv": "1.0",
+            "section": "base",
+            "srcrev": "",
+            "summary": "",
+            "updated": "2026-12-04T08:12:48+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "List of packages that enable networking feature",
+            "filename": "packagegroup-network-essential.bb",
+            "filepath": "recipes-images/packagegroups",
+            "homepage": "",
+            "id": 2551153,
+            "inherits": "allarch gcc gcc-native packagegroup",
+            "layerbranch": 1093388,
+            "license": "MIT",
+            "pe": "",
+            "pn": "packagegroup-network-essential",
+            "pr": "r1",
+            "provides": "packagegroup-network-essential ",
+            "pv": "1.0",
+            "section": "base",
+            "srcrev": "",
+            "summary": "",
+            "updated": "2026-12-04T08:12:48+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": "",
+            "description": "",
+            "filename": "gsrd-console-image.bb",
+            "filepath": "recipes-images/poky",
+            "homepage": "",
+            "id": 2551154,
+            "inherits": "",
+            "layerbranch": 1093388,
+            "license": "",
+            "pe": "",
+            "pn": "gsrd-console-image",
+            "pr": "",
+            "provides": "",
+            "pv": "1.0",
+            "section": "",
+            "srcrev": "",
+            "summary": "",
+            "updated": "2026-12-04T08:12:48+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": "",
+            "description": "",
+            "filename": "console-image-minimal.bb",
+            "filepath": "recipes-images/poky",
+            "homepage": "",
+            "id": 2551155,
+            "inherits": "",
+            "layerbranch": 1093388,
+            "license": "",
+            "pe": "",
+            "pn": "console-image-minimal",
+            "pr": "",
+            "provides": "",
+            "pv": "1.0",
+            "section": "",
+            "srcrev": "",
+            "summary": "",
+            "updated": "2026-12-04T08:12:48+0000"
+        },
+        {
+            "bbclassextend": "native nativesdk",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "http://bugzilla.gnome.org/buglist.cgi?product=libxml2",
+            "configopts": "--without-debug --without-legacy --with-catalog --with-c14n --disable-static ",
+            "description": "The XML Parser Library allows for manipulation of XML files.  Libxml2 exports Push and Pull type parser interfaces for both XML and HTML.  It can do DTD validation at parse time, on a parsed document instance or with an arbitrary DTD.  Libxml2 includes complete XPath, XPointer and Xinclude implementations.  It also has a SAX like interface, which is designed to be compatible with Expat.",
+            "filename": "libxml2_2.15.3.bb",
+            "filepath": "recipes-core/libxml",
+            "homepage": "https://gitlab.gnome.org/GNOME/libxml2",
+            "id": 2551156,
+            "inherits": "autotools binconfig-disabled gcc gcc-native gnomebase pkgconfig ptest siteinfo",
+            "layerbranch": 1093388,
+            "license": "MIT",
+            "pe": "",
+            "pn": "libxml2",
+            "pr": "r0",
+            "provides": "libxml2 ",
+            "pv": "2.15.3",
+            "section": "libs",
+            "srcrev": "",
+            "summary": "XML C Parser Library and Toolkit",
+            "updated": "2026-12-04T08:12:48+0000"
+        },
+        {
+            "bbclassextend": " native nativesdk",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " ",
+            "description": "Expat is an XML parser library written in C. It is a stream-oriented parser in which an application registers handlers for things the parser might find in the XML document (like start tags)",
+            "filename": "expat_2.8.1.bb",
+            "filepath": "recipes-core/expat",
+            "homepage": "https://github.com/libexpat/libexpat",
+            "id": 2551157,
+            "inherits": "cmake gcc gcc-native github-releases lib_package ptest",
+            "layerbranch": 1093388,
+            "license": "MIT",
+            "pe": "",
+            "pn": "expat",
+            "pr": "r0",
+            "provides": "expat ",
+            "pv": "2.8.1",
+            "section": "libs",
+            "srcrev": "",
+            "summary": "A stream-oriented XML parser library",
+            "updated": "2026-12-04T08:12:49+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static  --enable-xdp --enable-xdptbs",
+            "description": "Time-Sensitive Networking Reference Software",
+            "filename": "tsn-ref-sw.bb",
+            "filepath": "recipes-connectivity/tsn-ref-sw",
+            "homepage": "https://github.com/intel/iotg_tsn_ref_sw",
+            "id": 2551158,
+            "inherits": "autotools gcc gcc-native pkgconfig siteinfo",
+            "layerbranch": 1093388,
+            "license": "BSD-3-Clause",
+            "pe": "",
+            "pn": "tsn-ref-sw",
+            "pr": "r0",
+            "provides": "tsn-ref-sw ",
+            "pv": "1.0-gitX",
+            "section": "base",
+            "srcrev": "d03a8f751ce7206a91ad4c597dead6b324460e48",
+            "summary": "TSN Reference Software",
+            "updated": "2026-12-04T08:12:49+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "Precision Time Protocol (PTP) according to IEEE standard 1588 for Linux",
+            "filename": "linuxptp_4.4.bb",
+            "filepath": "recipes-connectivity/linuxptp",
+            "homepage": "http://linuxptp.sourceforge.net/",
+            "id": 2551159,
+            "inherits": "gcc gcc-native systemd",
+            "layerbranch": 1093388,
+            "license": "GPL-2.0-only",
+            "pe": "",
+            "pn": "linuxptp",
+            "pr": "r0",
+            "provides": "linuxptp ",
+            "pv": "4.4",
+            "section": "base",
+            "srcrev": "",
+            "summary": "linuxptp package for linux",
+            "updated": "2026-12-04T08:12:49+0000"
+        },
+        {
+            "bbclassextend": "native nativesdk",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "https://github.com/curl/curl/issues",
+            "configopts": "     --disable-libcurl-option     --without-libpsl     --enable-optimize     --with-ca-bundle=/etc/ssl/certs/ca-certificates.crt          WATT_ROOT=/tmp/tmpe9887dfm/tmp/work/core2-32-oe-linux/curl/8.20.0/recipe-sysroot/usr  --disable-static  --disable-ares --enable-aws --enable-basic-auth --enable-bearer-auth --without-brotli --disable-manual --disable-debug --disable-dict --enable-digest-auth --without-gnutls --disable-gopher --disable-imap --enable-ipfs --enable-ipv6 --disable-kerberos-auth --without-gssapi --disable-ldap --disable-ldaps --without-libgsasl --with-libidn2 --without-libssh2 --without-mbedtls --disable-mqtt --enable-negotiate-auth --without-nghttp2 --with-openssl --disable-pop3 --enable-proxy --disable-rtsp --without-schannel --disable-smb --disable-smtp --disable-telnet --disable-tftp --enable-threaded-resolver --enable-verbose --disable-websockets --with-zlib --without-zstd",
+            "description": "It uses URL syntax to transfer data to and from servers. curl is a widely used because of its ability to be flexible and complete complex tasks. For example, you can use curl for things like user authentication, HTTP post, SSL connections, proxy support, FTP uploads, and more!",
+            "filename": "curl_8.20.0.bb",
+            "filepath": "recipes-connectivity/curl",
+            "homepage": "https://curl.se/",
+            "id": 2551160,
+            "inherits": "autotools binconfig gcc gcc-native multilib_header multilib_script pkgconfig ptest siteinfo update-alternatives",
+            "layerbranch": 1093388,
+            "license": "curl",
+            "pe": "",
+            "pn": "curl",
+            "pr": "r0",
+            "provides": "curl ",
+            "pv": "8.20.0",
+            "section": "console/network",
+            "srcrev": "",
+            "summary": "Command line tool and library for client-side URL transfers",
+            "updated": "2026-12-04T08:12:49+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " ",
+            "description": "",
+            "filename": "open62541_git.bb",
+            "filepath": "recipes-connectivity/open62541",
+            "homepage": "http://open62541.org",
+            "id": 2551161,
+            "inherits": "cmake gcc gcc-native python3-dir python3native",
+            "layerbranch": 1093388,
+            "license": "MPL-2.0",
+            "pe": "",
+            "pn": "open62541",
+            "pr": "r0",
+            "provides": "open62541 ",
+            "pv": "1.0+gitX",
+            "section": "base",
+            "srcrev": "5f5214427b62e96e066270f4c2798f68b1375213",
+            "summary": "open62541 aka OPC UA implementation",
+            "updated": "2026-12-04T08:12:49+0000"
+        },
+        {
+            "bbclassextend": "",
+            "blacklisted": "Not supported by Wind River Linux",
+            "bugtracker": "",
+            "configopts": " --disable-static",
+            "description": "",
+            "filename": "xdp-tools_1.5.1.bb",
+            "filepath": "recipes-connectivity/xdp-tools",
+            "homepage": "https://github.com/xdp-project/xdp-tools",
+            "id": 2551162,
+            "inherits": "gcc gcc-native pkgconfig",
+            "layerbranch": 1093388,
+            "license": "GPL-2.0-or-later & LGPL-2.1-or-later & BSD-2-Clause",
+            "pe": "",
+            "pn": "xdp-tools",
+            "pr": "r0",
+            "provides": "xdp-tools ",
+            "pv": "1.5.1",
+            "section": "base",
+            "srcrev": "1cb08b9d2d6390bbdaa8a82458c4d6a5c5bee828",
+            "summary": "Utilities and example programs for use with XDP",
+            "updated": "2026-12-04T08:12:50+0000"
+        }
+    ],
+    "wrtemplates": []
+}
